@@ -23,7 +23,7 @@ MDAO is also commonly referred to as Multidisciplinary Design Optimization (MDO)
 
 ## Who's working on OpenMDAO?
 
-OpenMDAO is developed at the [NASA Glenn Research Center](https://www.nasa.gov/glenn/), with funding from the Transformational Tools and Technologies Project. NASA's interest in the OpenMDAO project stems from the growing need to solve large-scale design optimizations to study unconventional aerospace concepts. The OpenMDAO team is currently working on problems involving [cubesat design and mission planning](/publications/#gray2014derivatives), wind turbine design and wind farm layout, and unconventional aircraft concepts like hybrid electric propulsion, boundary layer ingestion for aircraft, and optimal aircraft trajectories. We also did some interesting work on conceptual sizing for the [Hyperloop vacuum train concept](/hyperloop-in-openmdao/).
+OpenMDAO is developed at the [NASA Glenn Research Center](https://www.nasa.gov/glenn/), with funding from the Transformational Tools and Technologies Project. NASA's interest in the OpenMDAO project stems from the growing need to solve large-scale design optimizations to study unconventional aerospace concepts. The OpenMDAO team is currently working on problems involving [cubesat design and mission planning](/publications/#gray2014derivatives), wind turbine design and wind farm layout, and unconventional aircraft concepts like hybrid electric propulsion, boundary layer ingestion for aircraft, and optimal aircraft trajectories. We also did some interesting work on conceptual sizing for the Hyperloop vacuum train concept.
 
 ![Surface points over a map of McMurdo Station](../assets/images/about/allpts_gearth_mcmurdo.png)
 

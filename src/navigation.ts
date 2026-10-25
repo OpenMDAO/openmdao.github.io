@@ -1,9 +1,8 @@
-import { getPermalink, getBlogPermalink, getAsset } from './utils/permalinks';
+import { getPermalink } from './utils/permalinks';
 
 export const headerData = {
   links: [
     { text: 'Home', href: getPermalink('/') },
-    { text: 'Blog', href: getBlogPermalink() },
     {
       text: 'Documentation',
       links: [
@@ -15,7 +14,7 @@ export const headerData = {
       ],
     },
     { text: 'Publications', href: getPermalink('/publications/') },
-    { text: 'Stack Overflow', href: 'https://stackoverflow.com/questions/tagged/openmdao', target: '_blank' },
+    { text: 'Discussions', href: 'https://github.com/OpenMDAO/OpenMDAO/discussions', target: '_blank' },
   ],
   actions: [{ text: 'GitHub', href: 'https://github.com/OpenMDAO/OpenMDAO', target: '_blank' }],
 };
@@ -27,7 +26,6 @@ export const footerData = {
       links: [
         { text: 'What is OpenMDAO?', href: getPermalink('/what-is-openmdao/') },
         { text: 'Getting started', href: getPermalink('/#getting-started') },
-        { text: 'Blog', href: getBlogPermalink() },
         { text: 'Publications', href: getPermalink('/publications/') },
       ],
     },
@@ -51,7 +49,7 @@ export const footerData = {
     {
       title: 'Community',
       links: [
-        { text: 'Stack Overflow', href: 'https://stackoverflow.com/questions/tagged/openmdao' },
+        { text: 'Discussions', href: 'https://github.com/OpenMDAO/OpenMDAO/discussions' },
         {
           text: 'Workshop videos (YouTube)',
           href: 'https://www.youtube.com/watch?v=5dmyLGy7McM&list=PLPusXFXT29sXIwZfZf3tLs3wr1sPk7d5J',
@@ -61,10 +59,7 @@ export const footerData = {
     },
   ],
   secondaryLinks: [{ text: 'Apache 2.0 License', href: 'https://www.apache.org/licenses/LICENSE-2.0' }],
-  socialLinks: [
-    { ariaLabel: 'RSS', icon: 'tabler:rss', href: getAsset('/rss.xml') },
-    { ariaLabel: 'GitHub', icon: 'tabler:brand-github', href: 'https://github.com/OpenMDAO/OpenMDAO' },
-  ],
+  socialLinks: [{ ariaLabel: 'GitHub', icon: 'tabler:brand-github', href: 'https://github.com/OpenMDAO/OpenMDAO' }],
   footNote: `
     OpenMDAO is developed at the <a class="text-blue-600 underline dark:text-muted" href="https://www.nasa.gov/glenn/">NASA Glenn Research Center</a> and released under the Apache 2.0 license.
   `,

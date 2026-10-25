@@ -11,7 +11,7 @@ Source of the [OpenMDAO](https://openmdao.org) website, a static site built with
 
 ## Content
 
-- Blog posts: `src/data/post/*.md` (imported from the old WordPress site; add new ones in the same format).
+- Blog: disabled (`apps.blog.isEnabled: false` in `src/config.yaml`). News, questions and announcements live in [GitHub Discussions](https://github.com/OpenMDAO/OpenMDAO/discussions); `/blog` and `/news` redirect there. The imported WordPress posts were removed from the tree and remain in git history.
 - Pages: `src/pages/` (`index.astro`, `what-is-openmdao.md`, `publications.astro`, and imported documentation index pages).
 - Navigation: `src/navigation.ts`. Site settings: `src/config.yaml`.
 
@@ -32,7 +32,7 @@ For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arX
 
 ## WordPress import
 
-`scripts/import-wp.mjs` was used once to pull posts and pages from the live WordPress site. Re-running it overwrites `src/data/post`.
+`scripts/import-wp.mjs` was used once to pull posts and pages from the live WordPress site. Re-running it would recreate `src/data/post`, which is intentionally empty now.
 
 ## License
 

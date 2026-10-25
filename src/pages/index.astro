@@ -2,7 +2,6 @@
 import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import Features2 from '~/components/widgets/Features2.astro';
-import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
 import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
 import Headline from '~/components/ui/Headline.astro';
 import { Image } from 'astro:assets';
@@ -121,13 +120,6 @@ const bibtex = `@article{Gray2019a,
     </div>
   </WidgetWrapper>
 
-  <BlogLatestPosts
-    id="news"
-    title="Latest news"
-    information="Release announcements, workshops and community updates."
-    count={3}
-  />
-
   <WidgetWrapper id="more-info">
     <Headline title="Looking for more info?" />
     <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
@@ -141,9 +133,9 @@ const bibtex = `@article{Gray2019a,
         <a href="https://www.youtube.com/watch?v=5dmyLGy7McM&list=PLPusXFXT29sXIwZfZf3tLs3wr1sPk7d5J"
           >2019 OpenMDAO workshop videos on YouTube</a
         >, or the
-        <a href="https://github.com/openmdao/revhack2020">2020 OpenMDAO reverse hackathon GitHub repo</a>. External
-        users often ask questions on
-        <a href="https://stackoverflow.com/questions/tagged/openmdao">Stack Overflow</a>. You might also check out two
+        <a href="https://github.com/openmdao/revhack2020">2020 OpenMDAO reverse hackathon GitHub repo</a>. Questions,
+        announcements and ideas are discussed on
+        <a href="https://github.com/OpenMDAO/OpenMDAO/discussions">GitHub Discussions</a>. You might also check out two
         major libraries that we develop on top of OpenMDAO:
         <a href="https://github.com/openmdao/dymos">Dymos</a> (transient modeling and optimal control) and
         <a href="https://github.com/openmdao/pycycle">pyCycle</a> (turbine engine cycle analysis). Both provide engineering

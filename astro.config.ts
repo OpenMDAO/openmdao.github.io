@@ -28,7 +28,8 @@ export default defineConfig({
 
   // GitHub Pages has no server-side redirects; Astro emits meta-refresh pages for these.
   redirects: {
-    '/news': '/blog/',
+    '/news': 'https://github.com/OpenMDAO/OpenMDAO/discussions',
+    '/blog': 'https://github.com/OpenMDAO/OpenMDAO/discussions',
     '/downloads': '/#getting-started',
   },
 
