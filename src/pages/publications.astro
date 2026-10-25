@@ -1,0 +1,90 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import publications from '~/data/publications.json';
+
+const sections = [
+  { type: 'journal', title: 'Journal articles' },
+  { type: 'conference', title: 'Conference papers' },
+  { type: 'thesis', title: 'Theses' },
+];
+
+const years = (type: string) =>
+  [...new Set(publications.filter((p) => p.type === type).map((p) => p.year))].sort((a, b) => b - a);
+
+const citation = (p: (typeof publications)[number]) => {
+  const bits = [p.venue];
+  if (p.volume) bits.push(p.number ? `vol. ${p.volume}(${p.number})` : `vol. ${p.volume}`);
+  if (p.pages) bits.push(`pp. ${p.pages.replace(/--/g, '–')}`);
+  return bits.filter(Boolean).join(', ');
+};
+
+const freeCount = publications.filter((p) => p.openAccess).length;
+---
+
+<Layout metadata={{ title: 'Publications' }}>
+  <section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 lg:py-20 max-w-4xl">
+    <h1 class="font-bold font-heading text-4xl md:text-5xl leading-tighter tracking-tighter">Publications</h1>
+    <p class="mt-6 text-lg text-muted">
+      Papers, articles and theses that use or describe OpenMDAO and the tools built on it. {freeCount} of the {
+        publications.length
+      } entries link to the full text in the open literature (arXiv, NASA NTRS, university repositories and open-access journals);
+      the rest link to the publisher via DOI.
+    </p>
+    <p class="mt-2 text-muted">
+      Know of a paper we missed? Please <a
+        class="text-primary dark:text-blue-400 underline"
+        href="https://github.com/OpenMDAO/openmdao.github.io/issues">open an issue</a
+      >.
+    </p>
+
+    <nav class="mt-6 flex gap-4 text-sm">
+      {
+        sections.map((s) => (
+          <a class="text-primary dark:text-blue-400 underline" href={`#${s.type}`}>
+            {s.title}
+          </a>
+        ))
+      }
+    </nav>
+
+    {
+      sections.map((s) => (
+        <section id={s.type} class="mt-12 scroll-mt-24">
+          <h2 class="font-bold font-heading text-3xl tracking-tighter">{s.title}</h2>
+          {years(s.type).map((year) => (
+            <>
+              <h3 class="mt-8 text-xl font-semibold text-muted">{year}</h3>
+              <ul class="mt-2 divide-y divide-gray-200 dark:divide-slate-700">
+                {publications
+                  .filter((p) => p.type === s.type && p.year === year)
+                  .map((p) => (
+                    <li id={p.key} class="py-4 scroll-mt-24">
+                      <div class="font-medium">{p.title}</div>
+                      <div class="text-sm text-muted">{p.authors.join(', ')}</div>
+                      <div class="text-sm text-muted italic">{citation(p)}</div>
+                      <div class="mt-1 flex flex-wrap gap-x-4 text-sm">
+                        {p.openAccess && (
+                          <a
+                            class="text-primary dark:text-blue-400 font-semibold hover:underline"
+                            href={p.openAccess.url}
+                            rel="noopener"
+                          >
+                            Full text ({p.openAccess.label})
+                          </a>
+                        )}
+                        {p.doiUrl && (
+                          <a class="text-primary dark:text-blue-400 hover:underline" href={p.doiUrl} rel="noopener">
+                            {p.openAccess ? 'Publisher (DOI)' : 'DOI'}
+                          </a>
+                        )}
+                      </div>
+                    </li>
+                  ))}
+              </ul>
+            </>
+          ))}
+        </section>
+      ))
+    }
+  </section>
+</Layout>

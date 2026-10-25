@@ -1,0 +1,180 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import Features2 from '~/components/widgets/Features2.astro';
+import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import Headline from '~/components/ui/Headline.astro';
+import { Image } from 'astro:assets';
+import { getPermalink } from '~/utils/permalinks';
+
+import cubesat from '~/assets/images/home/cubesat.png';
+import aerostructural from '~/assets/images/home/aerostructural.png';
+import bli from '~/assets/images/home/bli.png';
+import electric from '~/assets/images/home/electric-aircraft.png';
+
+const metadata = {
+  title: 'OpenMDAO — An open-source framework for efficient multidisciplinary optimization',
+  ignoreTitleTemplate: true,
+};
+
+const applications = [
+  {
+    image: cubesat,
+    alt: 'Cubesat design optimization',
+    text: 'Simultaneous design and trajectory optimization for a cubesat.',
+    href: getPermalink('/publications/#gray2014derivatives'),
+  },
+  {
+    image: aerostructural,
+    alt: 'Aerostructural wing optimization history',
+    text: 'Fast aerostructural optimization using vortex lattice method and simple beam model.',
+    href: getPermalink('/publications/#Jasa2018a'),
+  },
+  {
+    image: bli,
+    alt: 'Boundary layer ingestion CFD result',
+    text: 'Coupled aeropropulsive design optimization using CFD and propulsion models.',
+    href: getPermalink('/publications/#GrayBLIOpt2018'),
+  },
+  {
+    image: electric,
+    alt: 'Electric aircraft trajectory optimization',
+    text: 'Trajectory optimization for electric aircraft with thermal constraints.',
+    href: getPermalink('/publications/#falck_electric_thermal_2017'),
+  },
+];
+
+const bibtex = `@article{Gray2019a,
+    Author = {Justin S. Gray and John T. Hwang
+              and Joaquim R. R. A. Martins
+              and Kenneth T. Moore and Bret A. Naylor},
+    Doi = {10.1007/s00158-019-02211-z},
+    Journal = {Structural and Multidisciplinary Optimization},
+    Month = {April},
+    Number = {4},
+    Pages = {1075--1104},
+    Title = {{OpenMDAO}: An open-source framework
+             for multidisciplinary design, analysis,
+             and optimization},
+    Volume = {59},
+    Year = {2019}}`;
+---
+
+<Layout metadata={metadata}>
+  <HeroText
+    tagline="OpenMDAO"
+    title="An open-source framework for efficient multidisciplinary optimization."
+    subtitle="OpenMDAO is an open-source optimization framework and a platform for building new analysis tools with analytic derivatives."
+    callToAction={{ variant: 'primary', text: 'Get started', href: '#getting-started', icon: 'tabler:rocket' }}
+    callToAction2={{ text: 'What is OpenMDAO?', href: getPermalink('/what-is-openmdao/') }}
+  />
+
+  <Features2
+    id="why"
+    title="Why use OpenMDAO?"
+    columns={3}
+    items={[
+      {
+        title: 'Faster, more stable design optimization',
+        icon: 'tabler:bolt',
+        description:
+          'Analytic derivatives, assembled automatically across your whole model, make gradient-based optimization fast and robust.',
+      },
+      {
+        title: 'Rapid development of new analysis tools',
+        icon: 'tabler:puzzle',
+        description:
+          'Build models from small, reusable components and let OpenMDAO connect, solve and differentiate them.',
+      },
+      {
+        title: 'Tight integration of high-fidelity analyses',
+        icon: 'tabler:topology-star-3',
+        description:
+          'Couple CFD, structural and other high-fidelity codes with system-level models and parallel solvers.',
+      },
+    ]}
+  />
+
+  <WidgetWrapper id="applications">
+    <Headline title="Featured applications" subtitle="A few of the ways OpenMDAO is used in research and design." />
+    <div class="grid gap-6 sm:grid-cols-2">
+      {
+        applications.map((app) => (
+          <a
+            href={app.href}
+            class="group flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white shadow-md transition hover:shadow-lg dark:border-slate-800 dark:bg-slate-900"
+          >
+            <Image
+              src={app.image}
+              alt={app.alt}
+              widths={[400, 800]}
+              sizes="(min-width: 640px) 50vw, 100vw"
+              class="h-56 w-full bg-white object-contain"
+            />
+            <p class="p-4 text-muted group-hover:text-primary">
+              {app.text} <span class="font-semibold text-primary">Read more »</span>
+            </p>
+          </a>
+        ))
+      }
+    </div>
+  </WidgetWrapper>
+
+  <BlogLatestPosts
+    id="news"
+    title="Latest news"
+    information="Release announcements, workshops and community updates."
+    count={3}
+  />
+
+  <WidgetWrapper id="more-info">
+    <Headline title="Looking for more info?" />
+    <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
+      <p>
+        Our <a href="https://openmdao.org/newdocs/">online documentation</a> is extensive, including tutorials to get started
+        with and feature docs. We have our <a href="https://github.com/openmdao/openmdao">code repository on GitHub</a>,
+        including a 2021
+        <a href="https://github.com/OpenMDAO/OpenMDAO/tree/master/roadmaps">development roadmap</a>. Our
+        <a href={getPermalink('/publications/')}>publications</a> are a great place to see how we use OpenMDAO ourselves.
+        Great introductions to community uses can be seen in the
+        <a href="https://www.youtube.com/watch?v=5dmyLGy7McM&list=PLPusXFXT29sXIwZfZf3tLs3wr1sPk7d5J"
+          >2019 OpenMDAO workshop videos on YouTube</a
+        >, or the
+        <a href="https://github.com/openmdao/revhack2020">2020 OpenMDAO reverse hackathon GitHub repo</a>. External
+        users often ask questions on
+        <a href="https://stackoverflow.com/questions/tagged/openmdao">Stack Overflow</a>. You might also check out two
+        major libraries that we develop on top of OpenMDAO:
+        <a href="https://github.com/openmdao/dymos">Dymos</a> (transient modeling and optimal control) and
+        <a href="https://github.com/openmdao/pycycle">pyCycle</a> (turbine engine cycle analysis). Both provide engineering
+        analyses with analytic derivatives.
+      </p>
+    </div>
+  </WidgetWrapper>
+
+  <WidgetWrapper id="cite">
+    <Headline title="Cite us" />
+    <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
+      <p>
+        J. S. Gray, J. T. Hwang, J. R. R. A. Martins, K. T. Moore, and B. A. Naylor, “<a
+          href="https://link.springer.com/article/10.1007/s00158-019-02211-z"
+          >OpenMDAO: An Open-Source Framework for Multidisciplinary Design, Analysis, and Optimization</a
+        >,”
+        <em>Structural and Multidisciplinary Optimization</em>, 2019.
+      </p>
+      <pre><code>{bibtex}</code></pre>
+    </div>
+  </WidgetWrapper>
+
+  <WidgetWrapper id="getting-started">
+    <Headline title="Getting started with OpenMDAO" />
+    <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
+      <h3>Installation instructions</h3>
+      <p>
+        From your Python environment (we recommend <a href="https://www.anaconda.com/distribution/">Anaconda</a>), just
+        type:
+      </p>
+      <pre><code>pip install 'openmdao[all]'</code></pre>
+    </div>
+  </WidgetWrapper>
+</Layout>

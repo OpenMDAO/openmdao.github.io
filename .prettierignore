@@ -1,0 +1,10 @@
+dist
+node_modules
+.github
+.changeset
+src/data/post/
+src/data/publications.json
+src/pages/*.md
+scripts/data/
+pixi.lock
+.pixi

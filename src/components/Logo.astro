@@ -1,0 +1,14 @@
+---
+import { Image } from 'astro:assets';
+import logo from '~/assets/branding/openmdao_logo.png';
+---
+
+<Image
+  src={logo}
+  alt="OpenMDAO"
+  height={40}
+  widths={[160, 320]}
+  sizes="160px"
+  loading="eager"
+  class="ml-1 h-8 w-auto self-center md:h-9 dark:rounded-md dark:bg-white dark:px-2 dark:py-0.5"
+/>
