@@ -19,10 +19,13 @@ Source of the [OpenMDAO](https://openmdao.org) website, a static site built with
 
 `src/pages/publications.astro` renders `src/data/publications.json`, which is generated from the BibTeX files in `scripts/data/`:
 
-    node scripts/build-publications.mjs            # uses scripts/data/oa-cache.json for lookups
-    node scripts/build-publications.mjs --refresh  # redo all lookups
+    pixi run publications                    # only looks up papers that have no link yet (seconds)
+    pixi run publications -- --recheck       # also re-verify the links we already have
+    pixi run publications -- --refresh       # redo every lookup from scratch
 
-For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arXiv, OSTI, university repositories, open-access journals) and checks that the link is reachable. No PDFs are stored in this repository. Fix individual entries in `scripts/data/overrides.json`:
+Each paper gets a badge for its kind (journal, conference, thesis, dissertation) from its BibTeX entry type. The page can be filtered by badge, and the selection is kept in the URL (`?badges=journal,conference`). Further badge groups, such as subject matter, can be added to the `groups` list in `publications.astro` and to each entry's `badges` array.
+
+For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arXiv, OSTI, MDO Lab, university repositories, open-access journals) and checks that the link is reachable. Resolved links are remembered in `scripts/data/oa-cache.json`. No PDFs are stored in this repository. Fix individual entries in `scripts/data/overrides.json`:
 
     { "<bibkey>": { "url": "https://...", "label": "Author copy" } }   // set a link
     { "<bibkey>": { "url": null } }                                   // force no free link

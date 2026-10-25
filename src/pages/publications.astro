@@ -1,15 +1,44 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
-import publications from '~/data/publications.json';
+import data from '~/data/publications.json';
 
-const sections = [
-  { type: 'journal', title: 'Journal articles' },
-  { type: 'conference', title: 'Conference papers' },
-  { type: 'thesis', title: 'Theses' },
+// `filterBadges` adds badges derived at build time (not stored in the data) to the stored kind badges.
+const publications = data.map((p) => ({ ...p, filterBadges: [...p.badges, ...(p.openAccess ? ['fulltext'] : [])] }));
+
+// Badge groups: a paper matches a group when it has any of the group's selected badges; groups combine with AND.
+const groups = [
+  {
+    id: 'kind',
+    badges: {
+      journal: { label: 'Journal', style: 'bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200' },
+      conference: {
+        label: 'Conference',
+        style: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200',
+      },
+      thesis: { label: 'Thesis', style: 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200' },
+      dissertation: {
+        label: 'Dissertation',
+        style: 'bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-200',
+      },
+    } as Record<string, { label: string; style: string }>,
+  },
+  {
+    id: 'access',
+    badges: {
+      fulltext: {
+        label: 'Full text available',
+        style: 'bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-100',
+      },
+    } as Record<string, { label: string; style: string }>,
+  },
 ];
+const badgeInfo = Object.fromEntries(
+  groups.flatMap((g) => Object.entries(g.badges).map(([id, b]) => [id, { ...b, group: g.id }]))
+);
+const count = (badge: string) => publications.filter((p) => p.filterBadges.includes(badge)).length;
+const filters = groups.map((g) => ({ ...g, badges: Object.entries(g.badges).filter(([id]) => count(id) > 0) }));
 
-const years = (type: string) =>
-  [...new Set(publications.filter((p) => p.type === type).map((p) => p.year))].sort((a, b) => b - a);
+const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
 
 const citation = (p: (typeof publications)[number]) => {
   const bits = [p.venue];
@@ -37,54 +66,134 @@ const freeCount = publications.filter((p) => p.openAccess).length;
       >.
     </p>
 
-    <nav class="mt-6 flex gap-4 text-sm">
+    <div id="filters" class="mt-6 space-y-2" aria-label="Filter publications">
       {
-        sections.map((s) => (
-          <a class="text-primary dark:text-blue-400 underline" href={`#${s.type}`}>
-            {s.title}
-          </a>
+        filters.map((g) => (
+          <div class="flex flex-wrap items-center gap-2" data-group={g.id}>
+            {g.badges.map(([id, b]) => (
+              <button
+                type="button"
+                data-badge={id}
+                aria-pressed="false"
+                class={`badge-filter inline-flex items-center gap-1 rounded-full px-3 py-1 text-sm font-medium ring-1 ring-transparent transition hover:ring-current ${b.style}`}
+              >
+                <span class="check hidden" aria-hidden="true">
+                  ✓
+                </span>
+                {b.label}
+                <span class="opacity-70">{count(id)}</span>
+              </button>
+            ))}
+          </div>
         ))
       }
-    </nav>
+      <p class="text-sm text-muted">
+        <span id="shown">{publications.length}</span> of {publications.length} shown
+        <button id="clear-filters" type="button" class="ml-2 hidden text-primary underline dark:text-blue-400"
+          >Clear filters</button
+        >
+      </p>
+    </div>
 
     {
-      sections.map((s) => (
-        <section id={s.type} class="mt-12 scroll-mt-24">
-          <h2 class="font-bold font-heading text-3xl tracking-tighter">{s.title}</h2>
-          {years(s.type).map((year) => (
-            <>
-              <h3 class="mt-8 text-xl font-semibold text-muted">{year}</h3>
-              <ul class="mt-2 divide-y divide-gray-200 dark:divide-slate-700">
-                {publications
-                  .filter((p) => p.type === s.type && p.year === year)
-                  .map((p) => (
-                    <li id={p.key} class="py-4 scroll-mt-24">
-                      <div class="font-medium">{p.title}</div>
-                      <div class="text-sm text-muted">{p.authors.join(', ')}</div>
-                      <div class="text-sm text-muted italic">{citation(p)}</div>
-                      <div class="mt-1 flex flex-wrap gap-x-4 text-sm">
-                        {p.openAccess && (
-                          <a
-                            class="text-primary dark:text-blue-400 font-semibold hover:underline"
-                            href={p.openAccess.url}
-                            rel="noopener"
-                          >
-                            Full text ({p.openAccess.label})
-                          </a>
-                        )}
-                        {p.doiUrl && (
-                          <a class="text-primary dark:text-blue-400 hover:underline" href={p.doiUrl} rel="noopener">
-                            {p.openAccess ? 'Publisher (DOI)' : 'DOI'}
-                          </a>
-                        )}
-                      </div>
-                    </li>
-                  ))}
-              </ul>
-            </>
-          ))}
+      years.map((year) => (
+        <section class="year mt-8">
+          <h2 class="text-2xl font-semibold text-muted">{year}</h2>
+          <ul class="mt-2 divide-y divide-gray-200 dark:divide-slate-700">
+            {publications
+              .filter((p) => p.year === year)
+              .map((p) => (
+                <li id={p.key} class="pub scroll-mt-24 py-4" data-badges={p.filterBadges.join(' ')}>
+                  <div class="font-medium">{p.title}</div>
+                  <div class="text-sm text-muted">{p.authors.join(', ')}</div>
+                  <div class="text-sm text-muted italic">{citation(p)}</div>
+                  <div class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
+                    {p.badges.map((id) => (
+                      <span class={`rounded-full px-2 py-0.5 text-xs font-medium ${badgeInfo[id]?.style ?? ''}`}>
+                        {badgeInfo[id]?.label ?? id}
+                      </span>
+                    ))}
+                    {p.openAccess && (
+                      <a
+                        class="font-semibold text-primary hover:underline dark:text-blue-400"
+                        href={p.openAccess.url}
+                        rel="noopener"
+                      >
+                        Full text ({p.openAccess.label})
+                      </a>
+                    )}
+                    {p.doiUrl && (
+                      <a class="text-primary hover:underline dark:text-blue-400" href={p.doiUrl} rel="noopener">
+                        {p.openAccess ? 'Publisher (DOI)' : 'DOI'}
+                      </a>
+                    )}
+                  </div>
+                </li>
+              ))}
+          </ul>
         </section>
       ))
     }
   </section>
 </Layout>
+
+<script>
+  const groupOf = (el: Element) => el.closest<HTMLElement>('[data-group]')!.dataset.group!;
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.badge-filter')];
+  const items = [...document.querySelectorAll<HTMLElement>('.pub')];
+  const years = [...document.querySelectorAll<HTMLElement>('.year')];
+  const param = 'badges';
+
+  const active = new Set(new URLSearchParams(location.search).get(param)?.split(',').filter(Boolean));
+
+  function apply() {
+    const selected = new Map<string, Set<string>>();
+    for (const b of buttons) {
+      const on = active.has(b.dataset.badge!);
+      b.setAttribute('aria-pressed', String(on));
+      b.classList.toggle('ring-2', on);
+      b.classList.toggle('ring-current', on);
+      b.classList.toggle('font-bold', on);
+      b.querySelector('.check')!.classList.toggle('hidden', !on);
+      if (on) {
+        const g = groupOf(b);
+        if (!selected.has(g)) selected.set(g, new Set());
+        selected.get(g)!.add(b.dataset.badge!);
+      }
+    }
+    for (const b of buttons) {
+      const dimmed = selected.has(groupOf(b)) && !active.has(b.dataset.badge!);
+      b.classList.toggle('opacity-40', dimmed);
+      b.classList.toggle('line-through', dimmed);
+    }
+    const groupBadges = (g: string) => buttons.filter((b) => groupOf(b) === g).map((b) => b.dataset.badge!);
+    let shown = 0;
+    for (const li of items) {
+      const has = new Set(li.dataset.badges!.split(' '));
+      const ok = [...selected].every(([g, sel]) => groupBadges(g).some((id) => sel.has(id) && has.has(id)));
+      li.hidden = !ok;
+      if (ok) shown++;
+    }
+    for (const y of years) y.hidden = !y.querySelector('.pub:not([hidden])');
+    document.getElementById('shown')!.textContent = String(shown);
+    document.getElementById('clear-filters')!.classList.toggle('hidden', active.size === 0);
+
+    const url = new URL(location.href);
+    if (active.size) url.searchParams.set(param, [...active].join(','));
+    else url.searchParams.delete(param);
+    history.replaceState(null, '', url);
+  }
+
+  for (const b of buttons) {
+    b.addEventListener('click', () => {
+      const id = b.dataset.badge!;
+      if (!active.delete(id)) active.add(id);
+      apply();
+    });
+  }
+  document.getElementById('clear-filters')!.addEventListener('click', () => {
+    active.clear();
+    apply();
+  });
+  apply();
+</script>

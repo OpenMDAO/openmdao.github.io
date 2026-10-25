@@ -5,7 +5,10 @@
 // scripts/data/oa-cache.json so reruns are cheap and offline-friendly.
 // Papers from the MDO Lab (University of Michigan) bibliography are linked to their MDO Lab page when no other free copy is found.
 // Manual fixes go in scripts/data/overrides.json: { "<bibkey>": { "url": "...", "label": "..." } | { "url": null } }
-// Usage: node scripts/build-publications.mjs [--refresh]
+// Entries with a verified link (cache[key].final) are not touched on reruns; only entries without a link are looked up again.
+// Usage: node scripts/build-publications.mjs [--recheck] [--refresh]
+//   --recheck  re-verify that the already-resolved links are still reachable
+//   --refresh  redo every lookup from scratch
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,6 +20,8 @@ const OUT = path.join(ROOT, 'src/data/publications.json');
 const CACHE_FILE = path.join(DATA, 'oa-cache.json');
 const OVERRIDES_FILE = path.join(DATA, 'overrides.json');
 const refresh = process.argv.includes('--refresh');
+const recheck = refresh || process.argv.includes('--recheck');
+const CONCURRENCY = 6;
 
 const MDOLAB_FILE = path.join(DATA, 'mdolab-index.json');
 
@@ -142,9 +147,9 @@ const mdolabCopy = (e) => {
   return url ? { url, landing: url, label: 'MDO Lab' } : null;
 };
 
-async function lookup(entry) {
+async function lookup(entry, force = false) {
   const key = entry.key;
-  if (!refresh && cache[key]) return cache[key];
+  if (!force && !refresh && cache[key]?.openalex !== undefined) return cache[key];
   let work = null;
   if (entry.doi && isDoi(entry.doi)) {
     work = await oaFetch(`https://api.openalex.org/works/doi:${encodeURIComponent(entry.doi)}`);
@@ -206,18 +211,23 @@ async function ostiFallback(entry) {
 }
 
 async function reachable(url) {
-  try {
-    const res = await fetch(url, {
-      method: 'GET',
-      redirect: 'follow',
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; openmdao-site-build)' },
-      signal: AbortSignal.timeout(20000),
-    });
-    // 403/429 usually means bot protection on an otherwise live page
-    return res.status < 400 || res.status === 403 || res.status === 429;
-  } catch {
-    return false;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, {
+        method: 'GET',
+        redirect: 'follow',
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; openmdao-site-build)' },
+        signal: AbortSignal.timeout(20000),
+      });
+      // 403/429 usually means bot protection on an otherwise live page
+      if (res.status < 400 || res.status === 403 || res.status === 429) return true;
+      if (res.status === 404 || res.status === 410) return false;
+    } catch {
+      // network error or timeout: retry
+    }
+    await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
   }
+  return false;
 }
 
 const files = fs
@@ -232,13 +242,20 @@ for (const f of files) {
     const authors = (fl.author ?? []).map((a) =>
       clean([a.firstName, a.vonPart, a.lastName, a.suffix].filter(Boolean).join(' '))
     );
-    const type = /thesis/i.test(e.type) ? 'thesis' : /article/i.test(e.type) ? 'journal' : 'conference';
+    // Publication-kind badge. Subject badges (aeronautics, energy, ...) can be appended to `badges` later.
+    const kind = /mastersthesis/i.test(e.type)
+      ? 'thesis'
+      : /thesis/i.test(e.type)
+        ? 'dissertation'
+        : /article/i.test(e.type)
+          ? 'journal'
+          : 'conference';
     const year = Number(clean(fl.year));
     if (!year) continue; // malformed entry (no year); a complete duplicate exists elsewhere
     const month = MONTHS.indexOf(clean(fl.month ?? '').toLowerCase());
     entries.push({
       key: e.key,
-      type,
+      badges: [kind],
       title: clean(fl.title),
       authors,
       venue: clean(fl.journal ?? fl.booktitle ?? fl.school ?? ''),
@@ -278,31 +295,57 @@ for (const e of deduped) {
   entries.push({ ...e, key: k });
 }
 
-let n = 0;
-for (const e of entries) {
-  process.stdout.write(`\r${++n}/${entries.length} ${e.key}                    `);
-  const found = await lookup(e);
-  let oa = found.oa;
-  if (!isDoi(e.doi) && found.doi && isDoi(found.doi)) e.doi = found.doi;
-  if (!oa) {
-    oa = (await ntrsFallback(e)) ?? (await arxivFallback(e)) ?? (await ostiFallback(e));
-    if (oa) cache[e.key] = { ...found, oa };
-  }
-  // Only keep the bib's own pdf link when it's on a genuinely open host (not our old openmdao.org copy)
-  if (!oa && e.bibUrl && !/openmdao\.org/.test(e.bibUrl) && !BAD_HOST.test(e.bibUrl) && describe(e.bibUrl).rank <= 2) {
-    oa = { url: e.bibUrl, landing: e.bibUrl, label: describe(e.bibUrl).label };
-  }
-  if (!oa) oa = mdolabCopy(e);
+const toOpenAccess = (oa) => (oa ? { url: oa.url, label: oa.label } : null);
+
+async function resolve(e) {
+  const known = cache[e.key]?.final;
   const ov = overrides[e.key];
-  if (ov) oa = ov.url ? { url: ov.url, landing: ov.url, label: ov.label ?? 'Full text' } : null;
-  if (oa && !(await reachable(oa.url))) {
-    console.warn(`\nunreachable, dropping: ${e.key} ${oa.url}`);
-    delete cache[e.key];
-    oa = mdolabCopy(e);
+  if (ov) {
+    // manual overrides are trusted as written
+    e.openAccess = ov.url ? { url: ov.url, label: ov.label ?? 'Full text' } : null;
+  } else if (known && !recheck) {
+    e.openAccess = known;
+  } else {
+    // entries that already have a link only get here with --recheck; the rest are looked up again
+    const found = await lookup(e, !known);
+    let oa = known ? { ...known } : found.oa;
+    if (!oa) {
+      oa = (await ntrsFallback(e)) ?? (await arxivFallback(e)) ?? (await ostiFallback(e));
+      if (oa) cache[e.key] = { ...found, oa };
+    }
+    // Only keep the bib's own pdf link when it's on a genuinely open host (not our old openmdao.org copy)
+    if (
+      !oa &&
+      e.bibUrl &&
+      !/openmdao\.org/.test(e.bibUrl) &&
+      !BAD_HOST.test(e.bibUrl) &&
+      describe(e.bibUrl).rank <= 2
+    ) {
+      oa = { url: e.bibUrl, landing: e.bibUrl, label: describe(e.bibUrl).label };
+    }
+    if (!oa) oa = mdolabCopy(e);
+    if (oa && !(await reachable(oa.url))) {
+      console.warn(`\nunreachable, dropping: ${e.key} ${oa.url}`);
+      oa = mdolabCopy(e);
+    }
+    e.openAccess = toOpenAccess(oa);
   }
-  e.openAccess = oa ? { url: oa.url, label: oa.label } : null;
+  cache[e.key] = { ...cache[e.key], final: e.openAccess ?? undefined };
+  const doi = cache[e.key].doi;
+  if (!isDoi(e.doi) && doi && isDoi(doi)) e.doi = doi;
   e.doiUrl = isDoi(e.doi) ? `https://doi.org/${e.doi}` : null;
 }
+
+let done = 0;
+const queue = [...entries];
+await Promise.all(
+  Array.from({ length: CONCURRENCY }, async () => {
+    for (let e; (e = queue.shift());) {
+      await resolve(e);
+      process.stdout.write(`\r${++done}/${entries.length}   `);
+    }
+  })
+);
 console.log();
 
 fs.writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));

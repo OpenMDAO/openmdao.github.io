@@ -7,12 +7,20 @@
   "Pacini2021": {
     "openalex": "https://openalex.org/W3184336594",
     "doi": "10.2514/6.2021-3026",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Pacini2021.html",
+      "label": "MDO Lab"
+    }
   },
   "Adler2022a": {
     "openalex": "https://openalex.org/W4205276549",
     "doi": "10.2514/6.2022-0382",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Adler2022a.html",
+      "label": "MDO Lab"
+    }
   },
   "Yildirim2021a": {
     "openalex": "https://openalex.org/W3119011886",
@@ -20,6 +28,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/citations/20205010607",
       "landing": "https://ntrs.nasa.gov/citations/20205010607",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20205010607",
       "label": "NASA NTRS"
     }
   },
@@ -30,6 +42,10 @@
       "url": "https://ntrs.nasa.gov/citations/20210017324",
       "landing": "https://ntrs.nasa.gov/citations/20210017324",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20210017324",
+      "label": "NASA NTRS"
     }
   },
   "chin_battery_scaling_2021": {
@@ -38,6 +54,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/citations/20210017488",
       "landing": "https://ntrs.nasa.gov/citations/20210017488",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20210017488",
       "label": "NASA NTRS"
     }
   },
@@ -48,6 +68,10 @@
       "url": "https://ntrs.nasa.gov/citations/20210015051",
       "landing": "https://ntrs.nasa.gov/citations/20210015051",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20210015051",
+      "label": "NASA NTRS"
     }
   },
   "hendricks2020": {
@@ -57,14 +81,9 @@
       "url": "https://ntrs.nasa.gov/citations/20205002459",
       "landing": "https://ntrs.nasa.gov/citations/20205002459",
       "label": "NASA NTRS"
-    }
-  },
-  "Chin_2020": {
-    "openalex": "https://openalex.org/W3055858039",
-    "doi": "10.2514/6.2020-3567",
-    "oa": {
-      "url": "https://ntrs.nasa.gov/citations/20205004497",
-      "landing": "https://ntrs.nasa.gov/citations/20205004497",
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20205002459",
       "label": "NASA NTRS"
     }
   },
@@ -76,7 +95,11 @@
   "Brelje2019d": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Brelje2019d.html",
+      "label": "MDO Lab"
+    }
   },
   "hendricks_UAM_engine_opt_2019": {
     "openalex": "https://openalex.org/W3172921500",
@@ -84,6 +107,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20190032149/downloads/20190032149.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190032149/downloads/20190032149.pdf",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190032149/downloads/20190032149.pdf",
       "label": "NASA NTRS"
     }
   },
@@ -94,14 +121,9 @@
       "url": "https://ntrs.nasa.gov/api/citations/20190027174/downloads/20190027174.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190027174/downloads/20190027174.pdf",
       "label": "Repository"
-    }
-  },
-  "Thacker2019": {
-    "openalex": "https://openalex.org/W2951069033",
-    "doi": "10.2514/6.2019-2984",
-    "oa": {
-      "url": "http://hdl.handle.net/2060/20190026571",
-      "landing": "http://hdl.handle.net/2060/20190026571",
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190027174/downloads/20190027174.pdf",
       "label": "Repository"
     }
   },
@@ -112,6 +134,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20190026794/downloads/20190026794.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190026794/downloads/20190026794.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190026794/downloads/20190026794.pdf",
+      "label": "Repository"
     }
   },
   "gray_bicoloring_2019": {
@@ -120,6 +146,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20190026650/downloads/20190026650.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190026650/downloads/20190026650.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190026650/downloads/20190026650.pdf",
       "label": "Repository"
     }
   },
@@ -130,12 +160,20 @@
       "url": "https://ntrs.nasa.gov/api/citations/20190027175/downloads/20190027175.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190027175/downloads/20190027175.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190027175/downloads/20190027175.pdf",
+      "label": "Repository"
     }
   },
   "yildirim_bli_2019": {
     "openalex": "https://openalex.org/W2950298599",
     "doi": "10.2514/6.2019-3455",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Yildirim2019a.html",
+      "label": "MDO Lab"
+    }
   },
   "chin_battery_x57_2019": {
     "openalex": "https://openalex.org/W2908851773",
@@ -149,6 +187,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20190004936/downloads/20190004936.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190004936/downloads/20190004936.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190004936/downloads/20190004936.pdf",
+      "label": "Repository"
     }
   },
   "chapman_turboshaft_opt_2019": {
@@ -158,15 +200,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20190002761/downloads/20190002761.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190002761/downloads/20190002761.pdf",
       "label": "Repository"
-    }
-  },
-  "falck_dymos_2019": {
-    "openalex": "https://openalex.org/W2909512818",
-    "doi": "10.2514/6.2019-0976",
-    "oa": {
-      "url": "https://ntrs.nasa.gov/citations/20190002793",
-      "landing": "https://ntrs.nasa.gov/citations/20190002793",
-      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190002761/downloads/20190002761.pdf",
+      "label": "Repository"
     }
   },
   "hendricks_load_flow_2019": {
@@ -175,6 +212,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20190004941/downloads/20190004941.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190004941/downloads/20190004941.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190004941/downloads/20190004941.pdf",
       "label": "Repository"
     }
   },
@@ -185,6 +226,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20190004989/downloads/20190004989.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190004989/downloads/20190004989.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190004989/downloads/20190004989.pdf",
+      "label": "Repository"
     }
   },
   "Jasa2019": {
@@ -193,6 +238,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
       "label": "Repository"
     }
   },
@@ -203,6 +252,10 @@
       "url": "https://hdl.handle.net/2027.42/147625",
       "landing": "https://hdl.handle.net/2027.42/147625",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/147625",
+      "label": "Repository"
     }
   },
   "gray_bli_2018": {
@@ -212,6 +265,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20180005238/downloads/20180005238.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20180005238/downloads/20180005238.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20180005238/downloads/20180005238.pdf",
+      "label": "Repository"
     }
   },
   "falck_eats_2018": {
@@ -220,6 +277,10 @@
     "oa": {
       "url": "http://hdl.handle.net/2060/20180005338",
       "landing": "http://hdl.handle.net/2060/20180005338",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "http://hdl.handle.net/2060/20180005338",
       "label": "Repository"
     }
   },
@@ -231,7 +292,11 @@
   "Jasa2018a": {
     "openalex": "https://openalex.org/W2782334501",
     "doi": "10.2514/6.2018-1382",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Jasa2018b.html",
+      "label": "MDO Lab"
+    }
   },
   "hwang_ode_mdo_2018": {
     "openalex": "https://openalex.org/W3176594389",
@@ -239,6 +304,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20180004329/downloads/20180004329.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20180004329/downloads/20180004329.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20180004329/downloads/20180004329.pdf",
       "label": "Repository"
     }
   },
@@ -254,6 +323,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20180004467/downloads/20180004467.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20180004467/downloads/20180004467.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20180004467/downloads/20180004467.pdf",
+      "label": "Repository"
     }
   },
   "roy_amiego_2018": {
@@ -262,6 +335,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20180004468/downloads/20180004468.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20180004468/downloads/20180004468.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20180004468/downloads/20180004468.pdf",
       "label": "Repository"
     }
   },
@@ -277,6 +354,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20170009148/downloads/20170009148.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20170009148/downloads/20170009148.pdf",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20170009148/downloads/20170009148.pdf",
+      "label": "NASA NTRS"
     }
   },
   "gray_bli2017": {
@@ -285,6 +366,10 @@
     "oa": {
       "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/143078/1/6.2017-1753.pdf",
       "landing": "http://deepblue.lib.umich.edu/bitstream/2027.42/143078/1/6.2017-1753.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/143078/1/6.2017-1753.pdf",
       "label": "Repository"
     }
   },
@@ -295,6 +380,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20170000229/downloads/20170000229.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20170000229/downloads/20170000229.pdf",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20170000229/downloads/20170000229.pdf",
+      "label": "NASA NTRS"
     }
   },
   "hearn_2016": {
@@ -303,6 +392,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20170002541/downloads/20170002541.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20170002541/downloads/20170002541.pdf",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20170002541/downloads/20170002541.pdf",
       "label": "NASA NTRS"
     }
   },
@@ -313,6 +406,10 @@
       "url": "https://hdl.handle.net/2027.42/140584",
       "landing": "https://hdl.handle.net/2027.42/140584",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/140584",
+      "label": "Repository"
     }
   },
   "graypycycle2016": {
@@ -321,6 +418,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/citations/20160005040",
       "landing": "https://ntrs.nasa.gov/citations/20160005040",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20160005040",
       "label": "NASA NTRS"
     }
   },
@@ -331,6 +432,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20150000699/downloads/20150000699.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20150000699/downloads/20150000699.pdf",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20150000699/downloads/20150000699.pdf",
+      "label": "NASA NTRS"
     }
   },
   "heathgray2015nozzleopt": {
@@ -339,6 +444,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20150000697/downloads/20150000697.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20150000697/downloads/20150000697.pdf",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20150000697/downloads/20150000697.pdf",
       "label": "NASA NTRS"
     }
   },
@@ -349,6 +458,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20140016528/downloads/20140016528.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20140016528/downloads/20140016528.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20140016528/downloads/20140016528.pdf",
+      "label": "Repository"
     }
   },
   "gray2014derivatives": {
@@ -357,6 +470,10 @@
     "oa": {
       "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/140432/1/6.2014-2042.pdf",
       "landing": "http://deepblue.lib.umich.edu/bitstream/2027.42/140432/1/6.2014-2042.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/140432/1/6.2014-2042.pdf",
       "label": "Repository"
     }
   },
@@ -367,6 +484,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20140016748/downloads/20140016748.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20140016748/downloads/20140016748.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20140016748/downloads/20140016748.pdf",
+      "label": "Repository"
     }
   },
   "Gray2012": {
@@ -375,6 +496,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20120013824/downloads/20120013824.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20120013824/downloads/20120013824.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20120013824/downloads/20120013824.pdf",
       "label": "Repository"
     }
   },
@@ -385,6 +510,10 @@
       "url": "https://ntrs.nasa.gov/api/citations/20130010729/downloads/20130010729.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20130010729/downloads/20130010729.pdf",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20130010729/downloads/20130010729.pdf",
+      "label": "NASA NTRS"
     }
   },
   "Coroneos2012b": {
@@ -394,6 +523,10 @@
       "url": "http://hdl.handle.net/2060/20120013597",
       "landing": "http://hdl.handle.net/2060/20120013597",
       "label": "Repository"
+    },
+    "final": {
+      "url": "http://hdl.handle.net/2060/20120013597",
+      "label": "Repository"
     }
   },
   "openmdao_derivatives": {
@@ -402,6 +535,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20130000423/downloads/20130000423.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20130000423/downloads/20130000423.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20130000423/downloads/20130000423.pdf",
       "label": "Repository"
     }
   },
@@ -422,87 +559,155 @@
       "url": "https://ntrs.nasa.gov/api/citations/20080047741/downloads/20080047741.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20080047741/downloads/20080047741.pdf",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20080047741/downloads/20080047741.pdf",
+      "label": "Repository"
     }
   },
   "AbdulKaiyoom2023a": {
     "openalex": "https://openalex.org/W4317581909",
     "doi": "10.2514/6.2023-0327",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/AbdulKaiyoom2023a.html",
+      "label": "MDO Lab"
+    }
   },
   "Brelje2018a": {
     "openalex": "https://openalex.org/W2875897156",
     "doi": "10.2514/6.2018-4979",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Brelje2018a.html",
+      "label": "MDO Lab"
+    }
   },
   "Chauhan2018b": {
     "openalex": "https://openalex.org/W2891713159",
     "doi": "10.1007/978-3-319-97773-7_38",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Chauhan2018b.html",
+      "label": "MDO Lab"
+    }
   },
   "Fouda2022": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Fouda2022.html",
+      "label": "MDO Lab"
+    }
   },
   "Jasa2018c": {
     "openalex": "https://openalex.org/W2810867647",
     "doi": "10.2514/6.2018-3884",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Jasa2018c.html",
+      "label": "MDO Lab"
+    }
   },
   "Jasa2019b": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Jasa2019b.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2022a": {
     "openalex": "https://openalex.org/W4206718011",
     "doi": "10.2514/6.2022-1503",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2022a.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2023a": {
     "openalex": "https://openalex.org/W7214713787",
     "doi": "10.4050/sm_2023_avtol-107",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2023a.html",
+      "label": "MDO Lab"
+    }
   },
   "AbdulKaiyoom2023b": {
     "openalex": "https://openalex.org/W4379927911",
     "doi": "10.2514/6.2023-3588",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/AbdulKaiyoom2023b.html",
+      "label": "MDO Lab"
+    }
   },
   "Adler2023a": {
     "openalex": "https://openalex.org/W4379928268",
     "doi": "10.2514/6.2023-4020",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Adler2023a.html",
+      "label": "MDO Lab"
+    }
   },
   "AGray2023b": {
     "openalex": "https://openalex.org/W4379880537",
     "doi": "10.2514/6.2023-3316",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/AGray2023b.html",
+      "label": "MDO Lab"
+    }
   },
   "Atma2023": {
     "openalex": "https://openalex.org/W4379795229",
     "doi": "10.2514/6.2023-4018",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Atma2023.html",
+      "label": "MDO Lab"
+    }
   },
   "Backhaus2023a": {
     "openalex": "https://openalex.org/W4379879193",
     "doi": "10.2514/6.2023-3315",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Backhaus2023a.html",
+      "label": "MDO Lab"
+    }
   },
   "Hajdik2023b": {
     "openalex": "https://openalex.org/W4379792535",
     "doi": "10.2514/6.2023-3589",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Hajdik2023b.html",
+      "label": "MDO Lab"
+    }
   },
   "Lamkin2023": {
     "openalex": "https://openalex.org/W4379792508",
     "doi": "10.2514/6.2023-3591",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Lamkin2023.html",
+      "label": "MDO Lab"
+    }
   },
   "Seraj2023a": {
     "openalex": "https://openalex.org/W4379877420",
     "doi": "10.2514/6.2023-3472",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Seraj2023a.html",
+      "label": "MDO Lab"
+    }
   },
   "Anibal2022": {
     "openalex": "https://openalex.org/W4214755046",
@@ -510,6 +715,10 @@
     "oa": {
       "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2022.122689",
       "landing": "https://doi.org/10.1016/j.ijheatmasstransfer.2022.122689",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2022.122689",
       "label": "Open access"
     }
   },
@@ -520,12 +729,20 @@
       "url": "https://www.mdpi.com/2226-4310/9/5/243/pdf?version=1651740770",
       "landing": "https://www.mdpi.com/2226-4310/9/5/243/pdf?version=1651740770",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://www.mdpi.com/2226-4310/9/5/243/pdf?version=1651740770",
+      "label": "Open access"
     }
   },
   "Yildirim2022a": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Yildirim2022a.html",
+      "label": "MDO Lab"
+    }
   },
   "Madsen2021a": {
     "openalex": "https://openalex.org/W4285727854",
@@ -533,6 +750,10 @@
     "oa": {
       "url": "https://orbit.dtu.dk/en/publications/364f9bb6-e3c0-4102-90ca-6b02029eeb3f",
       "landing": "https://orbit.dtu.dk/en/publications/364f9bb6-e3c0-4102-90ca-6b02029eeb3f",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://orbit.dtu.dk/en/publications/364f9bb6-e3c0-4102-90ca-6b02029eeb3f",
       "label": "Repository"
     }
   },
@@ -543,6 +764,10 @@
       "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2021.121570",
       "landing": "https://doi.org/10.1016/j.ijheatmasstransfer.2021.121570",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2021.121570",
+      "label": "Open access"
     }
   },
   "Falck2021": {
@@ -551,6 +776,10 @@
     "oa": {
       "url": "https://joss.theoj.org/papers/10.21105/joss.02809.pdf",
       "landing": "https://joss.theoj.org/papers/10.21105/joss.02809.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://joss.theoj.org/papers/10.21105/joss.02809.pdf",
       "label": "Open access"
     }
   },
@@ -561,6 +790,10 @@
       "url": "https://doi.org/10.3390/aerospace7100152",
       "landing": "https://doi.org/10.3390/aerospace7100152",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.3390/aerospace7100152",
+      "label": "Open access"
     }
   },
   "Sgueglia2020": {
@@ -569,6 +802,10 @@
     "oa": {
       "url": "https://hal.science/hal-02901428",
       "landing": "https://hal.science/hal-02901428",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hal.science/hal-02901428",
       "label": "Repository"
     }
   },
@@ -579,6 +816,10 @@
       "url": "https://doi.org/10.1016/j.compstruc.2020.106265",
       "landing": "https://doi.org/10.1016/j.compstruc.2020.106265",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.1016/j.compstruc.2020.106265",
+      "label": "Open access"
     }
   },
   "Madsen2019a": {
@@ -588,6 +829,10 @@
       "url": "https://orbit.dtu.dk/en/publications/ecd2f4a6-11d4-408d-bc31-f70db5b9b518",
       "landing": "https://orbit.dtu.dk/en/publications/ecd2f4a6-11d4-408d-bc31-f70db5b9b518",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://orbit.dtu.dk/en/publications/ecd2f4a6-11d4-408d-bc31-f70db5b9b518",
+      "label": "Repository"
     }
   },
   "Hendricks2019": {
@@ -596,6 +841,10 @@
     "oa": {
       "url": "https://www.mdpi.com/2226-4310/6/8/87/pdf?version=1565257450",
       "landing": "https://www.mdpi.com/2226-4310/6/8/87/pdf?version=1565257450",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://www.mdpi.com/2226-4310/6/8/87/pdf?version=1565257450",
       "label": "Open access"
     }
   },
@@ -611,12 +860,20 @@
       "url": "https://link.springer.com/content/pdf/10.1007/s00158-019-02211-z.pdf",
       "landing": "https://link.springer.com/content/pdf/10.1007/s00158-019-02211-z.pdf",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s00158-019-02211-z.pdf",
+      "label": "Open access"
     }
   },
   "GrayBLIOpt2018": {
     "openalex": "https://openalex.org/W2899428095",
     "doi": "10.1017/aer.2018.120",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Gray2019b.html",
+      "label": "MDO Lab"
+    }
   },
   "GrayBLI2018": {
     "openalex": "https://openalex.org/W2781520492",
@@ -624,6 +881,10 @@
     "oa": {
       "url": "https://hdl.handle.net/2027.42/143109",
       "landing": "https://hdl.handle.net/2027.42/143109",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/143109",
       "label": "Repository"
     }
   },
@@ -633,6 +894,10 @@
     "oa": {
       "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/143118/1/1.B36215.pdf",
       "landing": "http://deepblue.lib.umich.edu/bitstream/2027.42/143118/1/1.B36215.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/143118/1/1.B36215.pdf",
       "label": "Repository"
     }
   },
@@ -649,7 +914,11 @@
   "Adler2022d": {
     "openalex": "https://openalex.org/W4312176339",
     "doi": "10.2514/1.c037096",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Adler2023b.html",
+      "label": "MDO Lab"
+    }
   },
   "Hwang2014b": {
     "openalex": "https://openalex.org/W1990910870",
@@ -658,17 +927,29 @@
       "url": "http://hdl.handle.net/2027.42/140669",
       "landing": "http://hdl.handle.net/2027.42/140669",
       "label": "Repository"
+    },
+    "final": {
+      "url": "http://hdl.handle.net/2027.42/140669",
+      "label": "Repository"
     }
   },
   "Hwang2019a": {
     "openalex": "https://openalex.org/W2914708384",
     "doi": "10.2514/1.c035082",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Hwang2019a.html",
+      "label": "MDO Lab"
+    }
   },
   "Jasa2018a-2": {
     "openalex": "https://openalex.org/W2786521641",
     "doi": "10.1007/s00158-018-1912-8",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Jasa2018a.html",
+      "label": "MDO Lab"
+    }
   },
   "Yildirim2022a-2": {
     "openalex": "https://openalex.org/W4210960176",
@@ -682,6 +963,10 @@
       "url": "https://hdl.handle.net/2027.42/171375",
       "landing": "https://hdl.handle.net/2027.42/171375",
       "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/171375",
+      "label": "Repository"
     }
   },
   "Brelje2020": {
@@ -690,6 +975,10 @@
     "oa": {
       "url": "https://hdl.handle.net/2027.42/169658",
       "landing": "https://hdl.handle.net/2027.42/169658",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/169658",
       "label": "Repository"
     }
   },
@@ -700,6 +989,10 @@
       "url": "https://doi.org/10.11581/dtu:00000068",
       "landing": "https://doi.org/10.11581/dtu:00000068",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.11581/dtu:00000068",
+      "label": "Open access"
     }
   },
   "JasaThesis2020": {
@@ -708,6 +1001,10 @@
     "oa": {
       "url": "https://hdl.handle.net/2027.42/155269",
       "landing": "https://hdl.handle.net/2027.42/155269",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/155269",
       "label": "Repository"
     }
   },
@@ -718,6 +1015,10 @@
       "url": "http://hdl.handle.net/1853/58212",
       "landing": "http://hdl.handle.net/1853/58212",
       "label": "Repository"
+    },
+    "final": {
+      "url": "http://hdl.handle.net/1853/58212",
+      "label": "Repository"
     }
   },
   "hwang2017reconfigurable": {
@@ -726,6 +1027,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/api/citations/20170011291/downloads/20170011291.pdf",
       "landing": "https://ntrs.nasa.gov/api/citations/20170011291/downloads/20170011291.pdf",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20170011291/downloads/20170011291.pdf",
       "label": "NASA NTRS"
     }
   },
@@ -736,35 +1041,29 @@
       "url": "https://ntrs.nasa.gov/citations/20200000233",
       "landing": "https://ntrs.nasa.gov/citations/20200000233",
       "label": "NASA NTRS"
-    }
-  },
-  "Yildirim2022b": {
-    "openalex": null,
-    "doi": null,
-    "oa": {
-      "url": "https://ntrs.nasa.gov/citations/20220009355",
-      "landing": "https://ntrs.nasa.gov/citations/20220009355",
-      "label": "NASA NTRS"
-    }
-  },
-  "Gray2020BLI": {
-    "openalex": "https://openalex.org/W3043179231",
-    "doi": "10.2514/1.c035845",
-    "oa": {
-      "url": "https://ntrs.nasa.gov/citations/16944124900765",
-      "landing": "https://ntrs.nasa.gov/citations/16944124900765",
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20200000233",
       "label": "NASA NTRS"
     }
   },
   "Sebastian2026": {
     "openalex": "https://openalex.org/W7163519303",
     "doi": "10.2514/6.2026-4539",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Sebastian2026.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2026": {
     "openalex": "https://openalex.org/W7126055590",
     "doi": "10.2514/6.2026-1302",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2026a.html",
+      "label": "MDO Lab"
+    }
   },
   "Zoppelt2026": {
     "openalex": "https://openalex.org/W7125956587",
@@ -783,6 +1082,10 @@
       "url": "https://link.springer.com/content/pdf/10.1007/s00158-025-04181-x.pdf",
       "landing": "https://link.springer.com/content/pdf/10.1007/s00158-025-04181-x.pdf",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s00158-025-04181-x.pdf",
+      "label": "Open access"
     }
   },
   "Farshidfar2025": {
@@ -791,6 +1094,10 @@
     "oa": {
       "url": "https://www.researchsquare.com/article/rs-8123081/latest.pdf",
       "landing": "https://www.researchsquare.com/article/rs-8123081/latest.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://www.researchsquare.com/article/rs-8123081/latest.pdf",
       "label": "Open access"
     }
   },
@@ -801,17 +1108,29 @@
       "url": "https://link.springer.com/content/pdf/10.1007/s11012-025-01969-5.pdf",
       "landing": "https://link.springer.com/content/pdf/10.1007/s11012-025-01969-5.pdf",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s11012-025-01969-5.pdf",
+      "label": "Open access"
     }
   },
   "Abdul-Kaiyoom2025": {
     "openalex": "https://openalex.org/W4411289638",
     "doi": "10.1007/s11081-025-09976-x",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Abdul-Kaiyoom2025a.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2025": {
     "openalex": "https://openalex.org/W4409321120",
     "doi": "10.1007/s11081-025-09965-0",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2025b.html",
+      "label": "MDO Lab"
+    }
   },
   "Zhao2025": {
     "openalex": "https://openalex.org/W4408456174",
@@ -819,6 +1138,10 @@
     "oa": {
       "url": "https://arxiv.org/pdf/2410.02225",
       "landing": "https://arxiv.org/pdf/2410.02225",
+      "label": "arXiv"
+    },
+    "final": {
+      "url": "https://arxiv.org/pdf/2410.02225",
       "label": "arXiv"
     }
   },
@@ -829,6 +1152,10 @@
       "url": "https://ntrs.nasa.gov/citations/20240015364",
       "landing": "https://ntrs.nasa.gov/citations/20240015364",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20240015364",
+      "label": "NASA NTRS"
     }
   },
   "Jacobson2025": {
@@ -838,17 +1165,29 @@
       "url": "https://ntrs.nasa.gov/citations/20240014293",
       "landing": "https://ntrs.nasa.gov/citations/20240014293",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20240014293",
+      "label": "NASA NTRS"
     }
   },
   "Yildirim2025": {
     "openalex": "https://openalex.org/W4406184646",
     "doi": "10.1007/s00158-024-03900-0",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Yildirim2025.html",
+      "label": "MDO Lab"
+    }
   },
   "Jiang2025": {
     "openalex": "https://openalex.org/W4401633992",
     "doi": "10.1109/tcst.2024.3440249",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Jiang2024.html",
+      "label": "MDO Lab"
+    }
   },
   "Gratz2024": {
     "openalex": "https://openalex.org/W4402687743",
@@ -856,6 +1195,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/citations/20230015940",
       "landing": "https://ntrs.nasa.gov/citations/20230015940",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20230015940",
       "label": "NASA NTRS"
     }
   },
@@ -866,6 +1209,10 @@
       "url": "https://arxiv.org/pdf/2407.00185",
       "landing": "https://arxiv.org/pdf/2407.00185",
       "label": "arXiv"
+    },
+    "final": {
+      "url": "https://arxiv.org/pdf/2407.00185",
+      "label": "arXiv"
     }
   },
   "Zhao2024b": {
@@ -874,6 +1221,10 @@
     "oa": {
       "url": "https://arxiv.org/pdf/2308.03781",
       "landing": "https://arxiv.org/pdf/2308.03781",
+      "label": "arXiv"
+    },
+    "final": {
+      "url": "https://arxiv.org/pdf/2308.03781",
       "label": "arXiv"
     }
   },
@@ -899,6 +1250,10 @@
       "url": "https://www.osti.gov/servlets/purl/2222415",
       "landing": "https://www.osti.gov/servlets/purl/2222415",
       "label": "OSTI"
+    },
+    "final": {
+      "url": "https://www.osti.gov/servlets/purl/2222415",
+      "label": "OSTI"
     }
   },
   "Chapman2023": {
@@ -912,6 +1267,10 @@
     "oa": {
       "url": "https://www.osti.gov/biblio/1975992",
       "landing": "https://www.osti.gov/biblio/1975992",
+      "label": "OSTI"
+    },
+    "final": {
+      "url": "https://www.osti.gov/biblio/1975992",
       "label": "OSTI"
     }
   },
@@ -927,67 +1286,119 @@
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7259484",
       "landing": "https://www.ncbi.nlm.nih.gov/pmc/articles/7259484",
       "label": "Open access"
+    },
+    "final": {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7259484",
+      "label": "Open access"
     }
   },
   "Adler2025": {
     "openalex": "https://openalex.org/W4402307888",
     "doi": "10.1115/1.4066438",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Adler2025.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2025a": {
     "openalex": "https://openalex.org/W4407302741",
     "doi": "10.2514/1.j063976",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2025a.html",
+      "label": "MDO Lab"
+    }
   },
   "AGray2025a": {
     "openalex": "https://openalex.org/W4407388631",
     "doi": "10.2514/6.2025-2813",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/AGray2025a.html",
+      "label": "MDO Lab"
+    }
   },
   "AGray2024a": {
     "openalex": "https://openalex.org/W4391300602",
     "doi": "10.2514/6.2024-2775",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/AGray2024a.html",
+      "label": "MDO Lab"
+    }
   },
   "Hajdik2024a": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Hajdik2024a.html",
+      "label": "MDO Lab"
+    }
   },
   "Martins2024": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Martins2024.html",
+      "label": "MDO Lab"
+    }
   },
   "Lamkin2022": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Lamkin2022.html",
+      "label": "MDO Lab"
+    }
   },
   "AGray2026b": {
     "openalex": "https://openalex.org/W7126066168",
     "doi": "10.2514/6.2026-1010",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Silva2026.html",
+      "label": "MDO Lab"
+    }
   },
   "Bakhshi2025": {
     "openalex": "https://openalex.org/W4412486431",
     "doi": "10.2514/6.2025-3626",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Bakhshi2025.html",
+      "label": "MDO Lab"
+    }
   },
   "Abdul-Kaiyoom2024": {
     "openalex": null,
     "doi": null,
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Abdul-Kaiyoom2024.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2024a": {
     "openalex": "https://openalex.org/W4391328603",
     "doi": "10.2514/6.2024-2231",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2024a.html",
+      "label": "MDO Lab"
+    }
   },
   "Kaneko2024b": {
     "openalex": "https://openalex.org/W4402787911",
     "doi": "10.1016/j.ast.2024.109617",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Kaneko2024b.html",
+      "label": "MDO Lab"
+    }
   },
   "Thelen2026": {
     "openalex": "https://openalex.org/W7125925162",
@@ -995,6 +1406,10 @@
     "oa": {
       "url": "https://ntrs.nasa.gov/citations/20250011574",
       "landing": "https://ntrs.nasa.gov/citations/20250011574",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20250011574",
       "label": "NASA NTRS"
     }
   },
@@ -1005,6 +1420,10 @@
       "url": "https://ntrs.nasa.gov/citations/20230016631",
       "landing": "https://ntrs.nasa.gov/citations/20230016631",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20230016631",
+      "label": "NASA NTRS"
     }
   },
   "Lyons2023": {
@@ -1014,6 +1433,81 @@
       "url": "https://ntrs.nasa.gov/citations/20230006451",
       "landing": "https://ntrs.nasa.gov/citations/20230006451",
       "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20230006451",
+      "label": "NASA NTRS"
+    }
+  },
+  "Chin_2020": {
+    "openalex": "https://openalex.org/W3055858039",
+    "doi": "10.2514/6.2020-3567",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20205004497",
+      "landing": "https://ntrs.nasa.gov/citations/20205004497",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20205004497",
+      "label": "NASA NTRS"
+    }
+  },
+  "Thacker2019": {
+    "openalex": "https://openalex.org/W2951069033",
+    "doi": "10.2514/6.2019-2984",
+    "oa": {
+      "url": "http://hdl.handle.net/2060/20190026571",
+      "landing": "http://hdl.handle.net/2060/20190026571",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "http://hdl.handle.net/2060/20190026571",
+      "label": "Repository"
+    }
+  },
+  "falck_dymos_2019": {
+    "openalex": "https://openalex.org/W2909512818",
+    "doi": "10.2514/6.2019-0976",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20190002793",
+      "landing": "https://ntrs.nasa.gov/citations/20190002793",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20190002793",
+      "label": "NASA NTRS"
+    }
+  },
+  "Yildirim2022b": {
+    "openalex": null,
+    "doi": null,
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20220009355",
+      "landing": "https://ntrs.nasa.gov/citations/20220009355",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20220009355",
+      "label": "NASA NTRS"
+    }
+  },
+  "Gray2020BLI": {
+    "openalex": "https://openalex.org/W3043179231",
+    "doi": "10.2514/1.c035845",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/16944124900765",
+      "landing": "https://ntrs.nasa.gov/citations/16944124900765",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/16944124900765",
+      "label": "NASA NTRS"
+    }
+  },
+  "Exalto2024": {
+    "final": {
+      "url": "https://mdolab.engin.umich.edu/bibliography/Exalto2024.html",
+      "label": "MDO Lab"
     }
   }
 }
