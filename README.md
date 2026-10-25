@@ -25,7 +25,7 @@ Source of the [OpenMDAO](https://openmdao.org) website, a static site built with
 
 Each paper gets a badge for its kind (journal, conference, thesis, dissertation) from its BibTeX entry type. The page can be filtered by badge, and the selection is kept in the URL (`?badges=journal,conference`). Further badge groups, such as subject matter, can be added to the `groups` list in `publications.astro` and to each entry's `badges` array.
 
-For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arXiv, OSTI, MDO Lab, university repositories, open-access journals) and checks that the link is reachable. Resolved links are remembered in `scripts/data/oa-cache.json`. No PDFs are stored in this repository. Fix individual entries in `scripts/data/overrides.json`:
+For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arXiv, OSTI, university repositories, open-access journals) and checks that the link is reachable. As a last resort it uses the publication lists of the MDO Lab (Michigan), BYU FLOW Lab and RPI Optimal Design Lab, which are scraped once into `scripts/data/group-index.json` (`--refresh` rebuilds it). Resolved links are remembered in `scripts/data/oa-cache.json`. No PDFs are stored in this repository. Fix individual entries in `scripts/data/overrides.json`:
 
     { "<bibkey>": { "url": "https://...", "label": "Author copy" } }   // set a link
     { "<bibkey>": { "url": null } }                                   // force no free link

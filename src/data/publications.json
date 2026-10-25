@@ -1227,7 +1227,10 @@
   "pages": "",
   "doi": "10.2514/6.2023-4342",
   "bibUrl": "http://openmdao.org/wp-content/uploads/2023/08/babcock2023_multidisciplinary_design_optimization.pdf",
-  "openAccess": null,
+  "openAccess": {
+   "url": "https://www.dropbox.com/scl/fi/wleki8nvuy8eaw0b07pju/Babcock_McKeever_Hicken_MDO_of_electric_motor_consider_thermal_AIAA-2023-4342.pdf?rlkey=cm0ha1qkfgo8a2m9ds4ymjya7&st=7mx25jgj&dl=0",
+   "label": "RPI Optimal Design Lab"
+  },
   "doiUrl": "https://doi.org/10.2514/6.2023-4342"
  },
  {
@@ -2780,7 +2783,10 @@
   "pages": "",
   "doi": "10.2514/6.2018-1384",
   "bibUrl": "http://openmdao.org/pubs/hwang_electric_ctol_mdo.pdf",
-  "openAccess": null,
+  "openAccess": {
+   "url": "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=3088&context=facpub",
+   "label": "BYU FLOW Lab"
+  },
   "doiUrl": "https://doi.org/10.2514/6.2018-1384"
  },
  {

@@ -3,7 +3,7 @@
 // legal copies of each paper (arXiv, NASA NTRS, OSTI, university repositories,
 // open-access journals) through the OpenAlex API. Lookups are cached in
 // scripts/data/oa-cache.json so reruns are cheap and offline-friendly.
-// Papers from the MDO Lab (University of Michigan) bibliography are linked to their MDO Lab page when no other free copy is found.
+// Research-group publication lists (MDO Lab, BYU FLOW Lab, RPI Optimal Design Lab) are the last fallback for a free copy.
 // Manual fixes go in scripts/data/overrides.json: { "<bibkey>": { "url": "...", "label": "..." } | { "url": null } }
 // Entries with a verified link (cache[key].final) are not touched on reruns; only entries without a link are looked up again.
 // Usage: node scripts/build-publications.mjs [--recheck] [--refresh]
@@ -23,7 +23,7 @@ const refresh = process.argv.includes('--refresh');
 const recheck = refresh || process.argv.includes('--recheck');
 const CONCURRENCY = 6;
 
-const MDOLAB_FILE = path.join(DATA, 'mdolab-index.json');
+const GROUP_FILE = path.join(DATA, 'group-index.json');
 
 const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')) : {};
 const overrides = fs.existsSync(OVERRIDES_FILE) ? JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8')) : {};
@@ -118,33 +118,94 @@ function bestLocation(work) {
   return cands[0] ?? null;
 }
 
-// Index of https://mdolab.engin.umich.edu/publications: DOI/title -> bibliography page, for entries that list a PDF.
-async function mdolabIndex() {
-  if (!refresh && fs.existsSync(MDOLAB_FILE)) return JSON.parse(fs.readFileSync(MDOLAB_FILE, 'utf8'));
-  const res = await fetch('https://mdolab.engin.umich.edu/publications', {
-    headers: { 'User-Agent': 'openmdao-site-build (https://openmdao.github.io)' },
-    signal: AbortSignal.timeout(60000),
-  });
-  if (!res.ok) return { byDoi: {}, byTitle: {} };
-  const html = await res.text();
-  const index = { byDoi: {}, byTitle: {} };
-  for (const block of html.split('<li><!-- Citation -->').slice(1)) {
-    if (!block.includes('>PDF</a>')) continue;
-    const key = /@\w+\{([^,]+),/.exec(block)?.[1];
-    const title = /title = \{([^\n]*)\},\n/.exec(block)?.[1];
-    const doi = /doi = \{([^}]*)\}/.exec(block)?.[1];
-    if (!key) continue;
-    const url = `https://mdolab.engin.umich.edu/bibliography/${key}.html`;
-    if (doi) index.byDoi[normDoi(doi).toLowerCase()] = url;
-    if (title) index.byTitle[norm(title)] = url;
+// Research-group publication lists that host or link author copies. Each parser returns { title, doi, url } for papers with a copy.
+const decodeEntities = (t) =>
+  t
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'");
+const stripTags = (t) => decodeEntities(t.replace(/<[^>]+>/g, ' '));
+const GROUP_SOURCES = [
+  {
+    name: 'MDO Lab',
+    page: 'https://mdolab.engin.umich.edu/publications',
+    parse(html) {
+      const out = [];
+      for (const block of html.split('<li><!-- Citation -->').slice(1)) {
+        if (!block.includes('>PDF</a>')) continue;
+        const key = /@\w+\{([^,]+),/.exec(block)?.[1];
+        if (!key) continue;
+        out.push({
+          title: /title = \{([^\n]*)\},\n/.exec(block)?.[1],
+          doi: /doi = \{([^}]*)\}/.exec(block)?.[1],
+          url: `https://mdolab.engin.umich.edu/bibliography/${key}.html`,
+        });
+      }
+      return out;
+    },
+  },
+  {
+    name: 'BYU FLOW Lab',
+    page: 'https://flow.byu.edu/publications/',
+    parse(html) {
+      const out = [];
+      for (const block of html.split('<li><span id=').slice(1)) {
+        const pdf = /<a href="([^"]*)">\[PDF\]/.exec(block)?.[1];
+        // many [PDF] links just point back at the DOI; those are not a free copy
+        if (!pdf || /doi\.org/.test(pdf)) continue;
+        out.push({
+          title: /title = \{([\s\S]*?)\},?\n/.exec(block)?.[1],
+          doi: /doi = \{([^}]*)\}/.exec(block)?.[1],
+          url: decodeEntities(pdf),
+        });
+      }
+      return out;
+    },
+  },
+  {
+    name: 'RPI Optimal Design Lab',
+    page: 'http://www.optimaldesignlab.com/publications/',
+    parse(html) {
+      const out = [];
+      for (const m of html.matchAll(/<a href="([^"]+)"[^>]*>\s*[“"]([\s\S]*?)[,”"]*\s*<\/a>/g)) {
+        if (/dropbox/.test(m[1]) || /\.pdf(\?|$)/.test(m[1]))
+          out.push({ title: stripTags(m[2]), url: decodeEntities(m[1]) });
+      }
+      return out;
+    },
+  },
+];
+
+// DOI/title -> copy, per group; cached in scripts/data/group-index.json (--refresh rebuilds it).
+async function groupIndex() {
+  if (!refresh && fs.existsSync(GROUP_FILE)) return JSON.parse(fs.readFileSync(GROUP_FILE, 'utf8'));
+  const index = {};
+  for (const src of GROUP_SOURCES) {
+    index[src.name] = { byDoi: {}, byTitle: {} };
+    try {
+      const res = await fetch(src.page, {
+        headers: { 'User-Agent': 'openmdao-site-build (https://openmdao.github.io)' },
+        signal: AbortSignal.timeout(60000),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      for (const { title, doi, url } of src.parse(await res.text())) {
+        if (doi) index[src.name].byDoi[normDoi(doi).toLowerCase()] = url;
+        if (title) index[src.name].byTitle[norm(title)] = url;
+      }
+    } catch (err) {
+      console.warn(`could not read ${src.name} publications: ${err.message}`);
+    }
   }
-  fs.writeFileSync(MDOLAB_FILE, JSON.stringify(index, null, 1));
+  fs.writeFileSync(GROUP_FILE, JSON.stringify(index, null, 1));
   return index;
 }
-const mdolab = await mdolabIndex();
-const mdolabCopy = (e) => {
-  const url = (isDoi(e.doi) && mdolab.byDoi[e.doi.toLowerCase()]) || mdolab.byTitle[norm(e.title)];
-  return url ? { url, landing: url, label: 'MDO Lab' } : null;
+const groups = await groupIndex();
+const groupCopy = (e) => {
+  for (const [label, idx] of Object.entries(groups)) {
+    const url = (isDoi(e.doi) && idx.byDoi[e.doi.toLowerCase()]) || idx.byTitle[norm(e.title)];
+    if (url) return { url, landing: url, label };
+  }
+  return null;
 };
 
 async function lookup(entry, force = false) {
@@ -323,10 +384,10 @@ async function resolve(e) {
     ) {
       oa = { url: e.bibUrl, landing: e.bibUrl, label: describe(e.bibUrl).label };
     }
-    if (!oa) oa = mdolabCopy(e);
+    if (!oa) oa = groupCopy(e);
     if (oa && !(await reachable(oa.url))) {
       console.warn(`\nunreachable, dropping: ${e.key} ${oa.url}`);
-      oa = mdolabCopy(e);
+      oa = groupCopy(e);
     }
     e.openAccess = toOpenAccess(oa);
   }

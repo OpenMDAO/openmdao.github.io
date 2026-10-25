@@ -2,7 +2,11 @@
   "Babcock2023": {
     "openalex": "https://openalex.org/W4379877572",
     "doi": "10.2514/6.2023-4342",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://www.dropbox.com/scl/fi/wleki8nvuy8eaw0b07pju/Babcock_McKeever_Hicken_MDO_of_electric_motor_consider_thermal_AIAA-2023-4342.pdf?rlkey=cm0ha1qkfgo8a2m9ds4ymjya7&st=7mx25jgj&dl=0",
+      "label": "RPI Optimal Design Lab"
+    }
   },
   "Pacini2021": {
     "openalex": "https://openalex.org/W3184336594",
@@ -314,7 +318,11 @@
   "hwang_ctol_mdo_2018": {
     "openalex": "https://openalex.org/W2782040037",
     "doi": "10.2514/6.2018-1384",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=3088&context=facpub",
+      "label": "BYU FLOW Lab"
+    }
   },
   "chung2018a": {
     "openalex": "https://openalex.org/W2782136146",
