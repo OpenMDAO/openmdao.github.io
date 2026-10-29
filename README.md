@@ -2,6 +2,26 @@
 
 Source of the [OpenMDAO](https://openmdao.org) website, a static site built with [Astro](https://astro.build) and the [AstroWind](https://github.com/arthelokyo/astrowind) template, deployed to GitHub Pages.
 
+## Suggest a publication
+
+If a paper, thesis or conference paper used OpenMDAO and is missing from the [publications page](https://openmdao.github.io/publications/), anyone with a GitHub account can add it:
+
+1. Open the [New publication form](https://github.com/OpenMDAO/openmdao.github.io/issues/new?template=new-publication.yml).
+2. Get a BibTeX entry for the paper. The publisher's page, Google Scholar ("Cite" then "BibTeX") and Zotero all export one.
+3. Paste that single entry into the **BibTeX entry** box and submit the issue.
+
+The entry must be an `@article`, `@inproceedings`, `@phdthesis` or `@mastersthesis` with `author`, `title`, `year` and the venue (`journal`, `booktitle` or `school`). Adding the `doi` is strongly recommended, because it lets the site find a free copy of the paper. If you know a legal free copy (author version, institutional repository, arXiv, NASA NTRS), put its link in `url` or `pdf`. For example:
+
+    @article{Smith2026,
+      author = {Jane Q. Smith and John Doe},
+      title = {Gradient-Based Design of a Hybrid-Electric Aircraft with OpenMDAO},
+      journal = {Journal of Aircraft},
+      year = {2026},
+      doi = {10.2514/1.C037000}
+    }
+
+A bot checks the entry within a minute or so. If something is wrong, for example a missing field, a typo in the DOI, a link that does not load or a paper that is already listed, it comments on your issue with what to fix. Edit the issue to correct it and the check runs again. When the entry passes, the bot opens a pull request for a maintainer to review, and the paper appears on the website once that is merged. [Adding a publication](#adding-a-publication) below describes what happens behind the scenes.
+
 ## Development
 
     npm install
