@@ -12,10 +12,10 @@ body:
 
         **Required fields**
 
-        - `author`: `Given Family and Given Family`
+        - `author`: list multiple authors as `First Last and First Last`
         - `title`
         - `year`: four digits
-        - the venue: `journal` for an article, `booktitle` for a conference paper, `school` for a thesis
+        - venue: `journal` for an article, `booktitle` for a conference paper, `school` for a thesis
 
         **Recommended fields**
 
@@ -25,7 +25,7 @@ body:
 
         **Optional fields**
 
-        - `url` or `pdf`: a link to a free, legal copy (author version, institutional repository, arXiv, NASA NTRS, open-access journal). We look for a free copy ourselves first and use yours only if we find none. Links to ResearchGate, Academia.edu and the old openmdao.org site are ignored.
+        - `url` or `pdf`: a link to a free, legal copy (author version, institutional repository, arXiv, NASA NTRS, open-access journal). If you give one and it loads, the page links to it. Links to ResearchGate and Academia.edu are not used, because reading the paper there requires an account.
 
         The citation key (the `Smith2026` in `@article{Smith2026,`) must be new. Most BibTeX exports from publisher sites, Google Scholar and Zotero work as they are.
   - type: textarea

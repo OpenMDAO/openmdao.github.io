@@ -1330,8 +1330,8 @@
   "doi": "",
   "bibUrl": "https://www.icas.org/ICAS_ARCHIVE/ICAS2022/data/papers/ICAS2022_0593_paper.pdf",
   "openAccess": {
-   "url": "https://mdolab.engin.umich.edu/bibliography/Fouda2022.html",
-   "label": "MDO Lab"
+   "url": "https://www.icas.org/ICAS_ARCHIVE/ICAS2022/data/papers/ICAS2022_0593_paper.pdf",
+   "label": "Full text"
   },
   "doiUrl": null
  },
@@ -1380,8 +1380,8 @@
   "doi": "",
   "bibUrl": "https://www.iccfd.org/iccfd11/assets/pdf/papers/ICCFD11_Paper-0702.pdf",
   "openAccess": {
-   "url": "https://ntrs.nasa.gov/citations/20220009355",
-   "label": "NASA NTRS"
+   "url": "https://www.iccfd.org/iccfd11/assets/pdf/papers/ICCFD11_Paper-0702.pdf",
+   "label": "Full text"
   },
   "doiUrl": null
  },
@@ -1456,7 +1456,7 @@
   "doi": "10.3390/aerospace9050243",
   "bibUrl": "https://www.mdpi.com/2226-4310/9/5/243/pdf?version=1650976248",
   "openAccess": {
-   "url": "https://www.mdpi.com/2226-4310/9/5/243/pdf?version=1651740770",
+   "url": "https://www.mdpi.com/2226-4310/9/5/243/pdf?version=1650976248",
    "label": "Open access"
   },
   "doiUrl": "https://doi.org/10.3390/aerospace9050243"
@@ -1480,8 +1480,8 @@
   "doi": "10.2514/6.2022-0382",
   "bibUrl": "http://websites.umich.edu/~mdolaboratory/pdf/Adler2022a.pdf",
   "openAccess": {
-   "url": "https://mdolab.engin.umich.edu/bibliography/Adler2022a.html",
-   "label": "MDO Lab"
+   "url": "http://websites.umich.edu/~mdolaboratory/pdf/Adler2022a.pdf",
+   "label": "Full text"
   },
   "doiUrl": "https://doi.org/10.2514/6.2022-0382"
  },
@@ -1638,7 +1638,7 @@
   "doi": "10.5194/wes-2021-115",
   "bibUrl": "https://wes.copernicus.org/preprints/wes-2021-115/wes-2021-115.pdf",
   "openAccess": {
-   "url": "https://orbit.dtu.dk/en/publications/364f9bb6-e3c0-4102-90ca-6b02029eeb3f",
+   "url": "https://wes.copernicus.org/preprints/wes-2021-115/wes-2021-115.pdf",
    "label": "Repository"
   },
   "doiUrl": "https://doi.org/10.5194/wes-2021-115"
@@ -1712,7 +1712,7 @@
   "doi": "10.7302/2703",
   "bibUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/169658/bbrelje_1.pdf?sequence=1&isAllowed=y",
   "openAccess": {
-   "url": "https://hdl.handle.net/2027.42/169658",
+   "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/169658/bbrelje_1.pdf?sequence=1&isAllowed=y",
    "label": "Repository"
   },
   "doiUrl": "https://doi.org/10.7302/2703"
@@ -1761,7 +1761,7 @@
   "doi": "10.7302/3887",
   "bibUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/171375/anily_1.pdf",
   "openAccess": {
-   "url": "https://hdl.handle.net/2027.42/171375",
+   "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/171375/anily_1.pdf",
    "label": "Repository"
   },
   "doiUrl": "https://doi.org/10.7302/3887"
@@ -1912,8 +1912,8 @@
   "doi": "10.11581/dtu:00000068",
   "bibUrl": "https://orbit.dtu.dk/files/212755952/Thesis.pdf",
   "openAccess": {
-   "url": "https://doi.org/10.11581/dtu:00000068",
-   "label": "Open access"
+   "url": "https://orbit.dtu.dk/files/212755952/Thesis.pdf",
+   "label": "Repository"
   },
   "doiUrl": "https://doi.org/10.11581/dtu:00000068"
  },
@@ -1938,7 +1938,7 @@
   "doi": "10.2514/6.2020-2185",
   "bibUrl": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20200000233.pdf",
   "openAccess": {
-   "url": "https://ntrs.nasa.gov/citations/20200000233",
+   "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20200000233.pdf",
    "label": "NASA NTRS"
   },
   "doiUrl": "https://doi.org/10.2514/6.2020-2185"
@@ -2022,7 +2022,7 @@
   "doi": "10.2514/6.2020-3176",
   "bibUrl": "https://ntrs.nasa.gov/api/citations/20205002459/downloads/Aviation2020_Final.pdf",
   "openAccess": {
-   "url": "https://ntrs.nasa.gov/citations/20205002459",
+   "url": "https://ntrs.nasa.gov/api/citations/20205002459/downloads/Aviation2020_Final.pdf",
    "label": "NASA NTRS"
   },
   "doiUrl": "https://doi.org/10.2514/6.2020-3176"
@@ -2072,7 +2072,7 @@
   "doi": "10.3390/aerospace6080087",
   "bibUrl": "https://www.mdpi.com/2226-4310/6/8/87/pdf",
   "openAccess": {
-   "url": "https://www.mdpi.com/2226-4310/6/8/87/pdf?version=1565257450",
+   "url": "https://www.mdpi.com/2226-4310/6/8/87/pdf",
    "label": "Open access"
   },
   "doiUrl": "https://doi.org/10.3390/aerospace6080087"
@@ -2227,8 +2227,8 @@
   "doi": "10.1007/s00158-019-02211-z",
   "bibUrl": "https://link.springer.com/article/10.1007/s00158-019-02211-z",
   "openAccess": {
-   "url": "https://link.springer.com/content/pdf/10.1007/s00158-019-02211-z.pdf",
-   "label": "Open access"
+   "url": "https://link.springer.com/article/10.1007/s00158-019-02211-z",
+   "label": "Full text"
   },
   "doiUrl": "https://doi.org/10.1007/s00158-019-02211-z"
  },
@@ -2510,8 +2510,8 @@
   "doi": "10.5194/wes-2018-66",
   "bibUrl": "https://wes.copernicus.org/articles/4/163/2019/wes-4-163-2019.pdf",
   "openAccess": {
-   "url": "https://orbit.dtu.dk/en/publications/ecd2f4a6-11d4-408d-bc31-f70db5b9b518",
-   "label": "Repository"
+   "url": "https://wes.copernicus.org/articles/4/163/2019/wes-4-163-2019.pdf",
+   "label": "Open access"
   },
   "doiUrl": "https://doi.org/10.5194/wes-2018-66"
  },
