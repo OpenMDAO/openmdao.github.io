@@ -22,8 +22,36 @@ jobs:
       GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: prefix-dev/setup-pixi@v0.11.2
         with:
           locked: true
       - run: pixi run install
+
+      - name: Check for new or changed publications
+        id: bib
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] \
+            || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null \
+            || ! git diff --quiet "$BEFORE" HEAD -- 'scripts/data/*.bib'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild the publications data
+        if: steps.bib.outputs.changed == 'true'
+        run: pixi run publications
+
+      - name: Commit the refreshed publications data
+        if: steps.bib.outputs.changed == 'true'
+        continue-on-error: true
+        run: |
+          git add src/data/publications.json scripts/data/oa-cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update publications data"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
+
       - run: pixi run deploy

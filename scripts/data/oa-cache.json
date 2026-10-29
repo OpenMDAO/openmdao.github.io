@@ -1517,5 +1517,18 @@
       "url": "https://mdolab.engin.umich.edu/bibliography/Exalto2024.html",
       "label": "MDO Lab"
     }
+  },
+  "Jasa2019d": {
+    "openalex": "https://openalex.org/W2910683374",
+    "doi": "10.2514/6.2019-0172",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
+      "landing": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
+      "label": "Repository"
+    }
   }
 }

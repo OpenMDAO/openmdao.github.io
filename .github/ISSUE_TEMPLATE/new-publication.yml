@@ -1,0 +1,56 @@
+name: New publication
+description: Suggest a paper, thesis or conference paper that used OpenMDAO for the publications page.
+title: '[Publication]: '
+labels: [publication]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the [publications page](https://openmdao.github.io/publications/) up to date. Paste one BibTeX entry below. It is checked automatically, including that the DOI exists and that any links load. If it passes, a pull request is opened for a maintainer to review, and the entry appears on the page once that is merged. If something is wrong you will get a comment here, and you can fix it by editing this issue.
+
+        **Entry types:** `@article` (journal), `@inproceedings` (conference), `@phdthesis` (dissertation) or `@mastersthesis` (thesis). The type decides the badge shown on the page.
+
+        **Required fields**
+
+        - `author`: `Given Family and Given Family`
+        - `title`
+        - `year`: four digits
+        - the venue: `journal` for an article, `booktitle` for a conference paper, `school` for a thesis
+
+        **Recommended fields**
+
+        - `doi`: for example `10.2514/1.J061234`. It lets us find the paper and a free copy of it automatically.
+        - `month`: `jan`, `feb`, ... or the full name
+        - `volume`, `number`, `pages`
+
+        **Optional fields**
+
+        - `url` or `pdf`: a link to a free, legal copy (author version, institutional repository, arXiv, NASA NTRS, open-access journal). We look for a free copy ourselves first and use yours only if we find none. Links to ResearchGate, Academia.edu and the old openmdao.org site are ignored.
+
+        The citation key (the `Smith2026` in `@article{Smith2026,`) must be new. Most BibTeX exports from publisher sites, Google Scholar and Zotero work as they are.
+  - type: textarea
+    id: bibtex
+    attributes:
+      label: BibTeX entry
+      description: One entry only.
+      render: bibtex
+      placeholder: |
+        @article{Smith2026,
+          author = {Jane Q. Smith and John Doe},
+          title = {Gradient-Based Design of a Hybrid-Electric Aircraft with OpenMDAO},
+          journal = {Journal of Aircraft},
+          year = {2026},
+          month = mar,
+          volume = {63},
+          number = {2},
+          pages = {123--135},
+          doi = {10.2514/1.C037000},
+          url = {https://arxiv.org/abs/2601.00000}
+        }
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Optional. For example, how the paper used OpenMDAO.

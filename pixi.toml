@@ -11,8 +11,12 @@ dev = "npm run dev"
 build = "npm run build"
 preview = "npm run preview"
 check = "npm run check"
-publications = "node scripts/build-publications.mjs"
+publications = "python scripts/build_publications.py"
+add-publication = "python scripts/add_publication.py"
 deploy = { cmd = "bash scripts/deploy.sh", depends-on = ["build"] }
 
 [dependencies]
 nodejs = ">=24.16,<25"
+python = ">=3.12,<3.14"
+bibtexparser = ">=2.1"
+pylatexenc = ">=2.11,<3"
