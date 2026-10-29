@@ -12,15 +12,16 @@ Before implementing a project-specific task (Open Graph images, structured data,
 
 ## Quick Reference
 
-| Command                 | Purpose                                                       |
-| ----------------------- | ------------------------------------------------------------- |
-| `npm run dev`           | Start dev server at localhost:4321                            |
-| `npm run build`         | Production build to `./dist/`                                 |
-| `npm run preview`       | Preview production build locally                              |
-| `npm run check`         | Run astro check + ESLint + Prettier                           |
-| `npm run fix`           | Auto-fix ESLint + Prettier issues                             |
-| `pixi run publications` | Regenerate `src/data/publications.json` from the BibTeX files |
-| `pixi run deploy`       | Build, then commit `dist/` to the local `gh-pages` branch     |
+| Command                                          | Purpose                                                                        |
+| ------------------------------------------------ | ------------------------------------------------------------------------------ |
+| `npm run dev`                                    | Start dev server at localhost:4321                                             |
+| `npm run build`                                  | Production build to `./dist/`                                                  |
+| `npm run preview`                                | Preview production build locally                                               |
+| `npm run check`                                  | Run astro check + ESLint + Prettier                                            |
+| `npm run fix`                                    | Auto-fix ESLint + Prettier issues                                              |
+| `pixi run publications`                          | Regenerate `src/data/publications.json` from the BibTeX files                  |
+| `pixi run add-publication -- --body-file <file>` | Validate a BibTeX entry and append it to `scripts/data/OpenMDAO_submitted.bib` |
+| `pixi run deploy`                                | Build, then commit `dist/` to the local `gh-pages` branch                      |
 
 Each `npm run` script above also has a `pixi run` task of the same name (`dev`, `build`, `preview`, `check`) that runs it with the pinned Node.js.
 
@@ -119,6 +120,10 @@ Fonts are handled by Astro's native **Fonts API**, configured in `astro.config.t
 ## Content Security Policy
 
 Astro's native CSP is intentionally **not** enabled in this version: it is incompatible with `<ClientRouter />` view transitions (shipped on by default) and would break the arbitrary third-party scripts a template user typically adds. CSP is deferred to AstroWind v2, where the component model (and optional SSR) make it clean and opt-in.
+
+## Publication Submissions
+
+New papers arrive through the `New publication` issue form (`.github/ISSUE_TEMPLATE/new-publication.yml`). `.github/workflows/add-publication.yml` runs `scripts/add-publication.mjs` on the issue body, which only parses the BibTeX (the issue is untrusted input; never interpolate it into a shell command, pass it through an environment variable). The script also checks that the DOI resolves at doi.org and that any `url`/`pdf` link loads. A valid entry is appended to `scripts/data/OpenMDAO_submitted.bib` and the workflow opens a pull request containing only that change. Nothing is added to the site before the merge: the push to `main` runs `deploy.yml`, which (when a `scripts/data/*.bib` file changed, or on manual dispatch) runs `pixi run publications`, commits the refreshed `src/data/publications.json` and `scripts/data/oa-cache.json` back to `main`, and then deploys. The accepted entry types and required fields are defined in `scripts/add-publication.mjs` and must stay in step with what `scripts/build-publications.mjs` understands.
 
 ## Deployment
 

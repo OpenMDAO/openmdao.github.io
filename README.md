@@ -72,6 +72,17 @@ For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arX
     { "<bibkey>": { "url": "https://...", "label": "Author copy" } }   // set a link
     { "<bibkey>": { "url": null } }                                   // force no free link
 
+### Adding a publication
+
+Anyone can suggest a paper with the **New publication** issue form (Issues → New issue). It asks for one BibTeX entry and explains which fields are used. The `Add publication` workflow then:
+
+1. validates the entry (supported type, required fields, no duplicate key, DOI or title), checks that the DOI exists at doi.org and that any `url` or `pdf` link loads, and comments on the issue with anything to fix; the check runs again each time the issue is edited,
+2. appends a valid entry to `scripts/data/OpenMDAO_submitted.bib` and opens a pull request (branch `publication/issue-<n>`) that closes the issue when merged. The pull request changes only the BibTeX file.
+
+Nothing reaches the site until a maintainer merges that pull request. The push to `main` then runs the deploy workflow, which sees that a `.bib` file changed, runs `pixi run publications` (this looks up a free copy of the new paper), commits the refreshed `src/data/publications.json` and `scripts/data/oa-cache.json` back to `main`, and publishes the site. If two submissions are open at once, the second pull request conflicts after the first is merged; edit its issue (or close and reopen it) to regenerate the branch from the current `main`.
+
+The same check can be run by hand with `pixi run add-publication -- --body-file entry.bib`. The workflows need Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests" to be enabled, and `main` must allow the `github-actions` bot to push (if it cannot, the site is still deployed with the new data, but the refreshed data files are not committed).
+
 ## License
 
 Apache 2.0 for OpenMDAO content; the AstroWind template is MIT licensed (see `LICENSE.md`).
