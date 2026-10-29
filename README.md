@@ -10,7 +10,7 @@ If a paper, thesis or conference paper used OpenMDAO and is missing from the [pu
 2. Get a BibTeX entry for the paper. The publisher's page, Google Scholar ("Cite" then "BibTeX") and Zotero all export one.
 3. Paste that single entry into the **BibTeX entry** box and submit the issue.
 
-The entry must be an `@article`, `@inproceedings`, `@phdthesis` or `@mastersthesis` with `author`, `title`, `year` and the venue (`journal`, `booktitle` or `school`). Adding the `doi` is strongly recommended, because it lets the site find a free copy of the paper. If you know a legal free copy (author version, institutional repository, arXiv, NASA NTRS), put its link in `url` or `pdf`. For example:
+The entry must be an `@article`, `@inproceedings`, `@phdthesis` or `@mastersthesis` with `author`, `title`, `year` and the venue (`journal`, `booktitle` or `school`). Adding the `doi` is strongly recommended, because it lets the site find a free copy of the paper. If you know a legal free copy (author version, institutional repository, arXiv, NASA NTRS), put its link in `url` or `pdf` and the page will link to it (if the link loads). Links to ResearchGate and Academia.edu are not used, because reading a paper there requires an account. For example:
 
     @article{Smith2026,
       author = {Jane Q. Smith and John Doe},
@@ -87,7 +87,7 @@ The `id` becomes the anchor (`/#my-section`), and the header or footer can link 
 
 Each paper gets a badge for its kind (journal, conference, thesis, dissertation) from its BibTeX entry type. The page can be filtered by badge, and the selection is kept in the URL (`?badges=journal,conference`). Further badge groups, such as subject matter, can be added to the `groups` list in `publications.astro` and to each entry's `badges` array.
 
-For each paper the script looks for a free, legal copy (OpenAlex, NASA NTRS, arXiv, OSTI, university repositories, open-access journals) and checks that the link is reachable. As a last resort it uses the publication lists of the MDO Lab (Michigan), BYU FLOW Lab and RPI Optimal Design Lab, which are scraped once into `scripts/data/group-index.json` (`--refresh` rebuilds it). Resolved links are remembered in `scripts/data/oa-cache.json`. No PDFs are stored in this repository. Fix individual entries in `scripts/data/overrides.json`:
+For each paper the script uses the free copy given in the entry's `url` or `pdf` field when that link loads (links to ResearchGate and Academia.edu, which need an account, and to paywalled publisher pages are skipped). Otherwise it looks for a free, legal copy (OpenAlex, NASA NTRS, arXiv, OSTI, university repositories, open-access journals) and checks that the link is reachable. As a last resort it uses the publication lists of the MDO Lab (Michigan), BYU FLOW Lab and RPI Optimal Design Lab, which are scraped once into `scripts/data/group-index.json` (`--refresh` rebuilds it). Resolved links are remembered in `scripts/data/oa-cache.json`. No PDFs are stored in this repository. Fix individual entries in `scripts/data/overrides.json`:
 
     { "<bibkey>": { "url": "https://...", "label": "Author copy" } }   // set a link
     { "<bibkey>": { "url": null } }                                   // force no free link

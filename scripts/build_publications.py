@@ -19,7 +19,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
 
-from pubs import DATA, ROOT, check_url, fetch, is_doi, load_all, norm, norm_doi
+from pubs import ACCOUNT_REQUIRED, DATA, PAYWALLED, ROOT, check_url, fetch, is_doi, load_all, norm, norm_doi
 
 OUT = ROOT / "src/data/publications.json"
 CACHE_FILE = DATA / "oa-cache.json"
@@ -60,7 +60,7 @@ HOST_RANK = [
         "Open access",
     ),
 ]
-BAD_HOST = re.compile(r"researchgate\.net|academia\.edu|sci-hub|semanticscholar\.org/reader")
+BAD_HOST = re.compile(ACCOUNT_REQUIRED.pattern + r"|sci-hub|semanticscholar\.org/reader")
 
 
 def describe(url):
@@ -320,37 +320,41 @@ def dedupe(entries):
     return out
 
 
+def submitted_copy(e):
+    """The free copy given in the BibTeX entry's own url/pdf field, when it is usable and loads."""
+    url = e["bibUrl"]
+    # links to the previous openmdao.org site (uploaded PDFs) are not carried over
+    if not url or "openmdao.org" in url or BAD_HOST.search(url) or PAYWALLED.search(url) or check_url(url) is not None:
+        return None
+    rank, label = describe(url)
+    return {"url": url, "landing": url, "label": label if rank < 3 else "Full text"}
+
+
 def resolve(e):
     known = cache.get(e["key"], {}).get("final")
     ov = overrides.get(e["key"])
     if ov:
         # manual overrides are trusted as written
         e["openAccess"] = {"url": ov["url"], "label": ov.get("label") or "Full text"} if ov.get("url") else None
-    elif known and not RECHECK:
+    elif known and not RECHECK and (not e["bibUrl"] or known["url"] == e["bibUrl"]):
         e["openAccess"] = known
     else:
-        # entries that already have a link only get here with --recheck; the rest are looked up again
-        found = lookup(e, force=not known)
-        oa = dict(known) if known else found["oa"]
+        # the link given in the BibTeX entry wins; otherwise look one up (entries that already have a link only get here with --recheck)
+        oa = submitted_copy(e)
+        if not oa and known and not RECHECK:
+            oa = dict(known)
         if not oa:
-            oa = ntrs_fallback(e) or arxiv_fallback(e) or osti_fallback(e)
-            if oa:
-                cache[e["key"]] = {**found, "oa": oa}
-        # Only keep the bib's own pdf link when it's on a genuinely open host (not our old openmdao.org copy)
-        bib_url = e["bibUrl"]
-        if (
-            not oa
-            and bib_url
-            and "openmdao.org" not in bib_url
-            and not BAD_HOST.search(bib_url)
-            and describe(bib_url)[0] <= 2
-        ):
-            oa = {"url": bib_url, "landing": bib_url, "label": describe(bib_url)[1]}
-        if not oa:
-            oa = group_copy(e)
-        if oa and check_url(oa["url"]) is not None:
-            print(f"\nunreachable, dropping: {e['key']} {oa['url']}")
-            oa = group_copy(e)
+            found = lookup(e, force=not known)
+            oa = dict(known) if known else found["oa"]
+            if not oa:
+                oa = ntrs_fallback(e) or arxiv_fallback(e) or osti_fallback(e)
+                if oa:
+                    cache[e["key"]] = {**found, "oa": oa}
+            if not oa:
+                oa = group_copy(e)
+            if oa and check_url(oa["url"]) is not None:
+                print(f"\nunreachable, dropping: {e['key']} {oa['url']}")
+                oa = group_copy(e)
         e["openAccess"] = {"url": oa["url"], "label": oa["label"]} if oa else None
     record = dict(cache.get(e["key"], {}))
     record.pop("final", None)

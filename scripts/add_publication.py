@@ -16,7 +16,7 @@ import sys
 from datetime import date
 from urllib.parse import quote, urlparse
 
-from pubs import DATA, ROOT, VENUE_FIELD, check_url, fetch, is_doi, load_all, norm, norm_doi, parse_bibtex
+from pubs import ACCOUNT_REQUIRED, DATA, PAYWALLED, ROOT, VENUE_FIELD, check_url, fetch, is_doi, load_all, norm, norm_doi, parse_bibtex
 
 TARGET = DATA / "OpenMDAO_submitted.bib"
 MONTH_NAME = re.compile(r"^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*$", re.I)
@@ -122,7 +122,7 @@ def main() -> None:
             f"The citation key `{entry.key}` should start with a letter and use only letters, digits, `_`, `-` or `:` (for example `Smith2026`)."
         )
     if not entry.authors():
-        errors.append("Missing `author`. Use `Given Family and Given Family` form.")
+        errors.append("Missing `author`. List multiple authors as `First Last and First Last`.")
     if not entry.text("title"):
         errors.append("Missing `title`.")
     year = entry.text("year")
@@ -147,6 +147,12 @@ def main() -> None:
             errors.append(f"`{field}` must be a full https:// link.")
         elif "." not in host or re.fullmatch(r"[\d.]+", host):
             errors.append(f"`{field}` must point to a public website.")
+        elif ACCOUNT_REQUIRED.search(host):
+            warnings.append(
+                f"The `{field}` link is not used as a free copy: ResearchGate and Academia.edu need an account to read the paper."
+            )
+        elif PAYWALLED.search(host):
+            warnings.append(f"The `{field}` link is not used as a free copy: it points to a publisher page that is usually behind a paywall.")
         else:
             links.append((field, value))
 

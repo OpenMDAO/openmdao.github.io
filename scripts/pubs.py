@@ -23,6 +23,12 @@ MONTHS = [
 # Entry type -> the field that names the venue.
 VENUE_FIELD = {"article": "journal", "inproceedings": "booktitle", "phdthesis": "school", "mastersthesis": "school"}
 
+# Sites that put the full text behind a login; their links are never used as a free copy.
+ACCOUNT_REQUIRED = re.compile(r"researchgate\.net|academia\.edu")
+
+# Publisher pages that are normally behind a paywall, so a link to them is not a free copy.
+PAYWALLED = re.compile(r"(^|[/.])doi\.org|arc\.aiaa\.org|sciencedirect\.com|ieeexplore\.ieee\.org|asmedigitalcollection\.asme\.org|onlinelibrary\.wiley\.com")
+
 _latex = LatexNodes2Text()
 
 
