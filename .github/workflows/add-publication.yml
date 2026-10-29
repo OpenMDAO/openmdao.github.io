@@ -31,7 +31,6 @@ jobs:
       - uses: prefix-dev/setup-pixi@v0.11.2
         with:
           locked: true
-      - run: pixi run install
 
       - name: Validate the entry and add it to the BibTeX file
         id: add
