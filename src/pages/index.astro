@@ -7,6 +7,10 @@ import Headline from '~/components/ui/Headline.astro';
 import { Image } from 'astro:assets';
 import { getPermalink } from '~/utils/permalinks';
 
+import { Content as MoreInfo } from '~/data/home/more-info.md';
+import { Content as Cite } from '~/data/home/cite.md';
+import { Content as GettingStarted } from '~/data/home/getting-started.md';
+
 import cubesat from '~/assets/images/home/cubesat.png';
 import aerostructural from '~/assets/images/home/aerostructural.png';
 import bli from '~/assets/images/home/bli.png';
@@ -16,6 +20,9 @@ const metadata = {
   title: 'OpenMDAO — An open-source framework for efficient multidisciplinary optimization',
   ignoreTitleTemplate: true,
 };
+
+const proseClass =
+  'prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400 prose-headings:font-heading prose-headings:font-bold';
 
 const applications = [
   {
@@ -43,21 +50,6 @@ const applications = [
     href: getPermalink('/publications/#falck_electric_thermal_2017'),
   },
 ];
-
-const bibtex = `@article{Gray2019a,
-    Author = {Justin S. Gray and John T. Hwang
-              and Joaquim R. R. A. Martins
-              and Kenneth T. Moore and Bret A. Naylor},
-    Doi = {10.1007/s00158-019-02211-z},
-    Journal = {Structural and Multidisciplinary Optimization},
-    Month = {April},
-    Number = {4},
-    Pages = {1075--1104},
-    Title = {{OpenMDAO}: An open-source framework
-             for multidisciplinary design, analysis,
-             and optimization},
-    Volume = {59},
-    Year = {2019}}`;
 ---
 
 <Layout metadata={metadata}>
@@ -72,19 +64,25 @@ const bibtex = `@article{Gray2019a,
   <Features2
     id="why"
     title="Why use OpenMDAO?"
-    columns={3}
+    columns={2}
     items={[
       {
         title: 'Faster, more stable design optimization',
         icon: 'tabler:bolt',
         description:
-          'Analytic derivatives, assembled automatically across your whole model, make gradient-based optimization fast and robust.',
+          'Analytic derivatives, assembled automatically across your whole model, make gradient-based optimization faster and more robust.',
       },
       {
         title: 'Rapid development of new analysis tools',
         icon: 'tabler:puzzle',
         description:
           'Build models from small, reusable components and let OpenMDAO connect, solve and differentiate them.',
+      },
+      {
+        title: 'Couple heterogeneous differentiable models',
+        icon: 'tabler:plug-connected',
+        description:
+          'Write each model in the tool that suits it, such as JAX, Julia, Enzyme or hand-coded derivatives. OpenMDAO couples them into one model, solves the coupling and assembles the total derivatives across all of them.',
       },
       {
         title: 'Tight integration of high-fidelity analyses',
@@ -122,51 +120,16 @@ const bibtex = `@article{Gray2019a,
 
   <WidgetWrapper id="more-info">
     <Headline title="Looking for more info?" />
-    <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
-      <p>
-        Our <a href="https://openmdao.org/newdocs/">online documentation</a> is extensive, including tutorials to get started
-        with and feature docs. We have our <a href="https://github.com/openmdao/openmdao">code repository on GitHub</a>,
-        including a 2021
-        <a href="https://github.com/OpenMDAO/OpenMDAO/tree/master/roadmaps">development roadmap</a>. Our
-        <a href={getPermalink('/publications/')}>publications</a> are a great place to see how we use OpenMDAO ourselves.
-        Great introductions to community uses can be seen in the
-        <a href="https://www.youtube.com/watch?v=5dmyLGy7McM&list=PLPusXFXT29sXIwZfZf3tLs3wr1sPk7d5J"
-          >2019 OpenMDAO workshop videos on YouTube</a
-        >, or the
-        <a href="https://github.com/openmdao/revhack2020">2020 OpenMDAO reverse hackathon GitHub repo</a>. Questions,
-        announcements and ideas are discussed on
-        <a href="https://github.com/OpenMDAO/OpenMDAO/discussions">GitHub Discussions</a>. You might also check out two
-        major libraries that we develop on top of OpenMDAO:
-        <a href="https://github.com/openmdao/dymos">Dymos</a> (transient modeling and optimal control) and
-        <a href="https://github.com/openmdao/pycycle">pyCycle</a> (turbine engine cycle analysis). Both provide engineering
-        analyses with analytic derivatives.
-      </p>
-    </div>
+    <div class={proseClass}><MoreInfo /></div>
   </WidgetWrapper>
 
   <WidgetWrapper id="cite">
     <Headline title="Cite us" />
-    <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
-      <p>
-        J. S. Gray, J. T. Hwang, J. R. R. A. Martins, K. T. Moore, and B. A. Naylor, “<a
-          href="https://link.springer.com/article/10.1007/s00158-019-02211-z"
-          >OpenMDAO: An Open-Source Framework for Multidisciplinary Design, Analysis, and Optimization</a
-        >,”
-        <em>Structural and Multidisciplinary Optimization</em>, 2019.
-      </p>
-      <pre><code>{bibtex}</code></pre>
-    </div>
+    <div class={proseClass}><Cite /></div>
   </WidgetWrapper>
 
   <WidgetWrapper id="getting-started">
     <Headline title="Getting started with OpenMDAO" />
-    <div class="prose prose-lg mx-auto max-w-4xl dark:prose-invert prose-a:text-primary dark:prose-a:text-blue-400">
-      <h3>Installation instructions</h3>
-      <p>
-        From your Python environment (we recommend <a href="https://www.anaconda.com/distribution/">Anaconda</a>), just
-        type:
-      </p>
-      <pre><code>pip install 'openmdao[all]'</code></pre>
-    </div>
+    <div class={proseClass}><GettingStarted /></div>
   </WidgetWrapper>
 </Layout>
