@@ -3,16 +3,7 @@ import { getPermalink } from './utils/permalinks';
 export const headerData = {
   links: [
     { text: 'Home', href: getPermalink('/') },
-    {
-      text: 'Documentation',
-      links: [
-        { text: 'OpenMDAO 3.x', href: 'https://openmdao.org/newdocs/' },
-        { text: 'Dymos', href: getPermalink('/dymos-documentation/') },
-        { text: 'OpenMDAO 2.x Archive', href: getPermalink('/twodocs_list/') },
-        { text: 'OpenMDAO 1.x Archive', href: 'https://readthedocs.org/projects/openmdao/' },
-        { text: 'OpenMDAO 0.x Archive', href: getPermalink('/archive/') },
-      ],
-    },
+    { text: 'Documentation', href: getPermalink('/documentation/') },
     { text: 'Publications', href: getPermalink('/publications/') },
     { text: 'Discussions', href: 'https://github.com/OpenMDAO/OpenMDAO/discussions', target: '_blank' },
   ],
@@ -32,9 +23,10 @@ export const footerData = {
     {
       title: 'Documentation',
       links: [
-        { text: 'OpenMDAO 3.x', href: 'https://openmdao.org/newdocs/' },
-        { text: 'Dymos', href: getPermalink('/dymos-documentation/') },
-        { text: 'All releases', href: getPermalink('/openmdao_docs/') },
+        { text: 'OpenMDAO', href: 'https://openmdao.org/newdocs/' },
+        { text: 'Dymos', href: 'https://openmdao.github.io/dymos/' },
+        { text: 'Aviary', href: 'https://openmdao.github.io/Aviary/' },
+        { text: 'Archived documentation', href: '/documentation/#archived-documentation' },
       ],
     },
     {

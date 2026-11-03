@@ -31,6 +31,11 @@ export default defineConfig({
     '/news': 'https://github.com/OpenMDAO/OpenMDAO/discussions',
     '/blog': 'https://github.com/OpenMDAO/OpenMDAO/discussions',
     '/downloads': '/#getting-started',
+    '/docs_index': '/documentation/',
+    '/dymos-documentation': '/documentation/',
+    '/openmdao_docs': '/documentation/',
+    '/twodocs_list': '/documentation/#archived-documentation',
+    '/archive': '/documentation/#archived-documentation',
   },
 
   // Prefetch links as they enter the viewport for snappier navigations
