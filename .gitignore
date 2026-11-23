@@ -26,6 +26,10 @@ pnpm-lock.yaml
 pnpm-workspace.yaml
 
 .astro
+
+# Python
+__pycache__/
+
 # pixi environments
 .pixi/*
 !.pixi/config.toml
