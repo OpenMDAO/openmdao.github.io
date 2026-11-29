@@ -4,19 +4,20 @@ channels = ["conda-forge"]
 name = "openmdao.github.io"
 platforms = ["osx-arm64", "linux-64"]
 version = "0.1.0"
+requires-pixi = ">=0.82.1"
 
 [tasks]
-install = "npm ci"
-dev = "npm run dev"
-build = "npm run build"
-preview = "npm run preview"
-check = "npm run check"
-publications = "python scripts/build_publications.py"
-add-publication = "python scripts/add_publication.py"
-deploy = { cmd = "bash scripts/deploy.sh", depends-on = ["build"] }
+install = { cmd = "npm ci", description = "Install npm dependencies from package-lock.json" }
+dev = { cmd = "npm run dev", description = "Run the Astro dev server with hot reload" }
+build = { cmd = "npm run build", description = "Build the static site into dist/" }
+preview = { cmd = "npm run preview", description = "Preview the production build locally" }
+check = { cmd = "npm run check", description = "Run linting, formatting and type checks" }
+publications = { cmd = "python scripts/build_publications.py", description = "Rebuild src/data/publications.json by looking up free copies for each BibTeX entry" }
+add-publication = { cmd = "python scripts/add_publication.py", description = "Validate and add a new publication submitted via the issue form" }
+deploy = { cmd = "bash scripts/deploy.sh", depends-on = ["build"], description = "Build and publish the site to the gh-pages branch" }
 
 [dependencies]
-nodejs = ">=24.16,<25"
-python = ">=3.12,<3.14"
+nodejs = ">=24.22.1,<25"
+python = ">=3.12.16,<3.13 | >=3.13.18,<3.14 | >=3.14.10,<3.15 | >=3.15.2"
 bibtexparser = ">=2.1"
 pylatexenc = ">=2.11,<3"
