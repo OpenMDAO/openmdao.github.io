@@ -271,8 +271,8 @@ const persistKey = `header-${Array.from(
         applyStyles();
         document.addEventListener('scroll', this.onScroll, { passive: true });
       }
-
-      document.documentElement.classList.add('motion-safe:scroll-smooth');
+      // Anchor links jump instantly: smooth scrolling animated the long way down to a paper on
+      // the publications page.
     }
 
     disconnectedCallback() {

@@ -52,6 +52,13 @@ export const getPermalink = (slug = '', type = 'page'): string => {
     return slug;
   }
 
+  // Build the path without its #anchor or ?query and append that afterwards, so the trailing
+  // slash lands on the path ("/publications/#key"), not inside the anchor ("/publications/#key/").
+  const suffixStart = slug.search(/[?#]/);
+  if (suffixStart > 0) {
+    return getPermalink(slug.slice(0, suffixStart), type) + slug.slice(suffixStart);
+  }
+
   switch (type) {
     case 'home':
       permalink = getHomePermalink();
