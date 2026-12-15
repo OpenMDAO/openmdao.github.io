@@ -92,6 +92,23 @@ For each paper the script uses the free copy given in the entry's `url` or `pdf`
     { "<bibkey>": { "url": "https://...", "label": "Author copy" } }   // set a link
     { "<bibkey>": { "url": null } }                                   // force no free link
 
+The OpenAlex lookups work without an API key, but then share a small daily budget with everyone on the same network. Set `OPENALEX_API_KEY` (a free key from https://openalex.org/settings/api) in your shell, and as a repository secret of the same name for the deploy workflow. The key is never printed or stored.
+
+### Finding new publications
+
+    pixi run find-publications                    # search papers from last year onward, then review them
+    pixi run find-publications -- --since 2020    # or from an earlier year
+    pixi run find-publications -- --review        # continue reviewing the last list, without searching
+    pixi run find-publications -- --no-review     # only write the list
+    pixi run find-publications -- --accept <ID> [<ID> ...]   # decide without the review screen
+    pixi run find-publications -- --reject <ID> [<ID> ...]
+
+`scripts/find_publications.py` asks OpenAlex for papers that cite the OpenMDAO, Dymos, pyCycle or OpenAeroStruct papers, and for papers whose title or abstract names OpenMDAO, pyCycle, OpenAeroStruct or OpenConcept. Citing OpenMDAO is not enough: a candidate's title or abstract must name OpenMDAO or a tool built on it, so papers that mention it only in passing are left out. Names that other fields also use (Dymos, MPhys, Aviary, WISDEM) only count in papers that cite one of those papers. Papers already in the BibTeX files, or listed in `scripts/data/rejected.json`, are skipped. Without an API key each query stops at 200 results.
+
+After the search a full-screen review (`scripts/review_tui.py`, built on Python's `curses`) shows one paper at a time: its authors, venue, link and the abstract sentences that name the tool, so you can check that the paper really uses it. Papers that cite OpenMDAO but have no abstract in OpenAlex come last; press `o` to open them. Keys: `a` accept, `r` reject, `space`/`→` next, `←` back, `u` undo, `o` open the paper in the browser, `b` show the BibTeX, `↑`/`↓` scroll, `q` save and quit. Decisions are saved as you make them, so after Ctrl-C (or with `--review` later) you can carry on where you stopped.
+
+Quitting applies the decisions. Accepted papers get their generated BibTeX appended to `scripts/data/OpenMDAO_2023plus.bib`, or for older papers to the journal, conference or thesis file. Review those entries (venue names, capitalisation) before committing, then run `pixi run publications`. Rejected papers go to `scripts/data/rejected.json` so they are not suggested again; commit that file too. Undecided papers stay in the list for the next `--review`. The list is also written to `scripts/candidates/candidates.md` (not committed) for reading, and `--accept`/`--reject` take the IDs shown there (usually the DOI).
+
 ### Adding a publication
 
 Anyone can suggest a paper with the **New publication** issue form (Issues → New issue). It asks for one BibTeX entry and explains which fields are used. The `Add publication` workflow then:

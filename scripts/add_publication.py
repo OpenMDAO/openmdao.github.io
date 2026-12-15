@@ -16,7 +16,7 @@ import sys
 from datetime import date
 from urllib.parse import quote, urlparse
 
-from pubs import ACCOUNT_REQUIRED, DATA, PAYWALLED, ROOT, VENUE_FIELD, check_url, fetch, is_doi, load_all, norm, norm_doi, parse_bibtex
+from pubs import ACCOUNT_REQUIRED, DATA, FILE_SHARING, PAYWALLED, ROOT, VENUE_FIELD, check_url, fetch, is_doi, load_all, norm, norm_doi, parse_bibtex
 
 TARGET = DATA / "OpenMDAO_submitted.bib"
 MONTH_NAME = re.compile(r"^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*$", re.I)
@@ -151,6 +151,8 @@ def main() -> None:
             warnings.append(
                 f"The `{field}` link is not used as a free copy: ResearchGate and Academia.edu need an account to read the paper."
             )
+        elif FILE_SHARING.search(host):
+            warnings.append(f"The `{field}` link is not used as a free copy: file-sharing links such as Dropbox are not accepted.")
         elif PAYWALLED.search(host):
             warnings.append(f"The `{field}` link is not used as a free copy: it points to a publisher page that is usually behind a paywall.")
         else:

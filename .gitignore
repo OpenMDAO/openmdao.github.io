@@ -30,6 +30,9 @@ pnpm-workspace.yaml
 # Python
 __pycache__/
 
+# review output of scripts/find_publications.py
+scripts/candidates/
+
 # pixi environments
 .pixi/*
 !.pixi/config.toml
