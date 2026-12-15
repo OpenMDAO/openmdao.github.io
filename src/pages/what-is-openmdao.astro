@@ -1,0 +1,185 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import Features from '~/components/widgets/Features.astro';
+import Stats from '~/components/widgets/Stats.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import Headline from '~/components/ui/Headline.astro';
+import MdaoSpectrum from '~/components/widgets/MdaoSpectrum.astro';
+import { Image } from 'astro:assets';
+import { getPermalink } from '~/utils/permalinks';
+
+import cubesat from '~/assets/images/about/allpts_gearth_mcmurdo.png';
+import windTurbine from '~/assets/images/about/wt_perspective.png';
+
+// The text of the page. Edit it here; the markup below only arranges it.
+
+const intro =
+  'OpenMDAO is an open-source high-performance framework for systems analysis and multidisciplinary optimization, written in Python.';
+
+const overview = [
+  'It enables you to decompose your models, making them easier to build and maintain, while still solving them in a tightly coupled manner with efficient parallel numerical methods.',
+  'OpenMDAO provides a library of sparse solvers and optimizers designed to work with its distributed-memory, sparse data-passing scheme. It ships with a numpy data-passing implementation that lets you get up and running quickly and provides efficient operation for serial execution. It also comes with an MPI-based implementation that lets you run in parallel on your multi-core processor and in high performance computing (HPC) environments.',
+];
+
+const capabilities = [
+  {
+    title: 'Decompose your models',
+    icon: 'tabler:puzzle',
+    description: 'Build a model from smaller components that are easier to write, test and maintain.',
+  },
+  {
+    title: 'Solve them tightly coupled',
+    icon: 'tabler:arrows-shuffle',
+    description: 'Sparse solvers and optimizers converge the coupling across all the components of the model.',
+  },
+  {
+    title: 'Run serially or in parallel',
+    icon: 'tabler:cpu',
+    description:
+      'Start quickly with numpy data passing, then scale up with MPI on multi-core processors and HPC clusters.',
+  },
+  {
+    title: 'Gradient-free or gradient-based',
+    icon: 'tabler:route',
+    description:
+      'Use gradient-free methods such as genetic algorithms and particle swarm, or gradient-based optimizers.',
+  },
+  {
+    title: 'Automatic analytic derivatives',
+    icon: 'tabler:math-function',
+    description:
+      'Provide derivatives for each component and OpenMDAO solves the chain rule across the whole model to compute system-level gradients, including adjoints.',
+  },
+  {
+    title: 'Semi-analytic derivatives',
+    icon: 'tabler:adjustments-bolt',
+    description:
+      'Components without analytic derivatives are finite-differenced, and OpenMDAO still assembles semi-analytic derivatives for the system.',
+  },
+];
+
+const stats = [
+  { amount: '25,000+', title: 'design variables in a cubesat optimization', icon: 'tabler:satellite' },
+  { amount: '5x', title: 'less compute for a wind turbine optimization', icon: 'tabler:wind' },
+  { amount: 'Free', title: 'open source under Apache 2.0', icon: 'tabler:license' },
+];
+
+const showcases = [
+  {
+    image: cubesat,
+    background: 'bg-black',
+    alt: 'Cubesat orbits over Antarctica, colored by the data downloaded to the McMurdo ground station',
+    title: 'Adjoint derivatives at scale',
+    text: 'What really makes OpenMDAO special is its automatic analytic multidisciplinary derivatives. They let you solve large non-linear optimizations, like a cubesat design optimization with over 25,000 design variables using adjoint derivatives.',
+    href: getPermalink('/publications/#Hwang2014b'),
+  },
+  {
+    image: windTurbine,
+    background: 'bg-white',
+    alt: 'Aero-structural optimization of a wind turbine blade considering pre-curve jig shape',
+    title: 'Semi-analytic derivatives for a quick win',
+    text: "You don't have to provide analytic derivatives for every component. Semi-analytic derivatives offer a fast and easy way to gain a lot of computational efficiency: they gave a 5x reduction in compute cost for an aero-structural wind turbine optimization.",
+    href: getPermalink('/publications/#gray2014derivatives'),
+  },
+];
+---
+
+<Layout metadata={{ title: 'What is OpenMDAO?', description: intro }}>
+  <HeroText
+    tagline="About"
+    title="What is OpenMDAO?"
+    subtitle={intro}
+    callToAction={{
+      variant: 'primary',
+      text: 'Get started',
+      href: getPermalink('/#getting-started'),
+      icon: 'tabler:rocket',
+    }}
+    callToAction2={{ text: 'Read the docs', href: 'https://openmdao.github.io/OpenMDAO', icon: 'tabler:book' }}
+  />
+
+  <WidgetWrapper id="overview" containerClass="max-w-6xl mx-auto">
+    <div class="grid items-center gap-10 md:grid-cols-2 md:gap-16">
+      <div>
+        <h2 class="mb-6 font-heading text-3xl font-bold tracking-tight md:text-4xl">
+          From conceptual design to high-fidelity optimization
+        </h2>
+        {overview.map((paragraph) => <p class="mb-4 text-lg text-muted dark:text-slate-400">{paragraph}</p>)}
+      </div>
+      <MdaoSpectrum />
+    </div>
+  </WidgetWrapper>
+
+  <Features
+    id="capabilities"
+    tagline="Capabilities"
+    title="Built for coupled models"
+    columns={3}
+    items={capabilities}
+    classes={{ container: 'max-w-6xl' }}
+  />
+
+  <WidgetWrapper id="derivatives" containerClass="max-w-6xl mx-auto">
+    <Headline
+      tagline="Derivatives"
+      title="Gradients across your whole model"
+      subtitle="OpenMDAO bridges the gap between traditional systems analysis and large-scale multidisciplinary optimization."
+    />
+    <div class="grid gap-8 md:grid-cols-2">
+      {
+        showcases.map((item) => (
+          <a
+            href={item.href}
+            class="group flex flex-col overflow-hidden rounded-lg border border-gray-200 bg-white shadow-md transition hover:shadow-lg dark:border-slate-800 dark:bg-slate-900"
+          >
+            <Image
+              src={item.image}
+              alt={item.alt}
+              widths={[480, 800]}
+              sizes="(min-width: 768px) 50vw, 100vw"
+              class={`h-64 w-full object-contain ${item.background}`}
+            />
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="mb-2 text-xl font-bold group-hover:text-primary">{item.title}</h3>
+              <p class="flex-1 text-muted dark:text-slate-400">{item.text}</p>
+              <span class="mt-4 font-semibold text-primary dark:text-blue-400">Read the paper »</span>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </WidgetWrapper>
+
+  <WidgetWrapper id="mdao-and-license" containerClass="max-w-6xl mx-auto">
+    <div class="grid gap-8 md:grid-cols-2">
+      <div class="rounded-lg border border-gray-200 p-8 dark:border-slate-800">
+        <h2 class="mb-4 font-heading text-2xl font-bold">What does MDAO stand for?</h2>
+        <p class="mb-4 text-lg font-semibold text-primary dark:text-blue-400">
+          Multidisciplinary Design Analysis and Optimization.
+        </p>
+        <p class="mb-4 text-muted dark:text-slate-400">
+          MDAO is also commonly referred to as Multidisciplinary Design Optimization (MDO). The two terms are
+          synonymous.
+        </p>
+        <p class="text-muted dark:text-slate-400">
+          In general this refers to the practice of optimization around complex systems models, built up of many
+          analysis blocks linked together, which have coupling relationships that need to be converged with a solver.
+        </p>
+      </div>
+      <div class="rounded-lg border border-gray-200 p-8 dark:border-slate-800">
+        <h2 class="mb-4 font-heading text-2xl font-bold">Open source</h2>
+        <p class="mb-4 text-muted dark:text-slate-400">
+          OpenMDAO is released under the <a
+            class="text-primary underline dark:text-blue-400"
+            href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 license</a
+          >. This is a very permissive license that places almost no restrictions on how you can use OpenMDAO.
+        </p>
+        <p class="text-muted dark:text-slate-400">
+          It's a non-viral license, which means that proprietary software can be integrated without needing to be open
+          source itself.
+        </p>
+      </div>
+    </div>
+  </WidgetWrapper>
+</Layout>

@@ -1,0 +1,140 @@
+---
+/**
+ * Conceptual diagram: number of disciplines against the computational cost of each analysis.
+ * Systems analysis (many cheap disciplines) and high-fidelity optimization (few expensive ones)
+ * sit at opposite corners, and OpenMDAO bridges them. Not data-driven.
+ * Colors: categorical slots 1 (blue) and 2 (orange), validated on the site's light and dark surfaces.
+ */
+export interface Props {
+  class?: string;
+}
+const { class: className = '' } = Astro.props;
+---
+
+<figure class:list={['mdao-spectrum', className]}>
+  <svg viewBox="0 0 520 400" role="img" aria-labelledby="spectrum-title spectrum-desc">
+    <title id="spectrum-title">Where OpenMDAO fits</title>
+    <desc id="spectrum-desc">
+      A chart of number of disciplines against the computational cost of each analysis. Systems analysis and conceptual
+      design, with many disciplines and cheap analyses, uses finite differences and gradient-free methods. High-fidelity
+      design optimization, with few disciplines and expensive analyses, uses adjoint analytic derivatives. OpenMDAO
+      spans the diagonal between the two.
+    </desc>
+    <defs>
+      <marker id="spectrum-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0 0 L10 5 L0 10 z" class="axis-head"></path>
+      </marker>
+    </defs>
+
+    <!-- axes -->
+    <line x1="48" y1="334" x2="48" y2="14" class="axis" marker-end="url(#spectrum-arrow)"></line>
+    <line x1="48" y1="334" x2="512" y2="334" class="axis" marker-end="url(#spectrum-arrow)"></line>
+    <text x="22" y="174" class="axis-label" transform="rotate(-90 22 174)" text-anchor="middle"
+      >Number of disciplines</text
+    >
+    <text x="280" y="368" class="axis-label" text-anchor="middle">Computational cost of each analysis</text>
+
+    <!-- systems analysis & conceptual design -->
+    <ellipse cx="186" cy="102" rx="118" ry="68" class="region region-1"></ellipse>
+    <text x="186" y="78" text-anchor="middle" class="region-title">Systems analysis</text>
+    <text x="186" y="99" text-anchor="middle" class="region-title">&amp; conceptual design</text>
+    <circle cx="112" cy="122" r="5" class="dot-1"></circle>
+    <text x="194" y="127" text-anchor="middle" class="region-method">Finite differences &amp;</text>
+    <text x="186" y="145" text-anchor="middle" class="region-method">gradient-free methods</text>
+
+    <!-- high-fidelity design optimization -->
+    <ellipse cx="382" cy="244" rx="124" ry="68" class="region region-2"></ellipse>
+    <text x="382" y="230" text-anchor="middle" class="region-title">High-fidelity</text>
+    <text x="382" y="251" text-anchor="middle" class="region-title">design optimization</text>
+    <circle cx="290" cy="274" r="5" class="dot-2"></circle>
+    <text x="390" y="279" text-anchor="middle" class="region-method">Adjoint analytic derivatives</text>
+
+    <!-- OpenMDAO bridges the two regions, drawn last so it sits across both edges -->
+    <rect x="222" y="155" width="124" height="38" rx="19" class="pill"></rect>
+    <text x="284" y="180" text-anchor="middle" class="pill-text">OpenMDAO</text>
+  </svg>
+  <figcaption>
+    OpenMDAO covers the whole range: many cheap disciplines with finite differences and gradient-free methods,
+    semi-analytic derivatives in between, and expensive high-fidelity analyses with adjoint derivatives.
+  </figcaption>
+</figure>
+
+<style>
+  .mdao-spectrum {
+    --surface: #ffffff;
+    --ink: rgb(16 16 16);
+    --ink-muted: #52514e;
+    --axis: #9a9893;
+    --series-1: #2a78d6;
+    --series-2: #eb6834;
+    margin: 0;
+  }
+  :global(.dark) .mdao-spectrum {
+    --surface: #08090a;
+    --ink: rgb(229 236 246);
+    --ink-muted: #c3c2b7;
+    --axis: #6b6a66;
+    --series-1: #3987e5;
+    --series-2: #d95926;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: inherit;
+  }
+  .axis {
+    stroke: var(--axis);
+    stroke-width: 2;
+  }
+  .axis-head {
+    fill: var(--axis);
+  }
+  .axis-label {
+    fill: var(--ink-muted);
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .region {
+    stroke-width: 2;
+  }
+  .region-1 {
+    fill: color-mix(in srgb, var(--series-1) 16%, var(--surface));
+    stroke: var(--series-1);
+  }
+  .region-2 {
+    fill: color-mix(in srgb, var(--series-2) 16%, var(--surface));
+    stroke: var(--series-2);
+  }
+  .region-title {
+    fill: var(--ink);
+    font-size: 17px;
+    font-weight: 700;
+  }
+  .region-method {
+    fill: var(--ink-muted);
+    font-size: 14px;
+  }
+  .dot-1 {
+    fill: var(--series-1);
+  }
+  .dot-2 {
+    fill: var(--series-2);
+  }
+  .pill {
+    fill: var(--surface);
+    stroke: var(--ink);
+    stroke-width: 2;
+  }
+  .pill-text {
+    fill: var(--ink);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+  figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--ink-muted);
+  }
+</style>
