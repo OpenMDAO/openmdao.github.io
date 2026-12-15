@@ -90,7 +90,11 @@
   "aretskin_hariton_scitech_2020": {
     "openalex": "https://openalex.org/W2997018705",
     "doi": "10.2514/6.2020-0014",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20200000289",
+      "label": "NASA NTRS"
+    }
   },
   "Brelje2019d": {
     "openalex": null,
@@ -287,7 +291,11 @@
   "schnulo_x57_2018": {
     "openalex": "https://openalex.org/W2810339045",
     "doi": "10.2514/6.2018-3738",
-    "oa": null
+    "oa": null,
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20180005319",
+      "label": "NASA NTRS"
+    }
   },
   "Jasa2018a": {
     "openalex": "https://openalex.org/W2782334501",
@@ -1726,7 +1734,15 @@
   "Medhin2026": {
     "openalex": "https://openalex.org/W7165164407",
     "doi": "10.2514/6.2026-114877",
-    "oa": null
+    "oa": {
+      "url": "https://arxiv.org/abs/2603.03479v1",
+      "landing": "http://arxiv.org/abs/2603.03479v1",
+      "label": "arXiv"
+    },
+    "final": {
+      "url": "https://arxiv.org/abs/2603.03479v1",
+      "label": "arXiv"
+    }
   },
   "Rong2026": {
     "openalex": "https://openalex.org/W7125967127",
