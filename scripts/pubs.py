@@ -1,11 +1,14 @@
 """Shared helpers for the publications scripts: BibTeX loading and text normalisation."""
 
+import json
+import os
 import re
 import time
 import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
+from urllib.parse import quote
 
 import bibtexparser
 from bibtexparser.model import Entry
@@ -14,6 +17,11 @@ from pylatexenc.latex2text import LatexNodes2Text
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "scripts" / "data"
+USER_AGENT = "openmdao-site-build (https://openmdao.github.io)"
+
+# Optional OpenAlex API key (https://openalex.org/settings/api). Without one, requests share a small daily budget
+# and results cannot be paged past the first 200. URLs carrying the key must never be printed.
+OPENALEX_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
 
 MONTHS = [
     "january", "february", "march", "april", "may", "june",
@@ -25,6 +33,9 @@ VENUE_FIELD = {"article": "journal", "inproceedings": "booktitle", "phdthesis": 
 
 # Sites that put the full text behind a login; their links are never used as a free copy.
 ACCOUNT_REQUIRED = re.compile(r"researchgate\.net|academia\.edu")
+
+# File-sharing services: anyone can upload anything there, so a copy on them is never used as a free copy.
+FILE_SHARING = re.compile(r"dropbox\.com|dropboxusercontent\.com")
 
 # Publisher pages that are normally behind a paywall, so a link to them is not a free copy.
 PAYWALLED = re.compile(r"(^|[/.])doi\.org|arc\.aiaa\.org|sciencedirect\.com|ieeexplore\.ieee\.org|asmedigitalcollection\.asme\.org|onlinelibrary\.wiley\.com")
@@ -182,3 +193,21 @@ def check_url(url: str, tries: int = 3) -> str | None:
             why = "no response"
         time.sleep(1.5 * (i + 1))
     return why
+
+
+def api_json(url: str, timeout: float = 30):
+    """GET a JSON API with retries on rate limiting and server errors; None on failure. OpenAlex requests carry the API key."""
+    if OPENALEX_KEY and url.startswith("https://api.openalex.org/"):
+        url += ("&" if "?" in url else "?") + "api_key=" + quote(OPENALEX_KEY, safe="")
+    for i in range(4):
+        status, body = fetch(url, {"User-Agent": USER_AGENT, "Accept": "application/json"}, timeout=timeout)
+        if status is None or status == 429 or status >= 500:
+            time.sleep(1.5 * (i + 1))
+            continue
+        if status >= 400:
+            return None
+        try:
+            return json.loads(body)
+        except ValueError:
+            return None
+    return None

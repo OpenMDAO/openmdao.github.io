@@ -12,16 +12,17 @@ Before implementing a project-specific task (Open Graph images, structured data,
 
 ## Quick Reference
 
-| Command                                          | Purpose                                                                        |
-| ------------------------------------------------ | ------------------------------------------------------------------------------ |
-| `npm run dev`                                    | Start dev server at localhost:4321                                             |
-| `npm run build`                                  | Production build to `./dist/`                                                  |
-| `npm run preview`                                | Preview production build locally                                               |
-| `npm run check`                                  | Run astro check + ESLint + Prettier                                            |
-| `npm run fix`                                    | Auto-fix ESLint + Prettier issues                                              |
-| `pixi run publications`                          | Regenerate `src/data/publications.json` from the BibTeX files                  |
-| `pixi run add-publication -- --body-file <file>` | Validate a BibTeX entry and append it to `scripts/data/OpenMDAO_submitted.bib` |
-| `pixi run deploy`                                | Build, then commit `dist/` to the local `gh-pages` branch                      |
+| Command                                          | Purpose                                                                                           |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| `npm run dev`                                    | Start dev server at localhost:4321                                                                |
+| `npm run build`                                  | Production build to `./dist/`                                                                     |
+| `npm run preview`                                | Preview production build locally                                                                  |
+| `npm run check`                                  | Run astro check + ESLint + Prettier                                                               |
+| `npm run fix`                                    | Auto-fix ESLint + Prettier issues                                                                 |
+| `pixi run publications`                          | Regenerate `src/data/publications.json` from the BibTeX files                                     |
+| `pixi run add-publication -- --body-file <file>` | Validate a BibTeX entry and append it to `scripts/data/OpenMDAO_submitted.bib`                    |
+| `pixi run find-publications`                     | Find papers that use OpenMDAO and are not listed yet, then accept or reject each in a terminal UI |
+| `pixi run deploy`                                | Build, then commit `dist/` to the local `gh-pages` branch                                         |
 
 Each `npm run` script above also has a `pixi run` task of the same name (`dev`, `build`, `preview`, `check`) that runs it with the pinned Node.js. The publication scripts are Python (3.12 or 3.13, with `bibtexparser` and `pylatexenc`), also provided by pixi.
 
@@ -49,7 +50,7 @@ src/
   config.yaml          # Site configuration (loaded as virtual module)
   navigation.ts        # Navigation structure
   types.d.ts           # TypeScript type definitions
-scripts/               # build_publications.py, add_publication.py, pubs.py (shared BibTeX loading) and the data (BibTeX files, link caches)
+scripts/               # build_publications.py, add_publication.py, find_publications.py and review_tui.py, pubs.py (shared BibTeX loading and OpenAlex access) and the data (BibTeX files, link caches)
 vendor/integration/    # Custom Astro integration for config loading
 pixi.toml              # Tasks and the pinned Node.js and Python
 ```

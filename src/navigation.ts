@@ -23,7 +23,7 @@ export const footerData = {
     {
       title: 'Documentation',
       links: [
-        { text: 'OpenMDAO', href: 'https://openmdao.org/newdocs/' },
+        { text: 'OpenMDAO', href: 'https://openmdao.github.io/OpenMDAO' },
         { text: 'Dymos', href: 'https://openmdao.github.io/dymos/' },
         { text: 'Aviary', href: 'https://openmdao.github.io/Aviary/' },
         { text: 'Archived documentation', href: '/documentation/#archived-documentation' },

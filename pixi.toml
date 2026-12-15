@@ -13,6 +13,7 @@ build = { cmd = "npm run build", description = "Build the static site into dist/
 preview = { cmd = "npm run preview", description = "Preview the production build locally" }
 check = { cmd = "npm run check", description = "Run linting, formatting and type checks" }
 publications = { cmd = "python scripts/build_publications.py", description = "Rebuild src/data/publications.json by looking up free copies for each BibTeX entry" }
+find-publications = { cmd = "python scripts/find_publications.py", description = "Find papers that use OpenMDAO and are not on the publications page yet, then review them one at a time" }
 add-publication = { cmd = "python scripts/add_publication.py", description = "Validate and add a new publication submitted via the issue form" }
 deploy = { cmd = "bash scripts/deploy.sh", depends-on = ["build"], description = "Build and publish the site to the gh-pages branch" }
 

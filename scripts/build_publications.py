@@ -15,11 +15,10 @@ import html as htmllib
 import json
 import re
 import sys
-import time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
 
-from pubs import ACCOUNT_REQUIRED, DATA, PAYWALLED, ROOT, check_url, fetch, is_doi, load_all, norm, norm_doi
+from pubs import ACCOUNT_REQUIRED, DATA, FILE_SHARING, PAYWALLED, ROOT, USER_AGENT, api_json, check_url, fetch, is_doi, load_all, norm, norm_doi
 
 OUT = ROOT / "src/data/publications.json"
 CACHE_FILE = DATA / "oa-cache.json"
@@ -28,7 +27,6 @@ GROUP_FILE = DATA / "group-index.json"
 REFRESH = "--refresh" in sys.argv
 RECHECK = REFRESH or "--recheck" in sys.argv
 CONCURRENCY = 6
-USER_AGENT = "openmdao-site-build (https://openmdao.github.io)"
 
 
 def read_json(path, default):
@@ -60,7 +58,7 @@ HOST_RANK = [
         "Open access",
     ),
 ]
-BAD_HOST = re.compile(ACCOUNT_REQUIRED.pattern + r"|sci-hub|semanticscholar\.org/reader")
+BAD_HOST = re.compile(ACCOUNT_REQUIRED.pattern + "|" + FILE_SHARING.pattern + r"|sci-hub|semanticscholar\.org/reader")
 
 
 def describe(url):
@@ -68,21 +66,6 @@ def describe(url):
         if pattern.search(url):
             return rank, label
     return 3, "Open access"
-
-
-def api_json(url):
-    for i in range(4):
-        status, body = fetch(url, {"User-Agent": USER_AGENT, "Accept": "application/json"}, timeout=30)
-        if status is None or status == 429 or status >= 500:
-            time.sleep(1.5 * (i + 1))
-            continue
-        if status >= 400:
-            return None
-        try:
-            return json.loads(body)
-        except ValueError:
-            return None
-    return None
 
 
 def best_location(work):
@@ -183,7 +166,7 @@ groups = group_index()
 def group_copy(e):
     for label, idx in groups.items():
         url = (is_doi(e["doi"]) and idx["byDoi"].get(e["doi"].lower())) or idx["byTitle"].get(norm(e["title"]))
-        if url:
+        if url and not BAD_HOST.search(url):
             return {"url": url, "landing": url, "label": label}
     return None
 
@@ -332,6 +315,8 @@ def submitted_copy(e):
 
 def resolve(e):
     known = cache.get(e["key"], {}).get("final")
+    if known and BAD_HOST.search(known["url"]):
+        known = None  # picked before the host was disallowed
     ov = overrides.get(e["key"])
     if ov:
         # manual overrides are trusted as written
