@@ -2,8 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import data from '~/data/publications.json';
 
-// `filterBadges` adds badges derived at build time (not stored in the data) to the stored kind badges.
-const publications = data.map((p) => ({ ...p, filterBadges: [...p.badges, ...(p.openAccess ? ['fulltext'] : [])] }));
+const publications = data;
 
 // Badge groups: a paper matches a group when it has any of the group's selected badges; groups combine with AND.
 const groups = [
@@ -22,20 +21,11 @@ const groups = [
       },
     } as Record<string, { label: string; style: string }>,
   },
-  {
-    id: 'access',
-    badges: {
-      fulltext: {
-        label: 'Full text available',
-        style: 'bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-100',
-      },
-    } as Record<string, { label: string; style: string }>,
-  },
 ];
 const badgeInfo = Object.fromEntries(
   groups.flatMap((g) => Object.entries(g.badges).map(([id, b]) => [id, { ...b, group: g.id }]))
 );
-const count = (badge: string) => publications.filter((p) => p.filterBadges.includes(badge)).length;
+const count = (badge: string) => publications.filter((p) => p.badges.includes(badge)).length;
 const filters = groups.map((g) => ({ ...g, badges: Object.entries(g.badges).filter(([id]) => count(id) > 0) }));
 
 const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
@@ -103,7 +93,7 @@ const freeCount = publications.filter((p) => p.openAccess).length;
             {publications
               .filter((p) => p.year === year)
               .map((p) => (
-                <li id={p.key} class="pub scroll-mt-24 py-4" data-badges={p.filterBadges.join(' ')}>
+                <li id={p.key} class="pub scroll-mt-24 py-4" data-badges={p.badges.join(' ')}>
                   <div class="font-medium">{p.title}</div>
                   <div class="text-sm text-muted">{p.authors.join(', ')}</div>
                   <div class="text-sm text-muted italic">{citation(p)}</div>
