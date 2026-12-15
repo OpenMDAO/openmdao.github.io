@@ -2,11 +2,7 @@
   "Babcock2023": {
     "openalex": "https://openalex.org/W4379877572",
     "doi": "10.2514/6.2023-4342",
-    "oa": null,
-    "final": {
-      "url": "https://www.dropbox.com/scl/fi/wleki8nvuy8eaw0b07pju/Babcock_McKeever_Hicken_MDO_of_electric_motor_consider_thermal_AIAA-2023-4342.pdf?rlkey=cm0ha1qkfgo8a2m9ds4ymjya7&st=7mx25jgj&dl=0",
-      "label": "RPI Optimal Design Lab"
-    }
+    "oa": null
   },
   "Pacini2021": {
     "openalex": "https://openalex.org/W3184336594",
@@ -1081,7 +1077,15 @@
   "Masilamani2026": {
     "openalex": "https://openalex.org/W7126078571",
     "doi": "10.2514/6.2026-1055",
-    "oa": null
+    "oa": {
+      "url": "https://elib.dlr.de/228670/1/AIAA_SciTech26_FullPaper.pdf",
+      "landing": "https://elib.dlr.de/228670/1/AIAA_SciTech26_FullPaper.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://elib.dlr.de/228670/1/AIAA_SciTech26_FullPaper.pdf",
+      "label": "Open access"
+    }
   },
   "Gray2025": {
     "openalex": "https://openalex.org/W4417149044",
@@ -1529,6 +1533,562 @@
     "final": {
       "url": "https://ntrs.nasa.gov/api/citations/20190004944/downloads/20190004944.pdf",
       "label": "Repository"
+    }
+  },
+  "Thelen2025": {
+    "openalex": "https://openalex.org/W4412485508",
+    "doi": "10.2514/6.2025-3552",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20250005620",
+      "landing": "https://ntrs.nasa.gov/citations/20250005620",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20250005620",
+      "label": "NASA NTRS"
+    }
+  },
+  "Jitendra2026": {
+    "openalex": "https://openalex.org/W7127497705",
+    "doi": "10.2514/6.2026-2081",
+    "oa": null
+  },
+  "Masilamani2026a": {
+    "openalex": "https://openalex.org/W7159836143",
+    "doi": "10.1007/s13272-025-00932-0",
+    "oa": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s13272-025-00932-0.pdf",
+      "landing": "https://link.springer.com/content/pdf/10.1007/s13272-025-00932-0.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s13272-025-00932-0.pdf",
+      "label": "Open access"
+    }
+  },
+  "Yu2026": {
+    "openalex": "https://openalex.org/W7152669108",
+    "doi": "10.3390/aerospace13040348",
+    "oa": {
+      "url": "https://doi.org/10.3390/aerospace13040348",
+      "landing": "https://doi.org/10.3390/aerospace13040348",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.3390/aerospace13040348",
+      "label": "Open access"
+    }
+  },
+  "Qin2026": {
+    "openalex": "https://openalex.org/W7165678621",
+    "doi": "10.7638/kqdlxxb-2025.0131",
+    "oa": {
+      "url": "https://doaj.org/article/8785adc78b8e459995d613989917ade0",
+      "landing": "https://doaj.org/article/8785adc78b8e459995d613989917ade0",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doaj.org/article/8785adc78b8e459995d613989917ade0",
+      "label": "Open access"
+    }
+  },
+  "Sarr2026": {
+    "openalex": "https://openalex.org/W7250342208",
+    "doi": "10.70675/ac639118z8845z4336z919czcc051fd4c517",
+    "oa": {
+      "url": "https://theses.fr/2026UTLSA044/document",
+      "landing": "https://theses.fr/2026UTLSA044/document",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://theses.fr/2026UTLSA044/document",
+      "label": "Open access"
+    }
+  },
+  "Benalcazar2026": {
+    "openalex": "https://openalex.org/W7219238216",
+    "doi": null,
+    "oa": {
+      "url": "https://bibdigital.epn.edu.ec/bitstream/15000/27673/1/CD%2016785.pdf",
+      "landing": "https://bibdigital.epn.edu.ec/bitstream/15000/27673/1/CD%2016785.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://bibdigital.epn.edu.ec/bitstream/15000/27673/1/CD%2016785.pdf",
+      "label": "Open access"
+    }
+  },
+  "Hafemann2026": {
+    "openalex": "https://openalex.org/W7225842500",
+    "doi": "10.23967/wccm.2026.054",
+    "oa": {
+      "url": "https://doi.org/10.23967/wccm.2026.054",
+      "landing": "https://doi.org/10.23967/wccm.2026.054",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.23967/wccm.2026.054",
+      "label": "Open access"
+    }
+  },
+  "Slack2026": {
+    "openalex": "https://openalex.org/W7214822044",
+    "doi": "10.33915/etd.13468",
+    "oa": {
+      "url": "https://researchrepository.wvu.edu/context/etd/article/14219/viewcontent/Cell_to_Pack___MS_Derek_Slack___731_Revisions.pdf",
+      "landing": "https://researchrepository.wvu.edu/context/etd/article/14219/viewcontent/Cell_to_Pack___MS_Derek_Slack___731_Revisions.pdf",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://researchrepository.wvu.edu/context/etd/article/14219/viewcontent/Cell_to_Pack___MS_Derek_Slack___731_Revisions.pdf",
+      "label": "Repository"
+    }
+  },
+  "Kong2026": {
+    "openalex": "https://openalex.org/W7125901691",
+    "doi": "10.2514/6.2026-0147",
+    "oa": null
+  },
+  "Boada2026": {
+    "openalex": "https://openalex.org/W7219493664",
+    "doi": null,
+    "oa": {
+      "url": "https://bibdigital.epn.edu.ec/bitstream/15000/27221/1/CD%2016141.pdf",
+      "landing": "https://bibdigital.epn.edu.ec/bitstream/15000/27221/1/CD%2016141.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://bibdigital.epn.edu.ec/bitstream/15000/27221/1/CD%2016141.pdf",
+      "label": "Open access"
+    }
+  },
+  "Edwards2026": {
+    "openalex": "https://openalex.org/W7126043904",
+    "doi": "10.2514/6.2026-1364",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20250011381",
+      "landing": "https://ntrs.nasa.gov/citations/20250011381",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20250011381",
+      "label": "NASA NTRS"
+    }
+  },
+  "Naidu2026": {
+    "openalex": "https://openalex.org/W7126108378",
+    "doi": "10.2514/6.2026-1790",
+    "oa": null
+  },
+  "Hajdik2026": {
+    "openalex": "https://openalex.org/W7163524403",
+    "doi": "10.2514/6.2026-4250",
+    "oa": null
+  },
+  "Gupta2026": {
+    "openalex": "https://openalex.org/W7165850168",
+    "doi": "10.5194/wes-2026-105",
+    "oa": {
+      "url": "https://wes.copernicus.org/preprints/wes-2026-105/wes-2026-105.pdf",
+      "landing": "https://wes.copernicus.org/preprints/wes-2026-105/wes-2026-105.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://wes.copernicus.org/preprints/wes-2026-105/wes-2026-105.pdf",
+      "label": "Open access"
+    }
+  },
+  "Agarwal2026": {
+    "openalex": "https://openalex.org/W7161365070",
+    "doi": null,
+    "oa": null
+  },
+  "Villazon2026": {
+    "openalex": "https://openalex.org/W7150763854",
+    "doi": "10.4271/2026-01-0214",
+    "oa": null
+  },
+  "George2026": {
+    "openalex": "https://openalex.org/W7242102900",
+    "doi": "10.1109/space70111.2026.11741995",
+    "oa": null
+  },
+  "Kunwar2026": {
+    "openalex": "https://openalex.org/W7125971313",
+    "doi": "10.2514/6.2026-0033",
+    "oa": null
+  },
+  "Gablonsky2026": {
+    "openalex": "https://openalex.org/W7126060007",
+    "doi": "10.2514/6.2026-1414",
+    "oa": null
+  },
+  "Medhin2026": {
+    "openalex": "https://openalex.org/W7165164407",
+    "doi": "10.2514/6.2026-114877",
+    "oa": null
+  },
+  "Rong2026": {
+    "openalex": "https://openalex.org/W7125967127",
+    "doi": "10.2514/6.2026-0663",
+    "oa": null
+  },
+  "Boudoux2026": {
+    "openalex": "https://openalex.org/W7221485670",
+    "doi": null,
+    "oa": {
+      "url": "https://spectrum.library.concordia.ca/id/eprint/997591/1/Boudoux_MASc_F2026.pdf",
+      "landing": "https://spectrum.library.concordia.ca/id/eprint/997591/1/Boudoux_MASc_F2026.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://spectrum.library.concordia.ca/id/eprint/997591/1/Boudoux_MASc_F2026.pdf",
+      "label": "Open access"
+    }
+  },
+  "Frey2026": {
+    "openalex": "https://openalex.org/W7225652825",
+    "doi": "10.2514/1.c038726",
+    "oa": {
+      "url": "https://researchportal.bath.ac.uk/en/publications/940f0404-08b5-4fa0-8442-5225500c0e1e",
+      "landing": "https://researchportal.bath.ac.uk/en/publications/940f0404-08b5-4fa0-8442-5225500c0e1e",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://researchportal.bath.ac.uk/en/publications/940f0404-08b5-4fa0-8442-5225500c0e1e",
+      "label": "Open access"
+    }
+  },
+  "Dawe2026": {
+    "openalex": "https://openalex.org/W7126423859",
+    "doi": "10.2514/6.2026-2320",
+    "oa": {
+      "url": "https://purehost.bath.ac.uk/ws/files/381603944/DaweetalPropellerDesignforHydrogen.pdf",
+      "landing": "https://purehost.bath.ac.uk/ws/files/381603944/DaweetalPropellerDesignforHydrogen.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://purehost.bath.ac.uk/ws/files/381603944/DaweetalPropellerDesignforHydrogen.pdf",
+      "label": "Open access"
+    }
+  },
+  "Zuger2026": {
+    "openalex": "https://openalex.org/W7127912430",
+    "doi": "10.25967/650158",
+    "oa": {
+      "url": "https://doi.org/10.25967/650158",
+      "landing": "https://doi.org/10.25967/650158",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.25967/650158",
+      "label": "Open access"
+    }
+  },
+  "Schie2026": {
+    "openalex": "https://openalex.org/W7163586449",
+    "doi": "10.1017/aer.2026.10188",
+    "oa": {
+      "url": "https://repository.tudelft.nl/file/File_5cece33a-db5e-4a81-8f86-25f691a9de68",
+      "landing": "https://repository.tudelft.nl/file/File_5cece33a-db5e-4a81-8f86-25f691a9de68",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://repository.tudelft.nl/file/File_5cece33a-db5e-4a81-8f86-25f691a9de68",
+      "label": "Open access"
+    }
+  },
+  "Arnson2026": {
+    "openalex": "https://openalex.org/W7163554944",
+    "doi": "10.2514/6.2026-4540",
+    "oa": null
+  },
+  "Carvalho2026": {
+    "openalex": "https://openalex.org/W7124146185",
+    "doi": "10.1080/0305215x.2025.2605560",
+    "oa": null
+  },
+  "Rhode2026": {
+    "openalex": "https://openalex.org/W7127288248",
+    "doi": "10.2514/6.2026-2361",
+    "oa": null
+  },
+  "Gottfried2026": {
+    "openalex": "https://openalex.org/W7241968141",
+    "doi": "10.23967/wccm.2026.057",
+    "oa": {
+      "url": "https://doi.org/10.23967/wccm.2026.057",
+      "landing": "https://doi.org/10.23967/wccm.2026.057",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.23967/wccm.2026.057",
+      "label": "Open access"
+    }
+  },
+  "Mokotoff2026": {
+    "openalex": "https://openalex.org/W7126056485",
+    "doi": "10.2514/6.2026-1607",
+    "oa": {
+      "url": "https://deepblue.lib.umich.edu/bitstreams/48dfbf61-bc27-498e-91e9-179e06897e6a/download",
+      "landing": "https://deepblue.lib.umich.edu/bitstreams/48dfbf61-bc27-498e-91e9-179e06897e6a/download",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://deepblue.lib.umich.edu/bitstreams/48dfbf61-bc27-498e-91e9-179e06897e6a/download",
+      "label": "Repository"
+    }
+  },
+  "Nascenzi2026": {
+    "openalex": "https://openalex.org/W7162015006",
+    "doi": "10.4050/sm-2026-vlada-5174",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20260000470",
+      "landing": "https://ntrs.nasa.gov/citations/20260000470",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20260000470",
+      "label": "NASA NTRS"
+    }
+  },
+  "Banovic2025": {
+    "openalex": "https://openalex.org/W7117207886",
+    "doi": null,
+    "oa": null
+  },
+  "He2025": {
+    "openalex": "https://openalex.org/W4407415451",
+    "doi": "10.2514/6.2025-1559",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20240016127",
+      "landing": "https://ntrs.nasa.gov/citations/20240016127",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20240016127",
+      "label": "NASA NTRS"
+    }
+  },
+  "Florian2025": {
+    "openalex": "https://openalex.org/W7110622021",
+    "doi": null,
+    "oa": {
+      "url": "https://elib.dlr.de/216280/1/An_MDAO_Framework_Approach_Extended_to_Unsteady_Multiphysics__Key_Ingredients_and_Examples-1.pdf",
+      "landing": "https://elib.dlr.de/216280/1/An_MDAO_Framework_Approach_Extended_to_Unsteady_Multiphysics__Key_Ingredients_and_Examples-1.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://elib.dlr.de/216280/1/An_MDAO_Framework_Approach_Extended_to_Unsteady_Multiphysics__Key_Ingredients_and_Examples-1.pdf",
+      "label": "Open access"
+    }
+  },
+  "Leader2025": {
+    "openalex": "https://openalex.org/W4407416143",
+    "doi": "10.2514/6.2025-0361",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20240016119",
+      "landing": "https://ntrs.nasa.gov/citations/20240016119",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20240016119",
+      "label": "NASA NTRS"
+    }
+  },
+  "Psenica2025": {
+    "openalex": "https://openalex.org/W4407415187",
+    "doi": "10.2514/6.2025-1558",
+    "oa": null
+  },
+  "Phillips2025": {
+    "openalex": "https://openalex.org/W4407413530",
+    "doi": "10.2514/6.2025-1956",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20240016249",
+      "landing": "https://ntrs.nasa.gov/citations/20240016249",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20240016249",
+      "label": "NASA NTRS"
+    }
+  },
+  "Novotny2025": {
+    "openalex": "https://openalex.org/W4407414244",
+    "doi": "10.2514/6.2025-1749",
+    "oa": null
+  },
+  "Sarsenov2025": {
+    "openalex": "https://openalex.org/W4413279882",
+    "doi": "10.3390/en18164401",
+    "oa": {
+      "url": "https://hdl.handle.net/10356/207767",
+      "landing": "https://hdl.handle.net/10356/207767",
+      "label": "Repository"
+    }
+  },
+  "Sajudeen2025": {
+    "openalex": "https://openalex.org/W7161110086",
+    "doi": "10.1109/acit68900.2025.11510610",
+    "oa": null
+  },
+  "Shuvi2025": {
+    "openalex": "https://openalex.org/W4416782383",
+    "doi": "10.23967/coupled.2025.009",
+    "oa": {
+      "url": "https://www.scipedia.com/wd/images/f/fc/Draft_content_385132338pap_197.pdf",
+      "landing": "https://www.scipedia.com/wd/images/f/fc/Draft_content_385132338pap_197.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://www.scipedia.com/wd/images/f/fc/Draft_content_385132338pap_197.pdf",
+      "label": "Open access"
+    }
+  },
+  "Brooks2025": {
+    "openalex": "https://openalex.org/W4412486276",
+    "doi": "10.2514/6.2025-3681",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20250005537",
+      "landing": "https://ntrs.nasa.gov/citations/20250005537",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20250005537",
+      "label": "NASA NTRS"
+    }
+  },
+  "Rosatelli2025": {
+    "openalex": "https://openalex.org/W4414623279",
+    "doi": "10.7302/27070",
+    "oa": {
+      "url": "https://hdl.handle.net/2027.42/199332",
+      "landing": "https://hdl.handle.net/2027.42/199332",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/2027.42/199332",
+      "label": "Repository"
+    }
+  },
+  "Nguyen2025": {
+    "openalex": "https://openalex.org/W4407413536",
+    "doi": "10.2514/6.2025-1922",
+    "oa": null
+  },
+  "Miles2025": {
+    "openalex": "https://openalex.org/W4407413760",
+    "doi": "10.2514/6.2025-1925",
+    "oa": null
+  },
+  "Aksoy2025": {
+    "openalex": "https://openalex.org/W4413862747",
+    "doi": "10.36948/ijfmr.2025.v07i04.54828",
+    "oa": {
+      "url": "https://www.ijfmr.com/papers/2025/4/54828.pdf",
+      "landing": "https://www.ijfmr.com/papers/2025/4/54828.pdf",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://www.ijfmr.com/papers/2025/4/54828.pdf",
+      "label": "Open access"
+    }
+  },
+  "Galkowski2025": {
+    "openalex": "https://openalex.org/W4412485591",
+    "doi": "10.2514/6.2025-3326",
+    "oa": null
+  },
+  "Psenica2026": {
+    "openalex": "https://openalex.org/W7119486065",
+    "doi": "10.1016/j.ijheatmasstransfer.2026.128345",
+    "oa": {
+      "url": "https://ntrs.nasa.gov/citations/20260000381",
+      "landing": "https://ntrs.nasa.gov/citations/20260000381",
+      "label": "NASA NTRS"
+    },
+    "final": {
+      "url": "https://ntrs.nasa.gov/citations/20260000381",
+      "label": "NASA NTRS"
+    }
+  },
+  "Alam2026": {
+    "openalex": "https://openalex.org/W7212918484",
+    "doi": "10.1016/j.ast.2026.113797",
+    "oa": {
+      "url": "https://doi.org/10.2139/ssrn.7274120",
+      "landing": "https://doi.org/10.2139/ssrn.7274120",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.2139/ssrn.7274120",
+      "label": "Open access"
+    }
+  },
+  "Zoppelt2026a": {
+    "openalex": "https://openalex.org/W7223457206",
+    "doi": "10.1016/j.ast.2026.114128",
+    "oa": {
+      "url": "https://dr.lib.iastate.edu/handle/20.500.12876/109466",
+      "landing": "https://dr.lib.iastate.edu/handle/20.500.12876/109466",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://dr.lib.iastate.edu/handle/20.500.12876/109466",
+      "label": "Open access"
+    }
+  },
+  "Pustina2026": {
+    "openalex": "https://openalex.org/W7164902070",
+    "doi": "10.2139/ssrn.6952641",
+    "oa": {
+      "url": "https://doi.org/10.2139/ssrn.6952641",
+      "landing": "https://doi.org/10.2139/ssrn.6952641",
+      "label": "Open access"
+    },
+    "final": {
+      "url": "https://doi.org/10.2139/ssrn.6952641",
+      "label": "Open access"
+    }
+  },
+  "Ellis2025": {
+    "openalex": "https://openalex.org/W7114892518",
+    "doi": "10.1007/s00158-025-04215-4",
+    "oa": {
+      "url": "https://hdl.handle.net/1807/153466",
+      "landing": "https://hdl.handle.net/1807/153466",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hdl.handle.net/1807/153466",
+      "label": "Repository"
+    }
+  },
+  "Andres2025": {
+    "openalex": "https://openalex.org/W4408154324",
+    "doi": "10.1007/s13272-025-00819-0",
+    "oa": {
+      "url": "https://hal.science/hal-05646638v1/document",
+      "landing": "https://hal.science/hal-05646638v1/document",
+      "label": "Repository"
+    },
+    "final": {
+      "url": "https://hal.science/hal-05646638v1/document",
+      "label": "Repository"
+    }
+  },
+  "Joshy2025": {
+    "openalex": "https://openalex.org/W4417118198",
+    "doi": "10.1016/j.advengsoft.2025.104084",
+    "oa": {
+      "url": "https://arxiv.org/pdf/2410.12942",
+      "landing": "https://arxiv.org/pdf/2410.12942",
+      "label": "arXiv"
+    },
+    "final": {
+      "url": "https://arxiv.org/pdf/2410.12942",
+      "label": "arXiv"
     }
   }
 }

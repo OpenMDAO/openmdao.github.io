@@ -1,5 +1,171 @@
 [
  {
+  "key": "Sarr2026",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "An Integrated MBSE–MBSA–MDAO Workflow for Architecture Definition and Preliminary Sizing of Liquid-Hydrogen-Powered Aircraft",
+  "authors": [
+   "Abdoulaye Sarr"
+  ],
+  "venue": "Université de Toulouse",
+  "year": 2026,
+  "month": 11,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.70675/ac639118z8845z4336z919czcc051fd4c517",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://theses.fr/2026UTLSA044/document",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.70675/ac639118z8845z4336z919czcc051fd4c517"
+ },
+ {
+  "key": "Frey2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Optimizing Liquid-Cooled Thermal Management Systems in Fuel-Cell-Powered Regional Aircraft",
+  "authors": [
+   "Adam C. Frey",
+   "Joseph Stonham",
+   "Carl M. Sangan",
+   "Oliver J. Pountney"
+  ],
+  "venue": "Journal of Aircraft",
+  "year": 2026,
+  "month": 11,
+  "volume": "",
+  "number": "",
+  "pages": "1–23",
+  "doi": "10.2514/1.c038726",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://researchportal.bath.ac.uk/en/publications/940f0404-08b5-4fa0-8442-5225500c0e1e",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.2514/1.c038726"
+ },
+ {
+  "key": "Zoppelt2026a",
+  "badges": [
+   "journal"
+  ],
+  "title": "High-fidelity aerostructural optimization of UAV propellers with experimental validation",
+  "authors": [
+   "Seth A. Zoppelt",
+   "Heyecan U. Koyuncuoglu",
+   "Anvesh Dhulipalla",
+   "Hui Hu",
+   "Ping He"
+  ],
+  "venue": "Aerospace Science and Technology",
+  "year": 2026,
+  "month": 10,
+  "volume": "180",
+  "number": "",
+  "pages": "114128–114128",
+  "doi": "10.1016/j.ast.2026.114128",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://dr.lib.iastate.edu/handle/20.500.12876/109466",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.1016/j.ast.2026.114128"
+ },
+ {
+  "key": "Alam2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "A novel shape generation algorithm for the envelope of lighter-than-air systems",
+  "authors": [
+   "Mohammad Irfan Alam"
+  ],
+  "venue": "Aerospace Science and Technology",
+  "year": 2026,
+  "month": 9,
+  "volume": "180",
+  "number": "",
+  "pages": "113797–113797",
+  "doi": "10.1016/j.ast.2026.113797",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doi.org/10.2139/ssrn.7274120",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.1016/j.ast.2026.113797"
+ },
+ {
+  "key": "Benalcazar2026",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "Análisis y optimización de las características aerodinámicas, propulsivas y acústicas de un UAV tipo eVTOL para aplicaciones de monitoreo remoto: optimización del sistema de propulsión eléctrica y de la configuración aerodinámica de un UAV tipo eVTOL.",
+  "authors": [
+   "J.F.(Jose Fernando) Estrada Benalcazar"
+  ],
+  "venue": "National Polytechnic School",
+  "year": 2026,
+  "month": 9,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://bibdigital.epn.edu.ec/bitstream/15000/27673/1/CD%2016785.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": null
+ },
+ {
+  "key": "George2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Lunar Descent Trajectory Optimization for Feasibility Analysis of Low Mass Impact-Lander",
+  "authors": [
+   "Keziah Elizabeth George",
+   "Rachana Agrawal"
+  ],
+  "venue": "IEEE Space, Aerospace and Defence Conference (SPACE)",
+  "year": 2026,
+  "month": 7,
+  "volume": "",
+  "number": "",
+  "pages": "1–6",
+  "doi": "10.1109/space70111.2026.11741995",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.1109/space70111.2026.11741995"
+ },
+ {
+  "key": "Boudoux2026",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "Optimization of the Preliminary Design of Hybrid Airship and Stability Analysis",
+  "authors": [
+   "Simon Boudoux"
+  ],
+  "venue": "Concordia University",
+  "year": 2026,
+  "month": 7,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://spectrum.library.concordia.ca/id/eprint/997591/1/Boudoux_MASc_F2026.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": null
+ },
+ {
   "key": "Sebastian2026",
   "badges": [
    "conference"
@@ -26,6 +192,329 @@
    "label": "MDO Lab"
   },
   "doiUrl": "https://doi.org/10.2514/6.2026-4539"
+ },
+ {
+  "key": "Hajdik2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Extensions to a Gradient-Based MDAO Framework for Aircraft Conceptual Design",
+  "authors": [
+   "Hannah Hajdik",
+   "Shugo Kaneko",
+   "Alejandro Lopez Cotrina",
+   "Maxfield G. Arnson",
+   "Triet Ho",
+   "Andrew H. R. Lamkin",
+   "Sabet Seraj",
+   "Ara Mahseredjian",
+   "Noah Salk",
+   "Gökçin Çınar",
+   "Joaquim R. R. A. Martins",
+   "Alejandra Uranga"
+  ],
+  "venue": "AIAA AVIATION 2026 Forum",
+  "year": 2026,
+  "month": 6,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-4250",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-4250"
+ },
+ {
+  "key": "Gupta2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Fatigue-constrained gradient-based design optimization of main bearing–shaft systems for floating wind turbine drivetrains",
+  "authors": [
+   "Vasudev Gupta",
+   "Amir R. Nejad"
+  ],
+  "venue": "Wind Energy Science Discussions",
+  "year": 2026,
+  "month": 6,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.5194/wes-2026-105",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://wes.copernicus.org/preprints/wes-2026-105/wes-2026-105.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.5194/wes-2026-105"
+ },
+ {
+  "key": "Schie2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Steam injection and recovery in a hydrogen-powered auxiliary propulsion and power unit",
+  "authors": [
+   "Martin van Schie",
+   "Arvind Gangoli Rao",
+   "Feijia Yin",
+   "Alexander Heidebrecht"
+  ],
+  "venue": "The Aeronautical Journal",
+  "year": 2026,
+  "month": 6,
+  "volume": "130",
+  "number": "1350",
+  "pages": "2394–2412",
+  "doi": "10.1017/aer.2026.10188",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://repository.tudelft.nl/file/File_5cece33a-db5e-4a81-8f86-25f691a9de68",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.1017/aer.2026.10188"
+ },
+ {
+  "key": "Arnson2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Thermal Management System Modeling and Architectures for Conceptual Design of Electrified Aircraft",
+  "authors": [
+   "Maxfield G. Arnson",
+   "Gökçin Çınar",
+   "Alejandra Uranga"
+  ],
+  "venue": "AIAA AVIATION 2026 Forum",
+  "year": 2026,
+  "month": 6,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-4540",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-4540"
+ },
+ {
+  "key": "Qin2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Adjoint-based multidisciplinary drag reduction optimization of over-the-wing engine configuration",
+  "authors": [
+   "Fei Qin",
+   "Ao Zhang",
+   "Chuang Yu",
+   "Xian Chen",
+   "Yisheng Gao"
+  ],
+  "venue": "Kongqi donglixue xuebao",
+  "year": 2026,
+  "month": 5,
+  "volume": "44",
+  "number": "5",
+  "pages": "132–147",
+  "doi": "10.7638/kqdlxxb-2025.0131",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doaj.org/article/8785adc78b8e459995d613989917ade0",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.7638/kqdlxxb-2025.0131"
+ },
+ {
+  "key": "Agarwal2026",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "Integrated Buckling Analysis and Manufacturable Design of Variable Stiffness Composite Panels for High-Performance Structures",
+  "authors": [
+   "Mayank Agarwal"
+  ],
+  "venue": "Virginia Tech",
+  "year": 2026,
+  "month": 5,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": null
+ },
+ {
+  "key": "Masilamani2026a",
+  "badges": [
+   "journal"
+  ],
+  "title": "A multidisciplinary solver study towards efficient aeroelastic analyses using the FlowSimulator ecosystem",
+  "authors": [
+   "Kannan Masilamani",
+   "Adam Büchner",
+   "Sebastian Gottfried",
+   "Lars Reimer",
+   "Simon Ehrmanntraut",
+   "Arthur Stück"
+  ],
+  "venue": "CEAS Aeronautical Journal",
+  "year": 2026,
+  "month": 4,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.1007/s13272-025-00932-0",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://link.springer.com/content/pdf/10.1007/s13272-025-00932-0.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.1007/s13272-025-00932-0"
+ },
+ {
+  "key": "Yu2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Adjoint-Based Optimization of Overwing Nacelle and Wing Configuration",
+  "authors": [
+   "Chuang Yu",
+   "Ao Zhang",
+   "Fei Qin",
+   "Xian Chen",
+   "Yisheng Gao"
+  ],
+  "venue": "Aerospace",
+  "year": 2026,
+  "month": 4,
+  "volume": "13",
+  "number": "4",
+  "pages": "348",
+  "doi": "10.3390/aerospace13040348",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doi.org/10.3390/aerospace13040348",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.3390/aerospace13040348"
+ },
+ {
+  "key": "Boada2026",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "Diseño conceptual y planificación de rutas de vuelo de aeronaves no tripuladas tipo e-VTOL para aplicaciones de monitoreo remoto empleando métodos de optimización y redes neuronales : Análisis energético y optimización de las rutas de vuelo de una aeronave no tripulada (UAV) tipo e-VTOL para aplicaciones de monitoreo remoto, empleando redes neuronales artificiales",
+  "authors": [
+   "Victor Andres Berrazueta Boada"
+  ],
+  "venue": "National Polytechnic School",
+  "year": 2026,
+  "month": 4,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://bibdigital.epn.edu.ec/bitstream/15000/27221/1/CD%2016141.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": null
+ },
+ {
+  "key": "Villazon2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Lap Time Performance Sensitivity to Tire Model Parameters: An Optimal Control Framework for Model Selection and Calibration",
+  "authors": [
+   "Angel M. Zarate Villazon",
+   "I. David Brown",
+   "Michael G. Balchanos",
+   "Dimitri N. Mavris"
+  ],
+  "venue": "SAE Technical Paper Series",
+  "year": 2026,
+  "month": 4,
+  "volume": "1",
+  "number": "",
+  "pages": "",
+  "doi": "10.4271/2026-01-0214",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.4271/2026-01-0214"
+ },
+ {
+  "key": "Zuger2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Skalierbare aerodynamische Formoptimierung durch eine modulare Framework-Anbindung eines Legacy Codes",
+  "authors": [
+   "A. Zuger",
+   "Thomas Backhaus"
+  ],
+  "venue": "Deutsche Gesellschaft für Luft- und Raumfahrt",
+  "year": 2026,
+  "month": 2,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.25967/650158",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doi.org/10.25967/650158",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.25967/650158"
+ },
+ {
+  "key": "Psenica2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "A modular conjugate heat transfer optimization framework for thermal management of electric aircraft",
+  "authors": [
+   "Christian Psenica",
+   "Lean Fang",
+   "Seth A. Zoppelt",
+   "Mark K. Leader",
+   "Ping He"
+  ],
+  "venue": "International Journal of Heat and Mass Transfer",
+  "year": 2026,
+  "month": 1,
+  "volume": "259",
+  "number": "",
+  "pages": "128345–128345",
+  "doi": "10.1016/j.ijheatmasstransfer.2026.128345",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20260000381",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.128345"
+ },
+ {
+  "key": "Jitendra2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "A Multidisciplinary Design, Analysis, and Optimization (MDAO) Framework for Conceptual UAV Design",
+  "authors": [
+   "Joisar Priyesh Jitendra",
+   "Abhishek Abhishek"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-2081",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-2081"
  },
  {
   "key": "AGray2026b",
@@ -77,6 +566,125 @@
   "doiUrl": "https://doi.org/10.2514/6.2026-0371"
  },
  {
+  "key": "Hafemann2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "CAD-Integration for Constrained, Gradient-based High-Fidelity Shape Optimization",
+  "authors": [
+   "Thomas E. Hafemann",
+   "Mladen Banović",
+   "Adam Büchner",
+   "Sebastian Gottfried",
+   "M. Wegener"
+  ],
+  "venue": "International Conference on Adaptive Modeling and Simulation (ADMOS)",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.23967/wccm.2026.054",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doi.org/10.23967/wccm.2026.054",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.23967/wccm.2026.054"
+ },
+ {
+  "key": "Slack2026",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "Cell-to-Pack Modeling of Lithium-Ion Batteries: From Bayesian Parameterization to Pack-Level Optimization",
+  "authors": [
+   "Derek Slack"
+  ],
+  "venue": "West Virginia University",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.33915/etd.13468",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://researchrepository.wvu.edu/context/etd/article/14219/viewcontent/Cell_to_Pack___MS_Derek_Slack___731_Revisions.pdf",
+   "label": "Repository"
+  },
+  "doiUrl": "https://doi.org/10.33915/etd.13468"
+ },
+ {
+  "key": "Kong2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Developing A Framework for Gradient-Based Aerodynamic Optimization Using Parametric CAD",
+  "authors": [
+   "Fan Lok Kong",
+   "Christian Perron",
+   "Dimitri N. Mavris"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-0147",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-0147"
+ },
+ {
+  "key": "Edwards2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Dyreqt: A Framework for the Synthesis and Analysis of Space Systems and Mission Architectures",
+  "authors": [
+   "Stephen J. Edwards",
+   "Robert J. Hetterich",
+   "Manuel Jesús Castro Díaz",
+   "Douglas J. Trent"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-1364",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20250011381",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2026-1364"
+ },
+ {
+  "key": "Naidu2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Efficient Design Under Uncertainty of Spacecraft and Trajectory Systems Using Gaussian Process Surrogates",
+  "authors": [
+   "Siddhesh A. Naidu",
+   "Leifur Thor Leifsson"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-1790",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-1790"
+ },
+ {
   "key": "Kaneko2026",
   "badges": [
    "conference"
@@ -105,6 +713,78 @@
   "doiUrl": "https://doi.org/10.2514/6.2026-1302"
  },
  {
+  "key": "Pustina2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Large language models as efficient designers of composite wing-box structures via semantic feedback",
+  "authors": [
+   "Luca Pustina"
+  ],
+  "venue": "SSRN Electronic Journal",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2139/ssrn.6952641",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doi.org/10.2139/ssrn.6952641",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.2139/ssrn.6952641"
+ },
+ {
+  "key": "Kunwar2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Mass-Based Optimization Studies for Sizing and Optimal Control of Hybrid Fuel Cell-Battery System for Commercial Airliners",
+  "authors": [
+   "Dipesh Kunwar",
+   "Yashwanth Kutti Pochareddy",
+   "Antariksh Dicholkar",
+   "Johan Hjelm"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-0033",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-0033"
+ },
+ {
+  "key": "Gablonsky2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Model-Based Systems Analysis & Engineering: Standard Evaluator",
+  "authors": [
+   "Joerg M. Gablonsky",
+   "Alexander L. Carrere",
+   "Ranald M. Engelbeck",
+   "Micah Goldade",
+   "Jeffery D. Musiak",
+   "Eduardo Ocampo",
+   "Sean R. Wakayama"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-1414",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-1414"
+ },
+ {
   "key": "Zoppelt2026",
   "badges": [
    "conference"
@@ -126,6 +806,49 @@
   "doiUrl": "https://doi.org/10.2514/6.2026-0373"
  },
  {
+  "key": "Medhin2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Multidisciplinary Design Optimization of a Low-Thrust Asteroid Orbit Insertion Using Electric Propulsion",
+  "authors": [
+   "Yacob Medhin",
+   "Tushar Sial"
+  ],
+  "venue": "AIAA Regional Student Conferences",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-114877",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-114877"
+ },
+ {
+  "key": "Rong2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Multidisciplinary Optimization of Propeller Design for eVTOL Vehicles Using CHARM and Genetic Algorithms",
+  "authors": [
+   "Nathaniel Rong",
+   "Subodh Bhandari",
+   "Tristan M. Sherman"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-0663",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-0663"
+ },
+ {
   "key": "Masilamani2026",
   "badges": [
    "conference"
@@ -145,8 +868,207 @@
   "pages": "",
   "doi": "10.2514/6.2026-1055",
   "bibUrl": "",
-  "openAccess": null,
+  "openAccess": {
+   "url": "https://elib.dlr.de/228670/1/AIAA_SciTech26_FullPaper.pdf",
+   "label": "Open access"
+  },
   "doiUrl": "https://doi.org/10.2514/6.2026-1055"
+ },
+ {
+  "key": "Dawe2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Propeller Design for Hydrogen-Electric Aircraft",
+  "authors": [
+   "Joseph S. A. Dawe",
+   "Adam C. Frey",
+   "Joshua J. Bird",
+   "Oliver J. Pountney",
+   "Carl M. Sangan"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-2320",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://purehost.bath.ac.uk/ws/files/381603944/DaweetalPropellerDesignforHydrogen.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2026-2320"
+ },
+ {
+  "key": "Carvalho2026",
+  "badges": [
+   "journal"
+  ],
+  "title": "Topology optimization of anisotropic materials under buckling constraints",
+  "authors": [
+   "Luiz Fernando Barbosa Carvalho",
+   "R. P. M. Ferreira"
+  ],
+  "venue": "Engineering Optimization",
+  "year": 2026,
+  "month": 1,
+  "volume": "58",
+  "number": "10",
+  "pages": "3086–3107",
+  "doi": "10.1080/0305215x.2025.2605560",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.1080/0305215x.2025.2605560"
+ },
+ {
+  "key": "Rhode2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "TurboMAP: A Modular, Multi-Point Engine Modeling Framework for Mid-Fidelity Cycle and Emissions Analysis in Python",
+  "authors": [
+   "Deniz Rhode",
+   "Jayant Mukhopadhaya"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-2361",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2026-2361"
+ },
+ {
+  "key": "Nascenzi2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "uam4x: A Python-based Framework for Multi-modal UAM Design Space Exploration",
+  "authors": [
+   "Thomas Nascenzi",
+   "Nathan Lang",
+   "Xuan Gedney",
+   "Joseph Fernandez",
+   "Christopher Silva",
+   "Jason Welstead"
+  ],
+  "venue": "VFS Vertical Lift Aircraft Design and Aeromechanics Specialists' Conference",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "1–16",
+  "doi": "10.4050/sm-2026-vlada-5174",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20260000470",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.4050/sm-2026-vlada-5174"
+ },
+ {
+  "key": "Gottfried2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Unified Plugin API FSMDAO for Derivative-Enabled MDAO in the FlowSimulator HPC Ecosystem: Method and Selected CFD-Coupled Examples",
+  "authors": [
+   "S. Gottfried",
+   "F. Roß",
+   "K. Masilamani",
+   "T. Hafemann",
+   "A. Stück"
+  ],
+  "venue": "International Conference on Adaptive Modeling and Simulation (ADMOS)",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.23967/wccm.2026.057",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://doi.org/10.23967/wccm.2026.057",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.23967/wccm.2026.057"
+ },
+ {
+  "key": "Mokotoff2026",
+  "badges": [
+   "conference"
+  ],
+  "title": "Weakly Coupling MBSE and MDAO via a Tool Neutral Authoritative Source of Truth",
+  "authors": [
+   "Paul R. Mokotoff",
+   "Mingxuan Shi",
+   "Alexander L. Carrere",
+   "Gökçin Çınar"
+  ],
+  "venue": "AIAA SciTech 2026 Forum",
+  "year": 2026,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2026-1607",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://deepblue.lib.umich.edu/bitstreams/48dfbf61-bc27-498e-91e9-179e06897e6a/download",
+   "label": "Repository"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2026-1607"
+ },
+ {
+  "key": "Banovic2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "AD-enabled pythonOCC for CAD-based shape optimization",
+  "authors": [
+   "Mladen Banović",
+   "Thomas E. Hafemann",
+   "Arthur Stück"
+  ],
+  "venue": "elib (German Aerospace Center)",
+  "year": 2025,
+  "month": 12,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": null
+ },
+ {
+  "key": "Ellis2025",
+  "badges": [
+   "journal"
+  ],
+  "title": "Attention mechanisms for differentiable state approximation of dynamic systems in multidisciplinary optimization",
+  "authors": [
+   "Andrew M. Ellis",
+   "Craig A. Steeves"
+  ],
+  "venue": "Structural and Multidisciplinary Optimization",
+  "year": 2025,
+  "month": 12,
+  "volume": "69",
+  "number": "1",
+  "pages": "8",
+  "doi": "10.1007/s00158-025-04215-4",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://hdl.handle.net/1807/153466",
+   "label": "Repository"
+  },
+  "doiUrl": "https://doi.org/10.1007/s00158-025-04215-4"
  },
  {
   "key": "Gray2025",
@@ -172,6 +1094,53 @@
    "label": "Open access"
   },
   "doiUrl": "https://doi.org/10.1007/s00158-025-04181-x"
+ },
+ {
+  "key": "Sajudeen2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Improved Tornado Optimizer with Coriolis Force for Aero-Structural Wing Design",
+  "authors": [
+   "Kajal Sajudeen",
+   "Keerthana Lakshmanan",
+   "Mohammed Azmi Al‐Betar",
+   "Ghazi Al‐Naymat"
+  ],
+  "venue": "International Arab Conference on Information Technology (ACIT)",
+  "year": 2025,
+  "month": 12,
+  "volume": "",
+  "number": "",
+  "pages": "886–891",
+  "doi": "10.1109/acit68900.2025.11510610",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.1109/acit68900.2025.11510610"
+ },
+ {
+  "key": "Joshy2025",
+  "badges": [
+   "journal"
+  ],
+  "title": "modOpt: A modular development environment and library for optimization algorithms",
+  "authors": [
+   "Anugrah Jo Joshy",
+   "John Tan Teng Hwang"
+  ],
+  "venue": "Advances in Engineering Software",
+  "year": 2025,
+  "month": 12,
+  "volume": "213",
+  "number": "",
+  "pages": "104084–104084",
+  "doi": "10.1016/j.advengsoft.2025.104084",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://arxiv.org/pdf/2410.12942",
+   "label": "arXiv"
+  },
+  "doiUrl": "https://doi.org/10.1016/j.advengsoft.2025.104084"
  },
  {
   "key": "Pacini2025",
@@ -226,6 +1195,54 @@
   "doiUrl": "https://doi.org/10.21203/rs.3.rs-8123081/v1"
  },
  {
+  "key": "Sarsenov2025",
+  "badges": [
+   "journal"
+  ],
+  "title": "High Fidelity 2-Way Dynamic Fluid-Structure-Interaction (FSI) Simulation of Wind Turbines Based on Arbitrary Hybrid Turbulence Model (AHTM)",
+  "authors": [
+   "Erkhan Sarsenov",
+   "Sagidolla Batay",
+   "Aigerim Baidullayeva",
+   "Yong Zhao",
+   "Dongming Wei",
+   "E. Y. K. Ng"
+  ],
+  "venue": "Energies",
+  "year": 2025,
+  "month": 8,
+  "volume": "18",
+  "number": "16",
+  "pages": "4401",
+  "doi": "10.3390/en18164401",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.3390/en18164401"
+ },
+ {
+  "key": "Aksoy2025",
+  "badges": [
+   "journal"
+  ],
+  "title": "Python-Based Performance and Emissions Analysis of Turbojet and Turbofan Engines",
+  "authors": [
+   "Serra Aksoy"
+  ],
+  "venue": "International Journal For Multidisciplinary Research",
+  "year": 2025,
+  "month": 8,
+  "volume": "7",
+  "number": "4",
+  "pages": "",
+  "doi": "10.36948/ijfmr.2025.v07i04.54828",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://www.ijfmr.com/papers/2025/4/54828.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.36948/ijfmr.2025.v07i04.54828"
+ },
+ {
   "key": "Bakhshi2025",
   "badges": [
    "conference"
@@ -250,6 +1267,109 @@
    "label": "MDO Lab"
   },
   "doiUrl": "https://doi.org/10.2514/6.2025-3626"
+ },
+ {
+  "key": "Thelen2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Leveraging a Doublet Lattice Correction Method to Expedite Linearized Frequency-Domain Optimizations in MPhys",
+  "authors": [
+   "Andrew S. Thelen",
+   "Bret Stanford",
+   "Kevin E. Jacobson"
+  ],
+  "venue": "AIAA AVIATION 2025 Forum",
+  "year": 2025,
+  "month": 7,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-3552",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20250005620",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2025-3552"
+ },
+ {
+  "key": "Brooks2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Multidisciplinary Design Optimization of a Transonic Truss-Braced Wing Using Physics-Based Models",
+  "authors": [
+   "Timothy R. Brooks",
+   "Kenneth T. Moore",
+   "Eliot Aretskin-Hariton",
+   "Irian Ordaz",
+   "Jason Kirk"
+  ],
+  "venue": "AIAA AVIATION 2025 Forum",
+  "year": 2025,
+  "month": 7,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-3681",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20250005537",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2025-3681"
+ },
+ {
+  "key": "Galkowski2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Talon-P: Multidisciplinary Design Analysis and Optimization Framework Using Low-Fidelity Models",
+  "authors": [
+   "Joseph Galkowski",
+   "Spencer Jones",
+   "Ian Laudo",
+   "Garrett Walter Malmborg",
+   "Leifur Thor Leifsson"
+  ],
+  "venue": "AIAA AVIATION 2025 Forum",
+  "year": 2025,
+  "month": 7,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-3326",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2025-3326"
+ },
+ {
+  "key": "Florian2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "An MDAO Framework Approach Extended to Unsteady Multiphysics: Key Ingredients and Examples",
+  "authors": [
+   "Florian Roß",
+   "Simon Ehrmanntraut",
+   "Constantin Höing",
+   "Sebastian Gottfried",
+   "Arthur Stück"
+  ],
+  "venue": "elib (German Aerospace Center)",
+  "year": 2025,
+  "month": 6,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://elib.dlr.de/216280/1/An_MDAO_Framework_Approach_Extended_to_Unsteady_Multiphysics__Key_Ingredients_and_Examples-1.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": null
  },
  {
   "key": "Abdul-Kaiyoom2025",
@@ -302,6 +1422,32 @@
    "label": "MDO Lab"
   },
   "doiUrl": "https://doi.org/10.1007/s11081-025-09965-0"
+ },
+ {
+  "key": "Andres2025",
+  "badges": [
+   "journal"
+  ],
+  "title": "Multi-disciplinary optimization of a distributed electric propulsion aircraft under aero-propulsive effects",
+  "authors": [
+   "David Planas Andrés",
+   "Eric Nguyen Van",
+   "Carsten Döll",
+   "Philippe Pastor"
+  ],
+  "venue": "CEAS Aeronautical Journal",
+  "year": 2025,
+  "month": 3,
+  "volume": "16",
+  "number": "2",
+  "pages": "571–589",
+  "doi": "10.1007/s13272-025-00819-0",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://hal.science/hal-05646638v1/document",
+   "label": "Repository"
+  },
+  "doiUrl": "https://doi.org/10.1007/s13272-025-00819-0"
  },
  {
   "key": "Zhao2025",
@@ -377,6 +1523,32 @@
   "doiUrl": "https://doi.org/10.2514/6.2025-2813"
  },
  {
+  "key": "He2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Aerothermal Shape Optimization of Actively-Cooled Battery Packs Using Conjugate Heat Transfer",
+  "authors": [
+   "Ping He",
+   "Christian Psenica",
+   "Lean Fang",
+   "Mark K. Leader"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-1559",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20240016127",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2025-1559"
+ },
+ {
   "key": "Adler2025",
   "badges": [
    "journal"
@@ -402,6 +1574,29 @@
   "doiUrl": "https://doi.org/10.1115/1.4066438"
  },
  {
+  "key": "Leader2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Battery Pack Shape Optimization Using Transient Heat Conduction Coupled With Cell-Discharge Analysis",
+  "authors": [
+   "Mark K. Leader"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-0361",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20240016119",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2025-0361"
+ },
+ {
   "key": "Ingraham2025",
   "badges": [
    "conference"
@@ -424,6 +1619,29 @@
    "label": "NASA NTRS"
   },
   "doiUrl": "https://doi.org/10.2514/6.2025-0138"
+ },
+ {
+  "key": "Psenica2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Conjugate Heat Transfer Shape Optimization of a U-Bend Pipe With a Discrete Adjoint Method",
+  "authors": [
+   "Christian Psenica",
+   "Lean Fang",
+   "Seth A. Zoppelt",
+   "Ping He"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-1558",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2025-1558"
  },
  {
   "key": "Jiang2025",
@@ -452,6 +1670,79 @@
    "label": "MDO Lab"
   },
   "doiUrl": "https://doi.org/10.1109/tcst.2024.3440249"
+ },
+ {
+  "key": "Phillips2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Design Under Uncertainty for Conceptual Aircraft Design Leveraging Analytical Gradients",
+  "authors": [
+   "Ben D. Phillips",
+   "Joanna N. Schmidt",
+   "Robert Falck",
+   "Eliot Aretskin-Hariton"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-1956",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://ntrs.nasa.gov/citations/20240016249",
+   "label": "NASA NTRS"
+  },
+  "doiUrl": "https://doi.org/10.2514/6.2025-1956"
+ },
+ {
+  "key": "Novotny2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Gradient-Based Aeroelastic Optimization of a Generic Flying Wing Model",
+  "authors": [
+   "Neal Novotny",
+   "David Sandler",
+   "Nathan A. Wukie"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-1749",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2025-1749"
+ },
+ {
+  "key": "Shuvi2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "High-Order Multidisciplinary Time Integration Towards Adaptive Time Stepping",
+  "authors": [
+   "I. Shuvi",
+   "F. Roß",
+   "Arthur Stück"
+  ],
+  "venue": "International Conference on Computational Methods for Coupled Problems in Science and Engineering (COUPLED PROBLEMS)",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.23967/coupled.2025.009",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://www.scipedia.com/wd/images/f/fc/Draft_content_385132338pap_197.pdf",
+   "label": "Open access"
+  },
+  "doiUrl": "https://doi.org/10.23967/coupled.2025.009"
  },
  {
   "key": "Jacobson2025",
@@ -507,6 +1798,74 @@
    "label": "MDO Lab"
   },
   "doiUrl": "https://doi.org/10.1007/s00158-024-03900-0"
+ },
+ {
+  "key": "Rosatelli2025",
+  "badges": [
+   "dissertation"
+  ],
+  "title": "On the Flutter Constraint Formulation for Gradient-Based Optimization of Aircraft Under Geometrically Nonlinear Deformations",
+  "authors": [
+   "Patrizio Rosatelli"
+  ],
+  "venue": "University of Michigan",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.7302/27070",
+  "bibUrl": "",
+  "openAccess": {
+   "url": "https://hdl.handle.net/2027.42/199332",
+   "label": "Repository"
+  },
+  "doiUrl": "https://doi.org/10.7302/27070"
+ },
+ {
+  "key": "Nguyen2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Optimization of Logistical Models for Rocket-Based Cargo Delivery",
+  "authors": [
+   "Khanh C. Nguyen",
+   "Marwen Elkamel",
+   "Luis Carlos Rabelo",
+   "Michael Kinzel"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-1922",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2025-1922"
+ },
+ {
+  "key": "Miles2025",
+  "badges": [
+   "conference"
+  ],
+  "title": "Optimizing Bluff Vehicle Geometry With Machine Learning",
+  "authors": [
+   "Zachary A. Miles",
+   "Khanh C. Nguyen",
+   "Michael Kinzel"
+  ],
+  "venue": "AIAA SciTech 2025 Forum",
+  "year": 2025,
+  "month": 1,
+  "volume": "",
+  "number": "",
+  "pages": "",
+  "doi": "10.2514/6.2025-1925",
+  "bibUrl": "",
+  "openAccess": null,
+  "doiUrl": "https://doi.org/10.2514/6.2025-1925"
  },
  {
   "key": "Kaneko2024b",
@@ -1276,10 +2635,7 @@
   "pages": "",
   "doi": "10.2514/6.2023-4342",
   "bibUrl": "http://openmdao.org/wp-content/uploads/2023/08/babcock2023_multidisciplinary_design_optimization.pdf",
-  "openAccess": {
-   "url": "https://www.dropbox.com/scl/fi/wleki8nvuy8eaw0b07pju/Babcock_McKeever_Hicken_MDO_of_electric_motor_consider_thermal_AIAA-2023-4342.pdf?rlkey=cm0ha1qkfgo8a2m9ds4ymjya7&st=7mx25jgj&dl=0",
-   "label": "RPI Optimal Design Lab"
-  },
+  "openAccess": null,
   "doiUrl": "https://doi.org/10.2514/6.2023-4342"
  },
  {
