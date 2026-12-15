@@ -1,4 +1,4 @@
-Our [online documentation](https://openmdao.org/newdocs/) is extensive, with tutorials to get started and feature docs. Our [publications](/publications/) are a great place to see how we use OpenMDAO ourselves, and questions, announcements and ideas are discussed on [GitHub Discussions](https://github.com/OpenMDAO/OpenMDAO/discussions).
+Our [online documentation](https://openmdao.github.io/OpenMDAO) is extensive, with tutorials to get started and feature docs. Our [publications](/publications/) are a great place to see how we use OpenMDAO ourselves, and questions, announcements and ideas are discussed on [GitHub Discussions](https://github.com/OpenMDAO/OpenMDAO/discussions).
 
 ### Public repositories
 

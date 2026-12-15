@@ -7,7 +7,7 @@ title: 'Documentation'
 
 Each project publishes documentation for its current release and development version, kept up to date as the project evolves.
 
-- [OpenMDAO](https://openmdao.org/newdocs/)
+- [OpenMDAO](https://openmdao.github.io/OpenMDAO)
 - [Dymos](https://openmdao.github.io/dymos/)
 - [Aviary](https://openmdao.github.io/Aviary/)
 
