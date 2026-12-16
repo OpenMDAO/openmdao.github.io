@@ -43,8 +43,8 @@ export const footerData = {
       links: [
         { text: 'Discussions', href: 'https://github.com/OpenMDAO/OpenMDAO/discussions' },
         {
-          text: 'Workshop videos (YouTube)',
-          href: 'https://www.youtube.com/watch?v=5dmyLGy7McM&list=PLPusXFXT29sXIwZfZf3tLs3wr1sPk7d5J',
+          text: 'OpenMDAO videos (YouTube)',
+          href: 'https://www.youtube.com/user/OpenMDAO',
         },
         { text: 'Report an issue', href: 'https://github.com/OpenMDAO/OpenMDAO/issues' },
       ],
@@ -53,6 +53,6 @@ export const footerData = {
   secondaryLinks: [{ text: 'Apache 2.0 License', href: 'https://www.apache.org/licenses/LICENSE-2.0' }],
   socialLinks: [{ ariaLabel: 'GitHub', icon: 'tabler:brand-github', href: 'https://github.com/OpenMDAO/OpenMDAO' }],
   footNote: `
-    OpenMDAO is developed at the <a class="text-blue-600 underline dark:text-muted" href="https://www.nasa.gov/glenn/">NASA Glenn Research Center</a> and released under the Apache 2.0 license.
+    OpenMDAO is released under the Apache 2.0 license.
   `,
 };
