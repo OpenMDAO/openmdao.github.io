@@ -45,7 +45,7 @@ const capabilities = [
       'Use gradient-free methods such as genetic algorithms and particle swarm, or gradient-based optimizers.',
   },
   {
-    title: 'Automatic analytic derivatives',
+    title: 'Automatic total derivatives',
     icon: 'tabler:math-function',
     description:
       'Provide derivatives for each component and OpenMDAO solves the chain rule across the whole model to compute system-level gradients, including adjoints.',
@@ -64,7 +64,7 @@ const showcases = [
     background: 'bg-black',
     alt: 'Cubesat orbits over Antarctica, colored by the data downloaded to the McMurdo ground station',
     title: 'Adjoint derivatives at scale',
-    text: 'What really makes OpenMDAO special is its automatic analytic multidisciplinary derivatives. They let you solve large non-linear optimizations, like a cubesat design optimization with over 25,000 design variables using adjoint derivatives.',
+    text: 'What really makes OpenMDAO special is its automatic multidisciplinary total-derivatives. They let you solve large non-linear optimizations, like a cubesat design optimization with over 25,000 design variables using adjoint derivatives.',
     href: getPermalink('/publications/#Hwang2014b'),
   },
   {
