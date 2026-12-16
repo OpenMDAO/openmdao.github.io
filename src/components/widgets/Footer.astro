@@ -13,6 +13,8 @@ interface Link {
 interface Links {
   title?: string;
   links: Array<Link>;
+  /** Lay the links out in this many sub-columns, to keep a long column as short as the others. */
+  columns?: number;
 }
 
 export interface Props {
@@ -52,11 +54,11 @@ const { socialLinks = [], secondaryLinks = [], links = [], footNote = '', theme 
         </div>
       </div>
       {
-        links.map(({ title, links }) => (
+        links.map(({ title, links, columns = 1 }) => (
           <div class="col-span-6 md:col-span-3 lg:col-span-2">
             <div class="dark:text-gray-300 font-medium mb-2">{title}</div>
             {links && Array.isArray(links) && links.length > 0 && (
-              <ul class="text-sm">
+              <ul class:list={['text-sm', { 'grid grid-cols-[auto_auto] justify-start gap-x-4': columns === 2 }]}>
                 {links.map(({ text, href, ariaLabel }) => (
                   <li class="mb-2">
                     <a

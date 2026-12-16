@@ -22,20 +22,26 @@ export const footerData = {
     },
     {
       title: 'Documentation',
+      columns: 2,
       links: [
         { text: 'OpenMDAO', href: 'https://openmdao.github.io/OpenMDAO' },
         { text: 'Dymos', href: 'https://openmdao.github.io/dymos/' },
         { text: 'Aviary', href: 'https://openmdao.github.io/Aviary/' },
-        { text: 'Archived documentation', href: '/documentation/#archived-documentation' },
+        { text: 'MPhys', href: 'https://openmdao.github.io/mphys/' },
+        { text: 'UQPCE', href: 'https://nasa.github.io/UQPCE/' },
+        { text: 'Archived', href: '/documentation/#archived-documentation' },
       ],
     },
     {
       title: 'Code',
+      columns: 2,
       links: [
         { text: 'OpenMDAO', href: 'https://github.com/OpenMDAO/OpenMDAO' },
         { text: 'Dymos', href: 'https://github.com/OpenMDAO/dymos' },
         { text: 'pyCycle', href: 'https://github.com/OpenMDAO/pyCycle' },
-        { text: 'POEMs', href: 'https://github.com/OpenMDAO/POEMs' },
+        { text: 'Aviary', href: 'https://github.com/OpenMDAO/Aviary' },
+        { text: 'MPhys', href: 'https://github.com/OpenMDAO/mphys' },
+        { text: 'UQPCE', href: 'https://github.com/nasa/UQPCE' },
       ],
     },
     {
