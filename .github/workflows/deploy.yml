@@ -44,7 +44,7 @@ jobs:
         if: steps.bib.outputs.changed == 'true'
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: pixi run publications
+        run: pixi run build-publications
 
       - name: Commit the refreshed publications data
         if: steps.bib.outputs.changed == 'true'

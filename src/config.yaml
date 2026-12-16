@@ -9,7 +9,7 @@ metadata:
   title:
     default: OpenMDAO — An open-source framework for efficient multidisciplinary optimization
     template: '%s — OpenMDAO'
-  description: 'OpenMDAO is an open-source, Python framework for multidisciplinary design, analysis and optimization (MDAO), developed at NASA Glenn Research Center, with efficient analytic derivatives.'
+  description: 'OpenMDAO is an open-source, Python framework for multidisciplinary design, analysis and optimization (MDAO) with efficient analytic derivatives.'
   robots:
     index: true
     follow: true

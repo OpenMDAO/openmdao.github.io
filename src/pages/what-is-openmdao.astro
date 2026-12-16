@@ -2,7 +2,6 @@
 import Layout from '~/layouts/PageLayout.astro';
 import HeroText from '~/components/widgets/HeroText.astro';
 import Features from '~/components/widgets/Features.astro';
-import Stats from '~/components/widgets/Stats.astro';
 import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
 import Headline from '~/components/ui/Headline.astro';
 import MdaoSpectrum from '~/components/widgets/MdaoSpectrum.astro';
@@ -59,12 +58,6 @@ const capabilities = [
   },
 ];
 
-const stats = [
-  { amount: '25,000+', title: 'design variables in a cubesat optimization', icon: 'tabler:satellite' },
-  { amount: '5x', title: 'less compute for a wind turbine optimization', icon: 'tabler:wind' },
-  { amount: 'Free', title: 'open source under Apache 2.0', icon: 'tabler:license' },
-];
-
 const showcases = [
   {
     image: cubesat,
@@ -96,7 +89,7 @@ const showcases = [
       href: getPermalink('/#getting-started'),
       icon: 'tabler:rocket',
     }}
-    callToAction2={{ text: 'Read the docs', href: 'https://openmdao.github.io/OpenMDAO', icon: 'tabler:book' }}
+    callToAction2={{ text: 'Documentation', href: 'https://openmdao.github.io/OpenMDAO', icon: 'tabler:book' }}
   />
 
   <WidgetWrapper id="overview" containerClass="max-w-6xl mx-auto">
