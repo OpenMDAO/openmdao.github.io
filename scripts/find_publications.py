@@ -342,7 +342,7 @@ def apply(data):
     left = len(data["candidates"])
     print(f"{left} candidate{'s' if left != 1 else ''} left to review" + (" (`pixi run find-publications -- --review`)" if left else ""))
     if accepted:
-        print("Check the new BibTeX entries (venue names, capitalization), then run `pixi run publications`.")
+        print("Check the new BibTeX entries (venue names, capitalization), then run `pixi run build-publications`.")
 
 
 def review(data):
